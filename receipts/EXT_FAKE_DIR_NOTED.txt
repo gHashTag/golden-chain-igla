@@ -1,0 +1,1 @@
+[Mon Dec 14 18:12:49 +07 2026] EXT_FAKE_DIR noted: /Volumes/Video:Foto:Doc Playra/Mac-code-backup-playra-20261210/hslm-checkpoints-2026-12-14 (not mounted, not a backup)

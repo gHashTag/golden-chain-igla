@@ -48,3 +48,29 @@
 [15:32:33] ws  ckpt_9500.bin sha OK
 [15:55:40] ws  ckpt_9600.state sha OK
 [15:55:40] ws  ckpt_9600.bin sha OK
+[16:16:46] ws  ckpt_9700.state sha OK
+[16:16:46] ws  ckpt_9700.bin sha OK
+[16:30:49] ws  ckpt_9800.state sha OK
+[16:30:49] ws  ckpt_9800.bin sha OK
+[16:43:52] ws  ckpt_9900.state sha OK
+[16:43:52] ws  ckpt_9900.bin sha OK
+[16:56:58] ws  ckpt_10000.state sha OK
+[16:56:58] ws  ckpt_10000.bin sha OK
+[16:57:03] trainer finished: done steps 1489 objective last27 train_s 13104.64 s_per_step 8.8010 tok_per_s 202.5 first_loss 3.2242 last_loss 3.3266 wall_s 13187.61 io_fail 0 rc 0
+[16:57:03] no stop flags - clean block
+RUNNER_V22_DONE 16:57:03
+[18:12:46] block: verified resume 10000 -> 13000
+[18:12:46] cfg: steps=13000 total=13000 resume=10000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 
+40633
+[18:12:49] trainer launched (new session)
+[18:12:49] EXT_FAKE_DIR: /Volumes/Video:Foto:Doc Playra/Mac-code-backup-playra-20261210/hslm-checkpoints-2026-12-14 exists but the volume is not mounted - NOT a backup, not written to
+[18:12:50] ws  ckpt_8600.state sha OK
+[18:12:50] ws  ckpt_8700.state sha OK
+[18:12:50] ws  ckpt_8800.state sha OK
+[18:12:51] ws  ckpt_8600.bin sha OK
+[18:12:51] ws  ckpt_8700.bin sha OK
+[18:12:51] ws  ckpt_8800.bin sha OK
+[18:24:53] ws  ckpt_10100.state sha OK
+[18:24:53] ws  ckpt_10100.bin sha OK
+[18:35:56] ws  ckpt_10200.state sha OK
+[18:35:56] ws  ckpt_10200.bin sha OK

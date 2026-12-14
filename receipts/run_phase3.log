@@ -1,17 +1,5 @@
-train_hslm: train_tokens 8557893 valid_tokens 7689354 nparam 2130138 batch 66 steps 10000 total 10000 warmup 2000 seed 1729 speed 2 loss_positions 27 from_step 8511
-step 8511 objective last27 train_loss - train_ppl - avg_loss - valid_loss 3.2444 valid_ppl 25.65 valid_full_loss 3.1569 valid_full_ppl 23.50 tok_per_s - s_per_step - lr 0.00000000 gnorm 0.0000
-checkpoint 8600 written and read back byte-equal: /tmp/hslm/ckpt_8600.bin (4971796 bytes) + .state
-checkpoint 8700 written and read back byte-equal: /tmp/hslm/ckpt_8700.bin (4971796 bytes) + .state
-step 8750 objective last27 train_loss_last27 3.2914 train_ppl_last27 26.88 avg_loss_last27 3.2545 valid_loss 3.2532 valid_ppl 25.87 valid_full_loss 3.1781 valid_full_ppl 24.00 tok_per_s 202.3 s_per_step 8.8089 lr 0.00006007 gnorm 0.3519
-checkpoint 8800 written and read back byte-equal: /tmp/hslm/ckpt_8800.bin (4971796 bytes) + .state
-checkpoint 8900 written and read back byte-equal: /tmp/hslm/ckpt_8900.bin (4971796 bytes) + .state
-step 9000 objective last27 train_loss_last27 3.2293 train_ppl_last27 25.26 avg_loss_last27 3.2524 valid_loss 3.2553 valid_ppl 25.93 valid_full_loss 3.1690 valid_full_ppl 23.78 tok_per_s 234.8 s_per_step 7.5888 lr 0.00003910 gnorm 0.2953
-checkpoint 9000 written and read back byte-equal: /tmp/hslm/ckpt_9000.bin (4971796 bytes) + .state
-checkpoint 9100 written and read back byte-equal: /tmp/hslm/ckpt_9100.bin (4971796 bytes) + .state
-checkpoint 9200 written and read back byte-equal: /tmp/hslm/ckpt_9200.bin (4971796 bytes) + .state
-step 9250 objective last27 train_loss_last27 3.2330 train_ppl_last27 25.36 avg_loss_last27 3.2398 valid_loss 3.2375 valid_ppl 25.47 valid_full_loss 3.1615 valid_full_ppl 23.61 tok_per_s 222.0 s_per_step 8.0265 lr 0.00002257 gnorm 0.3295
-checkpoint 9300 written and read back byte-equal: /tmp/hslm/ckpt_9300.bin (4971796 bytes) + .state
-checkpoint 9400 written and read back byte-equal: /tmp/hslm/ckpt_9400.bin (4971796 bytes) + .state
-step 9500 objective last27 train_loss_last27 3.2553 train_ppl_last27 25.93 avg_loss_last27 3.2413 valid_loss 3.2385 valid_ppl 25.49 valid_full_loss 3.1585 valid_full_ppl 23.54 tok_per_s 214.3 s_per_step 8.3170 lr 0.00001064 gnorm 0.2746
-checkpoint 9500 written and read back byte-equal: /tmp/hslm/ckpt_9500.bin (4971796 bytes) + .state
-checkpoint 9600 written and read back byte-equal: /tmp/hslm/ckpt_9600.bin (4971796 bytes) + .state
+train_hslm: train_tokens 8557893 valid_tokens 7689354 nparam 2130138 batch 66 steps 13000 total 13000 warmup 2000 seed 1729 speed 2 loss_positions 27 from_step 10000
+step 10000 objective last27 train_loss - train_ppl - avg_loss - valid_loss 3.2401 valid_ppl 25.54 valid_full_loss 3.1489 valid_full_ppl 23.31 tok_per_s - s_per_step - lr 0.00000000 gnorm 0.0000
+checkpoint 10100 written and read back byte-equal: /tmp/hslm/ckpt_10100.bin (4971796 bytes) + .state
+checkpoint 10200 written and read back byte-equal: /tmp/hslm/ckpt_10200.bin (4971796 bytes) + .state
+step 10250 objective last27 train_loss_last27 3.3051 train_ppl_last27 27.25 avg_loss_last27 3.2628 valid_loss 3.2716 valid_ppl 26.35 valid_full_loss 3.1865 valid_full_ppl 24.20 tok_per_s 263.4 s_per_step 6.7658 lr 0.00014740 gnorm 0.3491
