@@ -155,3 +155,15 @@ RUNNER_V22_DONE 16:57:03
 [20:31:00] hf  ckpt_11100.state uploaded (per-save durability)
 [20:31:00] ws  ckpt_11100.bin sha OK
 [20:31:19] hf  ckpt_11100.bin uploaded (per-save durability)
+[20:43:22] ws  ckpt_11200.state sha OK
+[20:45:48] hf  ckpt_11200.state uploaded (per-save durability)
+[20:45:48] ws  ckpt_11200.bin sha OK
+[20:46:22] hf  ckpt_11200.bin uploaded (per-save durability)
+[20:56:24] ws  ckpt_11300.state sha OK
+[20:58:45] hf  ckpt_11300.state uploaded (per-save durability)
+[20:58:45] ws  ckpt_11300.bin sha OK
+[20:59:20] hf  ckpt_11300.bin uploaded (per-save durability)
+[21:08:22] ws  ckpt_11400.state sha OK
+[21:11:07] hf  ckpt_11400.state uploaded (per-save durability)
+[21:11:07] ws  ckpt_11400.bin sha OK
+[21:11:46] hf  ckpt_11400.bin uploaded (per-save durability)
