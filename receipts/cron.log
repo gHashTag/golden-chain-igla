@@ -43,3 +43,10 @@
 2026-12-14T17:39:58Z 3. workspace free: 354 GiB, external: NOT mounted
 2026-12-14T17:39:58Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
 2026-12-14T17:39:58Z === run end ===
+2026-12-14T17:44:35Z === run start (dry_run=1) ===
+2026-12-14T17:44:35Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T17:44:35Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T17:44:35Z    monitor v2.5: DOWN (owner note)
+2026-12-14T17:44:35Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T17:44:35Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T17:44:35Z === run end ===

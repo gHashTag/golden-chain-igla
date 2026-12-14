@@ -103,7 +103,7 @@ sync_ws(){ # workspace copy + verify; SHA failure after retry -> STOP
   if [ "${HF_UPLOAD:-1}" = "1" ]; then
     _step=$(echo "$b" | sed -nE 's/ckpt_([0-9]+)\..*/\1/p')
     _mile=0; case " $MILES " in *" ${_step} "*) _mile=1;; esac
-    if [ "$(_mile)" = "1" ]; then
+    if [ "$_mile" = "1" ]; then
       if command -v hf >/dev/null 2>&1 && hf upload playra/hslm-t27-2m "$OUT/$b" "$b" >/dev/null 2>&1; then
         HF_FAIL_STREAK=0; log "hf  $b uploaded (milestone, per-save durability)"
       else
