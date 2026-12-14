@@ -1,15 +1,20 @@
 #!/bin/bash
-# Runner v2.2 — Phase 3 block (8511 -> TARGET). Owner GO conditions 2026-12-14:
-#   1. external disk: MILESTONE checkpoints only (10000, 13000), preflight free-space
+# Runner v2.4 — Phase 3 block (8511 -> TARGET). Owner GO conditions 2026-12-14:
+#   1. external disk: MILESTONE checkpoints only (10000, 13000, 18000), preflight free-space
 #      check before every milestone copy; if a milestone does not fit -> STOP trainer,
 #      flag STOP_EXTSPACE, ask the owner. No partial copies (tmp name + mv).
 #   2. auto-resume with verification (T27S magic + nparam 2130138 + sha in manifest),
 #      trainer detached in a NEW SESSION via os.setsid() (detach_launch.py).
-#   3. stop conditions (named): NaN/inf loss; train_loss_last27 > 3.40 on two
+#   3. per-checkpoint HF upload (HF_UPLOAD=1): every save lands on the Hub with sha,
+#      so HF + API check is the durability instance per save (owner 2026-12-14).
+#   4. stop conditions (named): NaN/inf loss; train_loss_last27 > 3.40 on two
 #      consecutive eval prints; workspace SHA MISMATCH after one retry; io_fail != 0;
-#      trainer rc != 0. On any: kill trainer, write a STOP_* flag, report.
+#      trainer rc != 0. HF upload failures log HF_UPLOAD_FAIL but never stop training
+#      (workspace is primary; ext optional; HF failures are reported, not fatal).
 # Usage: run_phase3.sh <target_step>   (default 10000)
 set -u
+export PATH="$HOME/.local/bin:$PATH"
+HF_UPLOAD=1
 W=/Users/playra/golden-chain-igla-task
 OUT="$W/checkpoints/resume-2026-12-14"
 EXT="/Volumes/Video:Foto:Doc Playra/Mac-code-backup-playra-20261210/hslm-checkpoints-2026-12-14"
@@ -92,11 +97,23 @@ sync_ws(){ # workspace copy + verify; SHA failure after retry -> STOP
     [ "$a" != "$c" ] && { log "ws $b SHA MISMATCH after retry"; stop_run STOP_SHA; return 1; }
   fi
   log "ws  $b sha OK"
+  if [ "${HF_UPLOAD:-1}" = "1" ]; then
+    if command -v hf >/dev/null 2>&1; then
+      if hf upload playra/hslm-t27-2m "$OUT/$b" "$b" >/dev/null 2>&1; then
+        log "hf  $b uploaded (per-save durability)"
+      else
+        log "HF_UPLOAD FAIL $b"; touch "$FLAGS/HF_UPLOAD_FAIL"
+      fi
+    else
+      log "hf not found - skipping HF upload $b"
+    fi
+  fi
 }
 
+EXT_VOL="/Volumes/Video:Foto:Doc Playra"
 EXT_DISK_OK(){
-  diskutil info "$EXT" 2>/dev/null | grep -q "Mount Point" || return 1
-  mount | grep -qE " on $EXT " || return 1
+  # mount check on the VOLUME root (EXT is a subdir; the mount point is the volume root)
+  mount | grep -q " on $EXT_VOL " || return 1
   [ -d "$EXT" ] || return 1
   return 0
 }

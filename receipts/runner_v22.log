@@ -80,3 +80,35 @@ RUNNER_V22_DONE 16:57:03
 [18:59:01] ws  ckpt_10400.bin sha OK
 [19:11:03] ws  ckpt_10500.state sha OK
 [19:11:03] ws  ckpt_10500.bin sha OK
+[19:20:13] reject ckpt_10100.state: sha not in ws manifest
+[19:20:13] reject ckpt_10200.state: sha not in ws manifest
+[19:20:14] reject ckpt_10300.state: sha not in ws manifest
+[19:20:14] reject ckpt_10400.state: sha not in ws manifest
+[19:20:14] reject ckpt_10500.state: sha not in ws manifest
+[19:20:19] reject ckpt_10100.state: sha not in ws manifest
+[19:20:19] reject ckpt_10200.state: sha not in ws manifest
+[19:20:20] reject ckpt_10300.state: sha not in ws manifest
+[19:20:20] reject ckpt_10400.state: sha not in ws manifest
+[19:20:20] reject ckpt_10500.state: sha not in ws manifest
+[19:20:25] block: verified resume 10000 -> 13000
+[19:20:25] cfg: steps=13000 total=13000 resume=10000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 
+[19:20:25] trainer already running - attaching monitor
+[19:20:25] EXT_FAKE_DIR: /Volumes/Video:Foto:Doc Playra/Mac-code-backup-playra-20261210/hslm-checkpoints-2026-12-14 exists but the volume is not mounted - NOT a backup, not written to
+[19:22:25] reject ckpt_10100.state: sha not in ws manifest
+[19:22:26] reject ckpt_10200.state: sha not in ws manifest
+[19:22:26] reject ckpt_10300.state: sha not in ws manifest
+[19:22:26] reject ckpt_10400.state: sha not in ws manifest
+[19:22:26] reject ckpt_10500.state: sha not in ws manifest
+[19:22:32] reject ckpt_10100.state: sha not in ws manifest
+[19:22:32] reject ckpt_10200.state: sha not in ws manifest
+[19:22:32] reject ckpt_10300.state: sha not in ws manifest
+[19:22:32] reject ckpt_10400.state: sha not in ws manifest
+[19:22:33] reject ckpt_10500.state: sha not in ws manifest
+[19:22:33] reject ckpt_10600.state: sha not in ws manifest
+[19:22:38] block: verified resume 10000 -> 13000
+[19:22:38] cfg: steps=13000 total=13000 resume=10000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 
+[19:22:38] trainer already running - attaching monitor
+[19:22:38] ws  ckpt_10600.state sha OK
+[19:25:21] hf  ckpt_10600.state uploaded (per-save durability)
+[19:25:21] ws  ckpt_10600.bin sha OK
+[19:25:48] hf  ckpt_10600.bin uploaded (per-save durability)

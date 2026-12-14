@@ -7,3 +7,4 @@ checkpoint 10300 written and read back byte-equal: /tmp/hslm/ckpt_10300.bin (497
 checkpoint 10400 written and read back byte-equal: /tmp/hslm/ckpt_10400.bin (4971796 bytes) + .state
 step 10500 objective last27 train_loss_last27 3.2239 train_ppl_last27 25.13 avg_loss_last27 3.2421 valid_loss 3.2749 valid_ppl 26.44 valid_full_loss 3.1648 valid_full_ppl 23.68 tok_per_s 256.3 s_per_step 6.9532 lr 0.00012310 gnorm 0.3248
 checkpoint 10500 written and read back byte-equal: /tmp/hslm/ckpt_10500.bin (4971796 bytes) + .state
+checkpoint 10600 written and read back byte-equal: /tmp/hslm/ckpt_10600.bin (4971796 bytes) + .state
