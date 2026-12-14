@@ -4,31 +4,71 @@ W=/Users/playra/golden-chain-igla-task
 LOG="$W/receipts/run_phase3.log"
 CFG=/tmp/hslm/train.cfg
 FLAGS="$W/receipts/flags"
+OUT="$W/checkpoints/resume-2026-12-14"
+
+if [ -t 1 ]; then
+  C0=$'\033[0m'; CB=$'\033[1m'; CC=$'\033[36m'; CG=$'\033[32m'; CY=$'\033[33m'; CR=$'\033[31m'; CD=$'\033[2m'
+else
+  C0=; CB=; CC=; CG=; CY=; CR=; CD=
+fi
+
+spark(){ # spark: numbers on stdin -> unicode sparkline
+  awk 'BEGIN{min=1e9;max=-1e9}{v[NR]=$1; if($1<min)min=$1; if($1>max)max=$1}
+       END{ if(NR==0){print "-"; exit}
+            chars=" .:-=+*#%@"; out=""
+            for(i=1;i<=NR;i++){ d=max-min; if(d<=0)d=1
+              k=int((v[i]-min)/d*9.999); if(k>9)k=9; if(k<0)k=0
+              out=out substr(chars,k+1,1) }
+            print out }'
+}
+
+bar(){ # bar current total width -> bar + percent
+  awk -v c="$1" -v t="$2" -v w=32 'BEGIN{
+    if (t<=0) t=1;
+    f=(c>t?w:int(c/t*w));
+    s=""; for(i=0;i<w;i++) s = s (i<f ? "█" : "░");
+    p = (c>=t ? 100 : int(c/t*100));
+    printf "%s %d/%d (%d%%)", s, c, t, p }'
+}
+
+eta(){ # eta remaining steps * s_per_step
+  awk -v r="$1" -v s="$2" 'BEGIN{
+    if (r<=0 || s+0<=0) { print "done"; exit }
+    m = r*s/60; h=int(m/60); mm=int(m%60);
+    if (h>0) printf "%dh %dm left", h, mm; else printf "%dm left", mm }'
+}
 
 tri_status(){
+  local step total from tl vl tps sps el trn mon flags ck_tmp ck_ws synced eta_s
   step=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{print $2}')
-  [ -z "$step" ] && step="?"
   total=$(grep -m1 -oE "^steps=[0-9]+" "$CFG" 2>/dev/null | cut -d= -f2)
   [ -z "$total" ] && total=$(grep -m1 -oE "steps [0-9]+ total [0-9]+" "$LOG" 2>/dev/null | awk '{print $4}')
+  [ -z "$step" ] && step=0
+  [ -z "$total" ] && total=0
+  from=$(grep -oE "from_step [0-9]+" "$LOG" 2>/dev/null | tail -1 | awk '{print $2}')
   tl=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{for(i=1;i<=NF;i++) if($i=="train_loss_last27") print $(i+1)}')
   vl=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{for(i=1;i<=NF;i++) if($i=="valid_loss") print $(i+1)}')
   tps=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{for(i=1;i<=NF;i++) if($i=="tok_per_s") print $(i+1)}')
   sps=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{for(i=1;i<=NF;i++) if($i=="s_per_step") print $(i+1)}')
-  # resume header (from_step / target)
-  hdr=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1)
-  from=$(grep -oE "from_step [0-9]+" "$LOG" 2>/dev/null | tail -1 | awk '{print $2}')
-  ckpts=$(ls /tmp/hslm/ckpt_* 2>/dev/null | wc -l | tr -d ' ')
-  synced=$(ls "$W/checkpoints/resume-2026-12-14"/ckpt_* 2>/dev/null | wc -l | tr -d ' ')
-  mon=$(pgrep -f "run_phase3.sh" >/dev/null && echo up || echo down)
-  trn=$(pgrep -x train_hslm >/dev/null && echo up || echo done)
-  eta=""
-  if [ "$step" != "?" ] && [ -n "$total" ] && [ -n "$sps" ] && [ "$step" -lt "$total" ] 2>/dev/null; then
-    eta=$(awk -v r=$((total - step)) -v s="$sps" 'BEGIN{ if (s+0>0) printf "%dm left", r*s/60; else printf "?" }')
-  fi
-  printf 'step %s/%s  from %s\n  train_last27 %s  valid_loss %s  tok/s %s  s/step %s  eta %s\n' \
-    "$step" "${total:-?}" "${from:-?}" "${tl:--}" "${vl:--}" "${tps:--}" "${sps:--}" "${eta:-done}"
-  printf 'trainer: %s  monitor: %s  ckpts tmp/ws: %s/%s  flags: %s\n' \
-    "$trn" "$mon" "$ckpts" "$synced" "$(ls "$FLAGS"/STOP_* "$FLAGS"/EXT_* 2>/dev/null | xargs -n1 basename 2>/dev/null | tr '\n' ' ' | sed 's/^$/none/')"
+  spv=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -12 | awk '{for(i=1;i<=NF;i++) if($i=="valid_loss") print $(i+1)}' | spark)
+  spt=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -12 | awk '{for(i=1;i<=NF;i++) if($i=="train_loss_last27") print $(i+1)}' | spark)
+  trn=$(pgrep -x train_hslm >/dev/null && echo "${CG}up${C0}" || echo "${CR}done${C0}")
+  mon=$(pgrep -f "run_phase3.sh" >/dev/null && echo "${CG}up${C0}" || echo "${CY}down${C0}")
+  flags=$(ls "$FLAGS"/STOP_* "$FLAGS"/EXT_* 2>/dev/null | xargs -n1 basename 2>/dev/null | tr '\n' ' ')
+  [ -z "$flags" ] && flags="${CG}none${C0}"
+  ck_tmp=$(ls /tmp/hslm/ckpt_* 2>/dev/null | wc -l | tr -d ' ')
+  ck_ws=$(ls "$OUT"/ckpt_* 2>/dev/null | wc -l | tr -d ' ')
+  synced=$(ls -t "$OUT"/ckpt_* 2>/dev/null | head -1 | xargs -n1 basename 2>/dev/null)
+  el=$(pgrep -x train_hslm >/dev/null && ps -o etime= -p "$(pgrep -x train_hslm | head -1)" | tr -d ' ')
+  eta_s=$(eta $(( ${total:-0} - ${step:-0} )) "${sps:-0}")
+
+  printf '\n%sIGLA-HSLM%s  block %s → %s%s\n' "$CB" "$C0" "${from:-?}" "${total:-?}" "$C0"
+  printf '  %s\n' "$(bar "$step" "$total" | sed "s/^/${CC}/; s/\x1b\[36m//")"
+  printf '  %strain_last27%s %s    %svalid_loss%s %s   %stok/s%s %s   %ss/step%s %s\n' \
+    "$CB" "$C0" "${tl:-–}" "$CB" "$C0" "${vl:-–}" "$CB" "$C0" "${tps:-–}" "$CB" "$C0" "${sps:-–}"
+  printf '  trend valid: %s   train: %s\n' "$spv" "$spt"
+  printf '  trainer %s   monitor %s   ckpts tmp/ws %s/%s   last synced %s\n' "$trn" "$mon" "$ck_tmp" "$ck_ws" "${synced:-none}"
+  printf '  elapsed %s   eta %s   flags: %s\n\n' "${el:-–}" "$eta_s" "$flags"
 }
 
 case "${1:-status}" in
