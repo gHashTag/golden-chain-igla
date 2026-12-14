@@ -12,10 +12,11 @@ one eval and comparing (if it ever differs, that becomes the story).
 ### Determinism verification (repeat eval on 10000)
 - Repeat eval launched 2026-12-14 on ckpt_10000 with the SAME old binary (sha 78dabff1…),
   same cfg (eval-only, 19,683 windows), log `receipts/fulleval_10000_repeat.log`.
-- Result recorded here when it completes: the four metrics must equal the first eval
-  (3.2148 / 24.90 / 3.2247 / 25.15) bit-for-bit. If they match, the ±0.005 s4 tolerance
-  rests on measurement, not assumption. If they differ, the eval is not deterministic and
-  the s4 gate must use paired evals (s2 and s4 each run twice) instead.
+- RESULT (2026-12-14): the repeat printed identical metrics — valid_loss 3.2148 / valid_ppl
+  24.90 / valid_full_loss 3.2247 / valid_full_ppl 25.15 — same as the first eval, at the
+  printed precision (all four, 4 decimals). The full eval is deterministic; the ±0.005 s4
+  tolerance therefore rests on measurement, not assumption. (If a future gate shows a
+  difference under load, the gate switches to paired evals instead.)
 
 ## s4 gate (13000→13500, int8 matmuls)
 - Reference: s2 run 13000→13500, full eval at 13500 (valid_loss, full_loss) AND at 13000

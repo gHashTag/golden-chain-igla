@@ -151,3 +151,7 @@ RUNNER_V22_DONE 16:57:03
 [20:20:13] block: verified resume 10000 -> 13000
 [20:20:13] cfg: steps=13000 total=13000 resume=10000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 
 [20:20:13] trainer already running - attaching monitor
+[20:29:16] ws  ckpt_11100.state sha OK
+[20:31:00] hf  ckpt_11100.state uploaded (per-save durability)
+[20:31:00] ws  ckpt_11100.bin sha OK
+[20:31:19] hf  ckpt_11100.bin uploaded (per-save durability)
