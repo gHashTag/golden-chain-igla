@@ -3,3 +3,7 @@ step 10000 objective last27 train_loss - train_ppl - avg_loss - valid_loss 3.240
 checkpoint 10100 written and read back byte-equal: /tmp/hslm/ckpt_10100.bin (4971796 bytes) + .state
 checkpoint 10200 written and read back byte-equal: /tmp/hslm/ckpt_10200.bin (4971796 bytes) + .state
 step 10250 objective last27 train_loss_last27 3.3051 train_ppl_last27 27.25 avg_loss_last27 3.2628 valid_loss 3.2716 valid_ppl 26.35 valid_full_loss 3.1865 valid_full_ppl 24.20 tok_per_s 263.4 s_per_step 6.7658 lr 0.00014740 gnorm 0.3491
+checkpoint 10300 written and read back byte-equal: /tmp/hslm/ckpt_10300.bin (4971796 bytes) + .state
+checkpoint 10400 written and read back byte-equal: /tmp/hslm/ckpt_10400.bin (4971796 bytes) + .state
+step 10500 objective last27 train_loss_last27 3.2239 train_ppl_last27 25.13 avg_loss_last27 3.2421 valid_loss 3.2749 valid_ppl 26.44 valid_full_loss 3.1648 valid_full_ppl 23.68 tok_per_s 256.3 s_per_step 6.9532 lr 0.00012310 gnorm 0.3248
+checkpoint 10500 written and read back byte-equal: /tmp/hslm/ckpt_10500.bin (4971796 bytes) + .state

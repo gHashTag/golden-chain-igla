@@ -74,3 +74,9 @@ RUNNER_V22_DONE 16:57:03
 [18:24:53] ws  ckpt_10100.bin sha OK
 [18:35:56] ws  ckpt_10200.state sha OK
 [18:35:56] ws  ckpt_10200.bin sha OK
+[18:47:58] ws  ckpt_10300.state sha OK
+[18:47:58] ws  ckpt_10300.bin sha OK
+[18:59:00] ws  ckpt_10400.state sha OK
+[18:59:01] ws  ckpt_10400.bin sha OK
+[19:11:03] ws  ckpt_10500.state sha OK
+[19:11:03] ws  ckpt_10500.bin sha OK
