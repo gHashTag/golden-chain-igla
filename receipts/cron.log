@@ -1,0 +1,38 @@
+2026-12-14T17:12:46Z === run start (dry_run=1) ===
+2026-12-14T17:12:46Z 1. block B alive, step 12750 (was 0) - OK
+2026-12-14T17:12:46Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T17:12:46Z    monitor v2.5: up
+2026-12-14T17:12:46Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T17:12:46Z    swap: total = 2048.00M  used = 906.94M  free = 1141.06M  (encrypted)
+2026-12-14T17:12:46Z 4. consistency check (2h)
+2026-12-14T17:12:46Z ESCALATE: ws ckpt_12900 sha256 NOT in manifest - mismatch
+2026-12-14T17:12:46Z ESCALATE: ws ckpt_12900 sha256 NOT in manifest - mismatch
+2026-12-14T17:12:47Z ESCALATE: HF ckpt_12900.state sha1 != ws sha1 - mismatch
+2026-12-14T17:12:47Z ESCALATE: HF ckpt_12900.state sha1 != ws sha1 - mismatch
+2026-12-14T17:12:47Z === run end ===
+2026-12-14T17:19:27Z === run start (dry_run=1) ===
+2026-12-14T17:19:27Z 1. block B alive, step 12750 unchanged since last run
+2026-12-14T17:19:27Z DRY-RUN: would: restart block B from newest ws checkpoint via runner (same binary/cfg mode)
+2026-12-14T17:19:27Z    restarting block B once (resume from newest ws checkpoint, same binary/cfg)
+/Users/playra/golden-chain-igla-task/scripts/run_phase3.sh: line 106: _mile: command not found
+2026-12-14T17:25:39Z === run start (dry_run=1) ===
+2026-12-14T17:25:39Z 1. block B alive, step 13000 (was 12750) - OK
+2026-12-14T17:25:39Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T17:25:40Z    monitor v2.5: DOWN (owner note)
+2026-12-14T17:25:40Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T17:25:40Z    swap: total = 2048.00M  used = 906.94M  free = 1141.06M  (encrypted)
+2026-12-14T17:25:40Z === run end ===
+2026-12-14T17:26:18Z === run start (dry_run=1) ===
+2026-12-14T17:26:18Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T17:26:18Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T17:26:18Z    monitor v2.5: DOWN (owner note)
+2026-12-14T17:26:18Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T17:26:18Z    swap: total = 2048.00M  used = 906.94M  free = 1141.06M  (encrypted)
+2026-12-14T17:26:19Z === run end ===
+2026-12-14T17:26:33Z === run start (dry_run=1) ===
+2026-12-14T17:26:33Z 1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2026-12-14T17:26:33Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T17:26:33Z    monitor v2.5: DOWN (owner note)
+2026-12-14T17:26:33Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T17:26:33Z    swap: total = 2048.00M  used = 906.94M  free = 1141.06M  (encrypted)
+2026-12-14T17:26:33Z === run end ===

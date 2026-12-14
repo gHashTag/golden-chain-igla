@@ -167,3 +167,130 @@ RUNNER_V22_DONE 16:57:03
 [21:11:07] hf  ckpt_11400.state uploaded (per-save durability)
 [21:11:07] ws  ckpt_11400.bin sha OK
 [21:11:46] hf  ckpt_11400.bin uploaded (per-save durability)
+[21:20:48] ws  ckpt_11500.state sha OK
+[21:24:28] hf  ckpt_11500.state uploaded (per-save durability)
+[21:24:28] ws  ckpt_11500.bin sha OK
+[21:24:52] hf  ckpt_11500.bin uploaded (per-save durability)
+[21:32:54] ws  ckpt_11600.state sha OK
+[21:35:57] hf  ckpt_11600.state uploaded (per-save durability)
+[21:35:57] ws  ckpt_11600.bin sha OK
+[21:36:24] hf  ckpt_11600.bin uploaded (per-save durability)
+[21:44:26] ws  ckpt_11700.state sha OK
+[21:46:03] hf  ckpt_11700.state uploaded (per-save durability)
+[21:46:03] ws  ckpt_11700.bin sha OK
+[21:46:25] hf  ckpt_11700.bin uploaded (per-save durability)
+[21:56:28] ws  ckpt_11800.state sha OK
+[21:58:28] hf  ckpt_11800.state uploaded (per-save durability)
+[21:58:28] ws  ckpt_11800.bin sha OK
+[21:58:51] hf  ckpt_11800.bin uploaded (per-save durability)
+[22:07:54] ws  ckpt_11900.state sha OK
+[22:09:43] hf  ckpt_11900.state uploaded (per-save durability)
+[22:09:43] ws  ckpt_11900.bin sha OK
+[22:10:08] hf  ckpt_11900.bin uploaded (per-save durability)
+[22:19:10] ws  ckpt_12000.state sha OK
+[22:22:23] hf  ckpt_12000.state uploaded (per-save durability)
+[22:22:23] ws  ckpt_12000.bin sha OK
+[22:22:58] hf  ckpt_12000.bin uploaded (per-save durability)
+[22:32:01] ws  ckpt_12100.state sha OK
+[22:33:49] hf  ckpt_12100.state uploaded (per-save durability)
+[22:33:49] ws  ckpt_12100.bin sha OK
+[22:34:13] hf  ckpt_12100.bin uploaded (per-save durability)
+[22:44:16] ws  ckpt_12200.state sha OK
+[22:45:30] hf  ckpt_12200.state uploaded (per-save durability)
+[22:45:30] ws  ckpt_12200.bin sha OK
+[22:45:53] hf  ckpt_12200.bin uploaded (per-save durability)
+[22:56:56] ws  ckpt_12300.state sha OK
+[22:58:30] hf  ckpt_12300.state uploaded (per-save durability)
+[22:58:30] ws  ckpt_12300.bin sha OK
+[22:59:28] hf  ckpt_12300.bin uploaded (per-save durability)
+[23:09:31] ws  ckpt_12400.state sha OK
+[23:12:39] hf  ckpt_12400.state uploaded (per-save durability)
+[23:12:39] ws  ckpt_12400.bin sha OK
+[23:13:13] hf  ckpt_12400.bin uploaded (per-save durability)
+[23:22:16] ws  ckpt_12500.state sha OK
+[23:31:07] hf  ckpt_12500.state uploaded (per-save durability)
+[23:31:07] ws  ckpt_12500.bin sha OK
+[23:31:35] hf  ckpt_12500.bin uploaded (per-save durability)
+[23:33:36] ws  ckpt_12600.state sha OK
+[23:35:28] hf  ckpt_12600.state uploaded (per-save durability)
+[23:35:28] ws  ckpt_12600.bin sha OK
+[23:35:50] hf  ckpt_12600.bin uploaded (per-save durability)
+[23:44:53] ws  ckpt_12700.state sha OK
+[23:48:02] hf  ckpt_12700.state uploaded (per-save durability)
+[23:48:02] ws  ckpt_12700.bin sha OK
+[23:48:31] hf  ckpt_12700.bin uploaded (per-save durability)
+[23:56:33] ws  ckpt_12800.state sha OK
+[23:58:09] hf  ckpt_12800.state uploaded (per-save durability)
+[23:58:09] ws  ckpt_12800.bin sha OK
+[23:58:33] hf  ckpt_12800.bin uploaded (per-save durability)
+[00:09:37] ws  ckpt_12900.state sha OK
+[00:12:04] hf  ckpt_12900.state uploaded (per-save durability)
+[00:12:05] ws  ckpt_12900.bin sha OK
+[00:12:32] hf  ckpt_12900.bin uploaded (per-save durability)
+[00:19:28] reject ckpt_10100.state: sha not in ws manifest
+[00:19:28] reject ckpt_10200.state: sha not in ws manifest
+[00:19:29] reject ckpt_10300.state: sha not in ws manifest
+[00:19:29] reject ckpt_10400.state: sha not in ws manifest
+[00:19:29] reject ckpt_10500.state: sha not in ws manifest
+[00:19:29] reject ckpt_10600.state: sha not in ws manifest
+[00:19:30] reject ckpt_10700.state: sha not in ws manifest
+[00:19:30] reject ckpt_10800.state: sha not in ws manifest
+[00:19:30] reject ckpt_10900.state: sha not in ws manifest
+[00:19:30] reject ckpt_11000.state: sha not in ws manifest
+[00:19:31] reject ckpt_11100.state: sha not in ws manifest
+[00:19:31] reject ckpt_11200.state: sha not in ws manifest
+[00:19:31] reject ckpt_11300.state: sha not in ws manifest
+[00:19:31] reject ckpt_11400.state: sha not in ws manifest
+[00:19:32] reject ckpt_11500.state: sha not in ws manifest
+[00:19:32] reject ckpt_11600.state: sha not in ws manifest
+[00:19:32] reject ckpt_11700.state: sha not in ws manifest
+[00:19:32] reject ckpt_11800.state: sha not in ws manifest
+[00:19:33] reject ckpt_11900.state: sha not in ws manifest
+[00:19:33] reject ckpt_12000.state: sha not in ws manifest
+[00:19:33] reject ckpt_12100.state: sha not in ws manifest
+[00:19:33] reject ckpt_12200.state: sha not in ws manifest
+[00:19:34] reject ckpt_12300.state: sha not in ws manifest
+[00:19:34] reject ckpt_12400.state: sha not in ws manifest
+[00:19:34] reject ckpt_12500.state: sha not in ws manifest
+[00:19:34] reject ckpt_12600.state: sha not in ws manifest
+[00:19:35] reject ckpt_12700.state: sha not in ws manifest
+[00:19:35] reject ckpt_12800.state: sha not in ws manifest
+[00:19:35] reject ckpt_12900.state: sha not in ws manifest
+[00:19:41] reject ckpt_10100.state: sha not in ws manifest
+[00:19:42] reject ckpt_10200.state: sha not in ws manifest
+[00:19:42] reject ckpt_10300.state: sha not in ws manifest
+[00:19:42] reject ckpt_10400.state: sha not in ws manifest
+[00:19:42] reject ckpt_10500.state: sha not in ws manifest
+[00:19:43] reject ckpt_10600.state: sha not in ws manifest
+[00:19:43] reject ckpt_10700.state: sha not in ws manifest
+[00:19:43] reject ckpt_10800.state: sha not in ws manifest
+[00:19:44] reject ckpt_10900.state: sha not in ws manifest
+[00:19:44] reject ckpt_11000.state: sha not in ws manifest
+[00:19:44] reject ckpt_11100.state: sha not in ws manifest
+[00:19:44] reject ckpt_11200.state: sha not in ws manifest
+[00:19:45] reject ckpt_11300.state: sha not in ws manifest
+[00:19:45] reject ckpt_11400.state: sha not in ws manifest
+[00:19:45] reject ckpt_11500.state: sha not in ws manifest
+[00:19:45] reject ckpt_11600.state: sha not in ws manifest
+[00:19:46] reject ckpt_11700.state: sha not in ws manifest
+[00:19:46] reject ckpt_11800.state: sha not in ws manifest
+[00:19:46] reject ckpt_11900.state: sha not in ws manifest
+[00:19:46] reject ckpt_12000.state: sha not in ws manifest
+[00:19:47] reject ckpt_12100.state: sha not in ws manifest
+[00:19:47] reject ckpt_12200.state: sha not in ws manifest
+[00:19:47] reject ckpt_12300.state: sha not in ws manifest
+[00:19:47] reject ckpt_12400.state: sha not in ws manifest
+[00:19:48] reject ckpt_12500.state: sha not in ws manifest
+[00:19:48] reject ckpt_12600.state: sha not in ws manifest
+[00:19:48] reject ckpt_12700.state: sha not in ws manifest
+[00:19:48] reject ckpt_12800.state: sha not in ws manifest
+[00:19:49] reject ckpt_12900.state: sha not in ws manifest
+[00:19:55] block: verified resume 10000 -> 13000
+[00:19:55] cfg: steps=13000 total=13000 resume=10000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 
+[00:19:55] trainer already running - attaching monitor
+[00:21:59] ws  ckpt_13000.state sha OK
+[00:22:38] ws  ckpt_13000.bin sha OK
+[00:23:11] hf  ckpt_13000.bin uploaded (per-save durability)
+[00:23:22] trainer finished: done steps 3000 objective last27 train_s 21994.47 s_per_step 7.3315 tok_per_s 243.1 first_loss 3.2832 last_loss 3.2449 wall_s 22133.50 io_fail 0 rc 0
+[00:23:22] no stop flags - clean block
+RUNNER_V22_DONE 00:23:22
