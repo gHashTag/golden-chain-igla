@@ -128,3 +128,26 @@ RUNNER_V22_DONE 16:57:03
 [20:15:56] hf  ckpt_11000.state uploaded (per-save durability)
 [20:15:56] ws  ckpt_11000.bin sha OK
 [20:16:24] hf  ckpt_11000.bin uploaded (per-save durability)
+[20:19:44] reject ckpt_10100.state: sha not in ws manifest
+[20:19:44] reject ckpt_10200.state: sha not in ws manifest
+[20:19:44] reject ckpt_10300.state: sha not in ws manifest
+[20:19:45] reject ckpt_10400.state: sha not in ws manifest
+[20:19:45] reject ckpt_10500.state: sha not in ws manifest
+[20:19:46] reject ckpt_10600.state: sha not in ws manifest
+[20:19:46] reject ckpt_10700.state: sha not in ws manifest
+[20:19:47] reject ckpt_10800.state: sha not in ws manifest
+[20:19:47] reject ckpt_10900.state: sha not in ws manifest
+[20:19:48] reject ckpt_11000.state: sha not in ws manifest
+[20:19:58] reject ckpt_10100.state: sha not in ws manifest
+[20:19:59] reject ckpt_10200.state: sha not in ws manifest
+[20:20:00] reject ckpt_10300.state: sha not in ws manifest
+[20:20:00] reject ckpt_10400.state: sha not in ws manifest
+[20:20:01] reject ckpt_10500.state: sha not in ws manifest
+[20:20:01] reject ckpt_10600.state: sha not in ws manifest
+[20:20:02] reject ckpt_10700.state: sha not in ws manifest
+[20:20:03] reject ckpt_10800.state: sha not in ws manifest
+[20:20:03] reject ckpt_10900.state: sha not in ws manifest
+[20:20:04] reject ckpt_11000.state: sha not in ws manifest
+[20:20:13] block: verified resume 10000 -> 13000
+[20:20:13] cfg: steps=13000 total=13000 resume=10000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 
+[20:20:13] trainer already running - attaching monitor

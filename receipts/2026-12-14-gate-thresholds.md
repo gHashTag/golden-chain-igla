@@ -25,10 +25,16 @@ one eval and comparing (if it ever differs, that becomes the story).
   (a) reference learns: s2 valid_loss(13500) < s2 valid_loss(13000) (the segment actually trains);
   (b) |Δ valid_loss| <= 0.005 AND |Δ full_loss| <= 0.005 relative to the s2 13500 eval
       (no worsening beyond tolerance);
-  (c) direction/trend: s4's improvement over the segment is not less than the s2 improvement
-      minus 0.005, i.e. (V2_13000 − V4_13500) >= (V2_13000 − V2_13500) − 0.005 —
-      s4 must not lag behind s2 in trend (this is what separates "learning" from "no learning";
-      a bare |Δ| <= 0.005 would also accept a run that learned nothing);
+  (c) s4 itself learns: with both runs starting from the SAME 13000 checkpoint (sha256
+      recorded in the gate log; the shared, deterministic 13000 eval is V0), require
+      V0 − V4_13500 >= ε, where ε is a pre-declared minimum s4 progress on this segment
+      (default ε = 0.5 × (V0 − V2_13500), i.e. half of the s2 progress; fixed before the
+      s4 run starts). This rejects an s4 that learned nothing — note the earlier (c)
+      simplified to V4_13500 <= V2_13500 + 0.005 (only the one-sided half of (b)) and
+      did not test s4's own progress;
+  (c2) same start: s2 and s4 must both resume from the identical 13000 checkpoint
+      (sha256 recorded); if the starting checkpoints differ, the run is void and redone.
+      With a shared start and deterministic eval, V4_13000 == V2_13000 == V0;
   (d) the 500-step train-loss curve stays within the s2 run's observed band (no divergence);
   (e) no NaN/inf, clean completion (rc 0, io_fail 0).
 - The 0.005 figures are pre-declared (same scale as GATE-RULES); if the s2 reference is
