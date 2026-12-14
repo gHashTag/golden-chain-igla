@@ -9,14 +9,30 @@ weights/windows — expected deterministic, so any s2-vs-s4 delta at 13500 is tr
 (int8 numerics), not eval noise. Determinism itself is verified at the gate by re-running
 one eval and comparing (if it ever differs, that becomes the story).
 
+### Determinism verification (repeat eval on 10000)
+- Repeat eval launched 2026-12-14 on ckpt_10000 with the SAME old binary (sha 78dabff1…),
+  same cfg (eval-only, 19,683 windows), log `receipts/fulleval_10000_repeat.log`.
+- Result recorded here when it completes: the four metrics must equal the first eval
+  (3.2148 / 24.90 / 3.2247 / 25.15) bit-for-bit. If they match, the ±0.005 s4 tolerance
+  rests on measurement, not assumption. If they differ, the eval is not deterministic and
+  the s4 gate must use paired evals (s2 and s4 each run twice) instead.
+
 ## s4 gate (13000→13500, int8 matmuls)
-- Reference: s2 run 13000→13500, full eval at 13500 (valid_loss, full_loss).
+- Reference: s2 run 13000→13500, full eval at 13500 (valid_loss, full_loss) AND at 13000
+  (the starting point, so the improvement is measurable).
 - Treatment: s4 run 13000→13500, full eval at 13500 (same protocol).
-- ADOPT iff, relative to the s2 13500 eval: |Δ valid_loss| <= 0.005 AND |Δ full_loss| <= 0.005,
-  AND the 500-step train-loss curve stays within the s2 run's own observed band
-  (no divergence trend), AND no NaN/inf, AND block completes cleanly (rc 0, io_fail 0).
-- The 0.005 figures are the pre-declared numbers (same scale as GATE-RULES); if the s2
-  reference itself is later re-run and differs, re-declare here before starting s4.
+- ADOPT iff ALL hold:
+  (a) reference learns: s2 valid_loss(13500) < s2 valid_loss(13000) (the segment actually trains);
+  (b) |Δ valid_loss| <= 0.005 AND |Δ full_loss| <= 0.005 relative to the s2 13500 eval
+      (no worsening beyond tolerance);
+  (c) direction/trend: s4's improvement over the segment is not less than the s2 improvement
+      minus 0.005, i.e. (V2_13000 − V4_13500) >= (V2_13000 − V2_13500) − 0.005 —
+      s4 must not lag behind s2 in trend (this is what separates "learning" from "no learning";
+      a bare |Δ| <= 0.005 would also accept a run that learned nothing);
+  (d) the 500-step train-loss curve stays within the s2 run's observed band (no divergence);
+  (e) no NaN/inf, clean completion (rc 0, io_fail 0).
+- The 0.005 figures are pre-declared (same scale as GATE-RULES); if the s2 reference is
+  re-run and differs, re-declare here before starting s4.
 
 ## s3 gate (KV reuse, claimed bit-exact vs s2)
 - Rebuild to a NEW binary first (do not replace the block-B binary).

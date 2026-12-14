@@ -15,6 +15,9 @@
 set -u
 export PATH="$HOME/.local/bin:$PATH"
 HF_UPLOAD=1
+HF_EVERY=1          # per-save upload every N steps (5 = every 500; milestones always)
+HF_FAIL_MAX=3       # consecutive per-save failures before backing off (loud)
+HF_FAIL_STREAK=0
 W=/Users/playra/golden-chain-igla-task
 OUT="$W/checkpoints/resume-2026-12-14"
 EXT="/Volumes/Video:Foto:Doc Playra/Mac-code-backup-playra-20261210/hslm-checkpoints-2026-12-14"
@@ -98,14 +101,24 @@ sync_ws(){ # workspace copy + verify; SHA failure after retry -> STOP
   fi
   log "ws  $b sha OK"
   if [ "${HF_UPLOAD:-1}" = "1" ]; then
-    if command -v hf >/dev/null 2>&1; then
-      if hf upload playra/hslm-t27-2m "$OUT/$b" "$b" >/dev/null 2>&1; then
-        log "hf  $b uploaded (per-save durability)"
+    _step=$(echo "$b" | sed -nE 's/ckpt_([0-9]+)\..*/\1/p')
+    _mile=0; case " $MILES " in *" ${_step} "*) _mile=1;; esac
+    if [ "$(_mile)" = "1" ]; then
+      if command -v hf >/dev/null 2>&1 && hf upload playra/hslm-t27-2m "$OUT/$b" "$b" >/dev/null 2>&1; then
+        HF_FAIL_STREAK=0; log "hf  $b uploaded (milestone, per-save durability)"
       else
-        log "HF_UPLOAD FAIL $b"; touch "$FLAGS/HF_UPLOAD_FAIL"
+        HF_FAIL_STREAK=$((HF_FAIL_STREAK+1)); touch "$FLAGS/HF_UPLOAD_FAIL"
+        log "HF_UPLOAD FAIL (milestone $b, streak $HF_FAIL_STREAK) - LOUD: milestone upload failing"
+      fi
+    elif [ "$HF_FAIL_STREAK" -lt "${HF_FAIL_MAX:-3}" ] && [ -n "${_step:-}" ] && [ $(( _step % ${HF_EVERY:-1} )) -eq 0 ]; then
+      if command -v hf >/dev/null 2>&1 && hf upload playra/hslm-t27-2m "$OUT/$b" "$b" >/dev/null 2>&1; then
+        HF_FAIL_STREAK=0; log "hf  $b uploaded (per-save durability)"
+      else
+        HF_FAIL_STREAK=$((HF_FAIL_STREAK+1)); touch "$FLAGS/HF_UPLOAD_FAIL"
+        log "HF_UPLOAD FAIL $b (streak $HF_FAIL_STREAK/$HF_FAIL_MAX) - loud, backing off per-save uploads"
       fi
     else
-      log "hf not found - skipping HF upload $b"
+      log "HF_UPLOAD_BACKOFF streak=$HF_FAIL_STREAK - skipping per-save $b (milestones still attempted)"
     fi
   fi
 }
