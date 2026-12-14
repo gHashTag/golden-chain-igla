@@ -37,3 +37,14 @@ one eval and comparing (if it ever differs, that becomes the story).
 Every checkpoint save is uploaded to HF (playra/hslm-t27-2m) with sha, so HF + API check is
 the durability instance per save; workspace is primary, external disk optional third copy.
 HF upload failure logs HF_UPLOAD_FAIL and is reported — it does not stop training.
+
+## Build v2 + self-tests (2026-12-14 20:17)
+- New binary `build/train_hslm_v2` (from current source, zig 0.16.0, ReleaseFast),
+  sha256 `316250b75afa57b41702e62cf37b397be1c04996fd4ac4891e804e0cfbbdd134`.
+  The block-B binary (`train_hslm`, sha256 `78dabff1…`) is unchanged and still in use.
+- `zig test` on the source: **42/42 pass**, including: threads 1/2/3 give one step the same
+  bits at speed 2 and 3; 1 vs 3 threads the same bits at speed 4; resume-then-continue
+  matches the control to the bit; state digest catches a flipped byte; corrupted/wrong-version
+  checkpoints refused; finite-difference gradient checks pass.
+- These are correctness gates. The s3 speed A/B and the s4/threads data gates still wait
+  for block B to finish (owner rule: no measurements during block B).
