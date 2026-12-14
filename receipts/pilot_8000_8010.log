@@ -1,0 +1,23 @@
+train_hslm: train_tokens 8557893 valid_tokens 7689354 nparam 2130138 batch 66 steps 8010 total 8010 warmup 2000 seed 1729 speed 2 loss_positions 27 from_step 8000
+step 8000 objective last27 train_loss - train_ppl - avg_loss - valid_loss 3.2292 valid_ppl 25.26 valid_full_loss 3.2352 valid_full_ppl 25.41 tok_per_s - s_per_step - lr 0.00000000 gnorm 0.0000
+step 8010 objective last27 train_loss_last27 3.3169 train_ppl_last27 27.57 avg_loss_last27 3.2422 valid_loss 3.2287 valid_ppl 25.25 valid_full_loss 3.2354 valid_full_ppl 25.42 tok_per_s 383.0 s_per_step 4.6524 lr 0.00000100 gnorm 0.3031
+checkpoint 8010 written and read back byte-equal: /tmp/hslm/ckpt_8010.bin (4971796 bytes) + .state
+done steps 10 objective last27 train_s 46.52 s_per_step 4.6524 tok_per_s 383.0 first_loss 3.2101 last_loss 3.3169 wall_s 2876.62 io_fail 0 rc 0
+     2876.65 real      2113.36 user        22.23 sys
+          1426505728  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               88081  page reclaims
+                   7  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  12  voluntary context switches
+             3498948  involuntary context switches
+      28070494230733  instructions retired
+       5172200617802  cycles elapsed
+          1304219136  peak memory footprint

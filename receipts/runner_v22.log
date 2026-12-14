@@ -1,0 +1,50 @@
+[13:16:07] block: verified resume 8511 -> 10000
+[13:16:07] cfg: steps=10000 total=10000 resume=8511 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 
+88676
+[13:16:10] trainer launched (new session)
+[13:34:19] owner-approved: removing my non-milestone 8500 copies from ext (sha-verified in ws manifest)
+[13:37:37] reject ckpt_8600.state: sha not in ws manifest
+[13:37:37] block: verified resume 8511 -> 10000
+[13:37:37] cfg: steps=10000 total=10000 resume=8511 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 
+[13:37:38] trainer already running - attaching monitor
+[13:37:39] ws  ckpt_8600.state sha OK
+[13:37:39] ws  ckpt_8600.bin sha OK
+[13:43:42] ws  ckpt_8700.state sha OK
+[13:43:42] ws  ckpt_8700.bin sha OK
+[13:58:45] ws  ckpt_8800.state sha OK
+[13:58:45] ws  ckpt_8800.bin sha OK
+[14:10:47] ws  ckpt_8900.state sha OK
+[14:10:47] ws  ckpt_8900.bin sha OK
+[14:23:49] ws  ckpt_9000.state sha OK
+[14:23:50] ws  ckpt_9000.bin sha OK
+[14:36:52] ws  ckpt_9100.state sha OK
+[14:36:52] ws  ckpt_9100.bin sha OK
+[14:50:54] ws  ckpt_9200.state sha OK
+[14:50:54] ws  ckpt_9200.bin sha OK
+[15:02:56] ws  ckpt_9300.state sha OK
+[15:02:57] ws  ckpt_9300.bin sha OK
+[15:08:21] reject ckpt_8600.state: sha not in ws manifest
+[15:08:21] reject ckpt_8700.state: sha not in ws manifest
+[15:08:21] reject ckpt_8800.state: sha not in ws manifest
+[15:08:21] reject ckpt_8900.state: sha not in ws manifest
+[15:08:22] reject ckpt_9000.state: sha not in ws manifest
+[15:08:22] reject ckpt_9100.state: sha not in ws manifest
+[15:08:22] reject ckpt_9200.state: sha not in ws manifest
+[15:08:22] reject ckpt_9300.state: sha not in ws manifest
+[15:08:25] reject ckpt_8600.state: sha not in ws manifest
+[15:08:25] reject ckpt_8700.state: sha not in ws manifest
+[15:08:25] reject ckpt_8800.state: sha not in ws manifest
+[15:08:26] reject ckpt_8900.state: sha not in ws manifest
+[15:08:26] reject ckpt_9000.state: sha not in ws manifest
+[15:08:26] reject ckpt_9100.state: sha not in ws manifest
+[15:08:26] reject ckpt_9200.state: sha not in ws manifest
+[15:08:27] reject ckpt_9300.state: sha not in ws manifest
+[15:08:27] block: verified resume 8511 -> 10000
+[15:08:27] cfg: steps=10000 total=10000 resume=8511 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 
+[15:08:27] trainer already running - attaching monitor
+[15:16:29] ws  ckpt_9400.state sha OK
+[15:16:29] ws  ckpt_9400.bin sha OK
+[15:32:32] ws  ckpt_9500.state sha OK
+[15:32:33] ws  ckpt_9500.bin sha OK
+[15:55:40] ws  ckpt_9600.state sha OK
+[15:55:40] ws  ckpt_9600.bin sha OK

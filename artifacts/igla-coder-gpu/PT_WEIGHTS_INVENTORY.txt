@@ -1,0 +1,11 @@
+# igla-coder-gpu PyTorch weights inventory (line B, GPU/RunPod) - NOT the HSLM t27 line
+# Collected 2026-12-14 by full-disk find. Owner rule: no deletion until inventoried; deletion needs explicit GO.
+# format: sha256  size  path
+ab506713b1144c0405c3336412b94621b14ea34f54af94c0af292b477fb2d281  53979605  ./data_shakedown/out/ckpt_predecay.pt
+774a94eabe924fea3701a514334775d204f723ec848e31301ae6f73095f1e232  53979605  ./data_v03real/out/ckpt_predecay.pt
+4cf7085b0b7412c0b0f4f14bf0f694008932655fcfa7220629c2bbf7e95e5da1  53979605  ./data_v03slab/out/ckpt_predecay.pt
+7d603d8cc98fddfe3901fea760697c4577fd4c1e5cf4793ae2551767bc1d73b4  53979605  ./data_v03tasks/out/ckpt_predecay.pt
+f235c2634b15e0ff4cd1e66937ac38ac25ab96b37d0d0d3a746bbd49ea3f359d  152343629  ./data_v03tasks/out25m/ckpt_predecay.pt
+fe1ea672ed7fcc1f14d46c87a6d1cf69f8fd10082367ab91f36777594c9a9074  152343629  ./data_v03tasks/out25m_b/ckpt_predecay.pt
+4d58b54bb3a1481219183acdc04a95ec2f4d8c3f5f11032c0766e4ab95fec818  152343629  ./data_v03tasks/out25m_c/ckpt_predecay.pt
+05cc6bf56661d071a299832366703589d47fce768bb9632b37355ce1b517d108  152347789  ./work/pilot_gpu/ckpt_predecay.pt

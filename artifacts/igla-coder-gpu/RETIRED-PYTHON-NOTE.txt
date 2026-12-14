@@ -1,0 +1,10 @@
+RETIRED 2026-11-04 (owner rule: .t27 only, golden rule).
+- ce_clarify.py: deleted same day, never used as evidence.
+- engine_forward_golden.py (numpy): was used ONCE on 2026-11-04 to produce the
+  five GOLDEN_* forward anchors embedded in engine_forward.t27. Per the owner's
+  rule the reference role is RETIRED: the anchors are now pinned by two-runner
+  agreement (t27b interpreter + generated-C native, same constants asserted in
+  both paths). The file is kept renamed RETIRED_ for history only; it must not
+  be run or extended as part of any receipt.
+Reference evaluation now lives in .t27 (spec differential tests) and host
+plumbing drivers only.

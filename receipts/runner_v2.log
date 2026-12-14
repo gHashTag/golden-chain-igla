@@ -1,0 +1,35 @@
+[06:05:09] auto-resume from step 8400 (target 8511)
+[06:05:10] cfg: steps=8511 total=8511 resume=8400 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 
+[06:05:12] TRAINER_LAUNCH_FAILED
+[06:06:33] auto-resume from step 8400 (target 8511)
+[06:06:33] cfg: steps=8511 total=8511 resume=8400 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 
+82410
+[06:06:36] trainer launched (new session, detached)
+[06:08:24] ext ckpt_8000.state sha OK
+[06:08:25] ext ckpt_8010.bin sha OK
+[06:08:25] ext ckpt_8010.state sha OK
+[06:08:25] ext ckpt_8011.bin sha OK
+[06:08:26] ext ckpt_8011.state sha OK
+[06:08:26] ext ckpt_8100.bin sha OK
+[06:08:28] ext ckpt_8100.state sha OK
+[06:08:29] ext ckpt_8200.bin sha OK
+[06:08:30] ext ckpt_8200.state sha MISMATCH
+[06:08:30] ext ckpt_8300.bin sha MISMATCH
+[06:08:30] ext ckpt_8300.state sha MISMATCH
+[06:08:30] ext ckpt_8400.bin sha MISMATCH
+[06:08:30] ext ckpt_8400.state sha MISMATCH
+[06:08:58] external disk FULL - removing only my own copies made 06:05-06:08 (all exist in workspace)
+[06:13:46] auto-resume from verified step 8400 (target 8511)
+[06:13:46] cfg: steps=8511 total=8511 resume=8400 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 
+[06:13:46] trainer already running - attaching monitor
+[06:20:47] ws  ckpt_8500.state sha OK
+[06:20:48] ext ckpt_8500.state sha OK
+[06:20:48] ws  ckpt_8500.bin sha OK
+[06:20:48] ext ckpt_8500.bin sha OK
+[06:22:49] ws  ckpt_8511.state sha OK
+[06:22:49] ext ckpt_8511.state sha OK
+[06:22:49] ws  ckpt_8511.bin sha OK
+[06:22:49] ext ckpt_8511.bin sha OK
+[06:38:57] trainer exited; manifests written (ws + ext)
+done steps 111 objective last27 train_s 875.63 s_per_step 7.8885 tok_per_s 225.9 first_loss 3.1176 last_loss 3.2727 wall_s 915.85 io_fail 0 rc 0
+RUNNER_V2_DONE 06:38:57

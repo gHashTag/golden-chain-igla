@@ -1,0 +1,21 @@
+train_hslm: train_tokens 8557893 valid_tokens 7689354 nparam 2130138 batch 66 steps 8511 total 8511 warmup 2000 seed 1729 speed 2 loss_positions 27 from_step 8400
+step 8400 objective last27 train_loss - train_ppl - avg_loss - valid_loss 3.2499 valid_ppl 25.79 valid_full_loss 3.1600 valid_full_ppl 23.57 tok_per_s - s_per_step - lr 0.00000000 gnorm 0.0000
+step 8500 objective last27 train_loss_last27 3.2054 train_ppl_last27 24.66 avg_loss_last27 3.2362 valid_loss 3.2335 valid_ppl 25.37 valid_full_loss 3.1585 valid_full_ppl 23.54 tok_per_s 225.0 s_per_step 7.9185 lr 0.00000101 gnorm 0.3108
+checkpoint 8500 written and read back byte-equal: /tmp/hslm/ckpt_8500.bin (4971796 bytes) + .state
+step 8511 objective last27 train_loss_last27 3.2727 train_ppl_last27 26.38 avg_loss_last27 3.2513 valid_loss 3.2444 valid_ppl 25.65 valid_full_loss 3.1569 valid_full_ppl 23.50 tok_per_s 234.0 s_per_step 7.6161 lr 0.00000100 gnorm 0.2755
+checkpoint 8511 written and read back byte-equal: /tmp/hslm/ckpt_8511.bin (4971796 bytes) + .state
+done steps 111 objective last27 train_s 875.63 s_per_step 7.8885 tok_per_s 225.9 first_loss 3.1176 last_loss 3.2727 wall_s 915.85 io_fail 0 rc 0
+profile part fwd_matmul ns 181874725000 marks 3758238
+profile part attn_fwd_core ns 4890684000 marks 593406
+profile part fwd_other ns 25822182000 marks 3362634
+profile part bwd_matmul_t ns 146849724000 marks 3758238
+profile part bwd_outer ns 474888472000 marks 3758238
+profile part attn_bwd_core ns 8279941000 marks 593406
+profile part bwd_other ns 6966680000 marks 7120872
+profile part loss ns 2316920000 marks 197802
+profile part zero_grad ns 20342000 marks 111
+profile part gather_clip ns 21055177000 marks 7437
+profile part lamb ns 970727000 marks 111
+profile part requantize ns 1685400000 marks 111
+profile part step_other ns 3037000 marks 7437
+profile steps 111 total_ns 875624011000 marks 23158041 ps_per_read 23149

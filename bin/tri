@@ -1,0 +1,40 @@
+#!/bin/bash
+# tri — status/watch for the IGLA-HSLM continuation run (read-only, no interference)
+W=/Users/playra/golden-chain-igla-task
+LOG="$W/receipts/run_phase3.log"
+CFG=/tmp/hslm/train.cfg
+FLAGS="$W/receipts/flags"
+
+tri_status(){
+  step=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{print $2}')
+  [ -z "$step" ] && step="?"
+  total=$(grep -m1 -oE "^steps=[0-9]+" "$CFG" 2>/dev/null | cut -d= -f2)
+  [ -z "$total" ] && total=$(grep -m1 -oE "steps [0-9]+ total [0-9]+" "$LOG" 2>/dev/null | awk '{print $4}')
+  tl=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{for(i=1;i<=NF;i++) if($i=="train_loss_last27") print $(i+1)}')
+  vl=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{for(i=1;i<=NF;i++) if($i=="valid_loss") print $(i+1)}')
+  tps=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{for(i=1;i<=NF;i++) if($i=="tok_per_s") print $(i+1)}')
+  sps=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{for(i=1;i<=NF;i++) if($i=="s_per_step") print $(i+1)}')
+  # resume header (from_step / target)
+  hdr=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1)
+  from=$(grep -oE "from_step [0-9]+" "$LOG" 2>/dev/null | tail -1 | awk '{print $2}')
+  ckpts=$(ls /tmp/hslm/ckpt_* 2>/dev/null | wc -l | tr -d ' ')
+  synced=$(ls "$W/checkpoints/resume-2026-12-14"/ckpt_* 2>/dev/null | wc -l | tr -d ' ')
+  mon=$(pgrep -f "run_phase3.sh" >/dev/null && echo up || echo down)
+  trn=$(pgrep -x train_hslm >/dev/null && echo up || echo done)
+  eta=""
+  if [ "$step" != "?" ] && [ -n "$total" ] && [ -n "$sps" ] && [ "$step" -lt "$total" ] 2>/dev/null; then
+    eta=$(awk -v r=$((total - step)) -v s="$sps" 'BEGIN{ if (s+0>0) printf "%dm left", r*s/60; else printf "?" }')
+  fi
+  printf 'step %s/%s  from %s\n  train_last27 %s  valid_loss %s  tok/s %s  s/step %s  eta %s\n' \
+    "$step" "${total:-?}" "${from:-?}" "${tl:--}" "${vl:--}" "${tps:--}" "${sps:--}" "${eta:-done}"
+  printf 'trainer: %s  monitor: %s  ckpts tmp/ws: %s/%s  flags: %s\n' \
+    "$trn" "$mon" "$ckpts" "$synced" "$(ls "$FLAGS"/STOP_* "$FLAGS"/EXT_* 2>/dev/null | xargs -n1 basename 2>/dev/null | tr '\n' ' ' | sed 's/^$/none/')"
+}
+
+case "${1:-status}" in
+  status) tri_status ;;
+  watch)  while :; do printf '\033[2J\033[H'; tri_status; echo; sleep 20; done ;;
+  tail)   N="${2:-40}"; tail -n "$N" "$LOG" ;;
+  flags)  ls "$FLAGS" 2>/dev/null || echo "no flags" ;;
+  *) echo "usage: tri status | watch | tail [N] | flags"; exit 1 ;;
+esac

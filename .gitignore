@@ -1,0 +1,9 @@
+# checkpoints: live on internal SSD + HF + external disk (not in git)
+checkpoints/
+t27/
+build/
+corpus/
+*.state
+*.bin
+.DS_Store
+__pycache__/

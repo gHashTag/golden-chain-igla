@@ -1,0 +1,21 @@
+train_hslm: train_tokens 8557893 valid_tokens 7689354 nparam 2130138 batch 66 steps 8511 total 8511 warmup 2000 seed 1729 speed 2 loss_positions 27 from_step 8511
+step 8511 objective last27 train_loss - train_ppl - avg_loss - valid_loss 3.2300 valid_ppl 25.28 valid_full_loss 3.2350 valid_full_ppl 25.41 tok_per_s - s_per_step - lr 0.00000000 gnorm 0.0000
+train_hslm: NO UPDATES PLANNED -- restored step 8511 >= target steps 8511; to continue training, raise steps (and total) above the restored step
+      904.09 real       863.52 user        19.71 sys
+           150519808  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                9295  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   6  voluntary context switches
+             1702036  involuntary context switches
+      13518446046056  instructions retired
+       2451889224434  cycles elapsed
+           150242176  peak memory footprint

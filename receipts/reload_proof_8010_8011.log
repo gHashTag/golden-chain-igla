@@ -1,0 +1,5 @@
+train_hslm: train_tokens 8557893 valid_tokens 7689354 nparam 2130138 batch 66 steps 8011 total 8011 warmup 2000 seed 1729 speed 2 loss_positions 27 from_step 8010
+step 8010 objective last27 train_loss - train_ppl - avg_loss - valid_loss 3.2327 valid_ppl 25.35 valid_full_loss 3.1593 valid_full_ppl 23.55 tok_per_s - s_per_step - lr 0.00000000 gnorm 0.0000
+step 8011 objective last27 train_loss_last27 3.1986 train_ppl_last27 24.50 avg_loss_last27 3.1986 valid_loss 3.2334 valid_ppl 25.37 valid_full_loss 3.1596 valid_full_ppl 23.56 tok_per_s 175.6 s_per_step 10.1503 lr 0.00000100 gnorm 0.2983
+checkpoint 8011 written and read back byte-equal: /tmp/hslm/ckpt_8011.bin (4971796 bytes) + .state
+done steps 1 objective last27 train_s 10.15 s_per_step 10.1503 tok_per_s 175.6 first_loss 3.1986 last_loss 3.1986 wall_s 197.52 io_fail 0 rc 0
