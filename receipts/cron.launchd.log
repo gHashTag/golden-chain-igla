@@ -1,0 +1,7 @@
+=== run start (dry_run=1) ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===

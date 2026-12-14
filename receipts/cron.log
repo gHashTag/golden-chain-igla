@@ -36,3 +36,10 @@
 2026-12-14T17:26:33Z 3. workspace free: 354 GiB, external: NOT mounted
 2026-12-14T17:26:33Z    swap: total = 2048.00M  used = 906.94M  free = 1141.06M  (encrypted)
 2026-12-14T17:26:33Z === run end ===
+2026-12-14T17:39:58Z === run start (dry_run=1) ===
+2026-12-14T17:39:58Z 1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2026-12-14T17:39:58Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T17:39:58Z    monitor v2.5: DOWN (owner note)
+2026-12-14T17:39:58Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T17:39:58Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T17:39:58Z === run end ===
