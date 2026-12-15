@@ -424,3 +424,12 @@
 2026-12-15T06:06:21Z 3. workspace free: 354 GiB, external: NOT mounted
 2026-12-15T06:06:21Z    swap: total = 2048.00M  used = 890.94M  free = 1157.06M  (encrypted)
 2026-12-15T06:06:21Z === run end ===
+2026-12-15T06:16:04Z GAP: previous run 429 min ago (sleep/missed intervals) - not OK
+2026-12-15T06:16:04Z === run start (dry_run=1) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+2026-12-15T06:16:05Z 1. runner alive but trainer DEAD - STALLED
+2026-12-15T06:16:05Z DRY-RUN: would restart block with RECORDED mode (block.env)
+2026-12-15T06:16:05Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T06:16:05Z    monitor v2.5: up
+2026-12-15T06:16:05Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T06:16:05Z    swap: total = 2048.00M  used = 1592.88M  free = 455.12M  (encrypted)
+2026-12-15T06:16:05Z === run end ===

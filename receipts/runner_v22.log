@@ -310,3 +310,11 @@ RUNNER_V22_DONE 00:23:22
 [13:14:39] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
 98974
 [13:14:42] TRAINER_LAUNCH_FAILED
+[13:16:10] block: verified resume 13000 -> 18000
+[13:16:10] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+1650
+[13:16:14] TRAINER_LAUNCH_FAILED
+[13:17:50] block: verified resume 13000 -> 18000
+[13:17:50] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+4183
+[13:17:54] TRAINER_LAUNCH_FAILED
