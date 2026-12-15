@@ -1,1 +1,2 @@
 train_hslm: train_tokens 8557893 valid_tokens 7689354 nparam 2130138 batch 66 steps 18000 total 18000 warmup 2000 seed 1729 speed 3 loss_positions 27 from_step 13000
+step 13000 objective last27 train_loss - train_ppl - avg_loss - valid_loss 3.1987 valid_ppl 24.50 valid_full_loss 3.1105 valid_full_ppl 22.43 tok_per_s - s_per_step - lr 0.00000000 gnorm 0.0000

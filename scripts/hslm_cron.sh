@@ -60,6 +60,9 @@ block_b_done(){ [ -f "$OUT/ckpt_13000.state" ] && [ -f "$OUT/ckpt_13000.bin" ] &
 runner_alive(){ pgrep -f "run_phase3.sh" >/dev/null; }
 trainer_alive(){ pgrep -x train_hslm >/dev/null; }
 cur=$(last_trainer_step)
+wsstep=$(ls "$OUT"/ckpt_*.state 2>/dev/null | sed -nE 's/.*ckpt_([0-9]+)\.state/\1/p' | sort -n | tail -1)
+# progress = max(TLOG step, newest synced checkpoint) so sparse step logging can't false-STALL
+if [ -n "${wsstep:-}" ] && { [ -z "$cur" ] || [ "$wsstep" -gt "$cur" ]; }; then cur="$wsstep"; fi
 last=$(cat "$LAST_STEP" 2>/dev/null || echo 0)
 if runner_alive && trainer_alive; then
   if [ -n "$cur" ] && [ "$cur" != "$last" ]; then
