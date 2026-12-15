@@ -53,12 +53,19 @@ say "=== run start (dry_run=$DRY_RUN) mode=${BIN:-?} speed=${SPEED:-?} target=${
 # --- helpers ---
 last_trainer_step(){ grep -E "^step [0-9]+ objective" "$TLOG" 2>/dev/null | tail -1 | awk '{print $2}'; }
 ws_last_step(){ ls "$OUT"/ckpt_*.state 2>/dev/null | sed -nE 's/.*ckpt_([0-9]+)\.state/\1/p' | sort -n | tail -1; }
-trainer_alive(){ pgrep -x train_hslm >/dev/null; }
+# trainer_alive = EXACT binary from recorded block mode (block.env BIN), not -f (no false matches)
+trainer_alive(){
+  if [ -f /tmp/hslm/block.env ]; then
+    . /tmp/hslm/block.env
+    pgrep -x "$(basename "${BIN:-train_hslm_v2}")" >/dev/null
+  else
+    pgrep -x train_hslm >/dev/null || pgrep -x train_hslm_v2 >/dev/null
+  fi
+}
 block_b_done(){ [ -f "$OUT/ckpt_13000.state" ] && [ -f "$OUT/ckpt_13000.bin" ] && ! trainer_alive; }
 
 # --- 1. block B liveness / step (the runner is the manager; an orphan train_hslm is not block B) ---
 runner_alive(){ pgrep -f "run_phase3.sh" >/dev/null; }
-trainer_alive(){ pgrep -x train_hslm >/dev/null; }
 cur=$(last_trainer_step)
 wsstep=$(ls "$OUT"/ckpt_*.state 2>/dev/null | sed -nE 's/.*ckpt_([0-9]+)\.state/\1/p' | sort -n | tail -1)
 # progress = max(TLOG step, newest synced checkpoint) so sparse step logging can't false-STALL
