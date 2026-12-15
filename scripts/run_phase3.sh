@@ -11,6 +11,9 @@
 #      consecutive eval prints; workspace SHA MISMATCH after one retry; io_fail != 0;
 #      trainer rc != 0. HF upload failures log HF_UPLOAD_FAIL but never stop training
 #      (workspace is primary; ext optional; HF failures are reported, not fatal).
+#   5. v2 fix: trainer detection/kill matches train_hslm AND train_hslm_v2 (and the
+#      recorded HSLM_BIN), so the v2 block isn't a false negative (same class as the
+#      cron trainer_alive fix). No behaviour change for the old train_hslm block.
 # Usage: run_phase3.sh <target_step>   (default 10000)
 set -u
 export PATH="$HOME/.local/bin:$PATH"
@@ -34,12 +37,20 @@ rm -f "$FLAGS"/STOP_* 2>/dev/null
 
 log(){ echo "[$(date +%H:%M:%S)] $*" >> "$RL"; }
 
+# trainer helpers: match BOTH train_hslm and train_hslm_v2 (and recorded BIN) so the
+# runner doesn't false-negative on the v2 block (same class as the cron trainer_alive fix)
+TRAIN_BIN="${HSLM_BIN:-./train_hslm}"
+trainer_alive(){ pgrep -x "$(basename "$TRAIN_BIN")" >/dev/null || pgrep -x train_hslm >/dev/null || pgrep -x train_hslm_v2 >/dev/null; }
+trainer_pkill(){ pkill -x "$(basename "$TRAIN_BIN")" 2>/dev/null; pkill -x train_hslm 2>/dev/null; pkill -x train_hslm_v2 2>/dev/null; }
+
 stop_run(){ # $1 = reason flag name
   log "STOP REQUESTED: $1 - killing trainer"
   touch "$FLAGS/$1"
-  pkill -x train_hslm 2>/dev/null
+  trainer_pkill
   sleep 2
+  pkill -9 -x "$(basename "$TRAIN_BIN")" 2>/dev/null
   pkill -9 -x train_hslm 2>/dev/null
+  pkill -9 -x train_hslm_v2 2>/dev/null
 }
 
 # --- 1. verified auto-resume (same rule as v2.1) ---
@@ -83,12 +94,12 @@ EOF
 log "cfg: $(tr '\n' ' ' < /tmp/hslm/train.cfg)"
 
 # --- 2. launch (attach if alive, else new session) ---
-if pgrep -x train_hslm >/dev/null; then
+if trainer_alive; then
   log "trainer already running - attaching monitor"
 else
   /usr/bin/python3 "$W/scripts/detach_launch.py" "$W/build" "$TLOG" "${HSLM_BIN:-./train_hslm}" >> "$RL" 2>&1
   sleep 3
-  pgrep -x train_hslm >/dev/null && log "trainer launched (new session)" || { log "TRAINER_LAUNCH_FAILED"; exit 1; }
+  trainer_alive && log "trainer launched (new session)" || { log "TRAINER_LAUNCH_FAILED"; exit 1; }
 fi
 
 sync_ws(){ # workspace copy + verify; SHA failure after retry -> STOP
@@ -159,7 +170,7 @@ sync_ext_milestone(){ # milestones only; per owner plan change 2026-12-14 durabi
 }
 
 # --- 3. monitor loop ---
-while pgrep -x train_hslm >/dev/null; do
+while trainer_alive; do
   # stop conditions from the trainer log
   if grep -qE "loss (nan|inf|-nan)|ppl (nan|inf|-nan)" "$TLOG" 2>/dev/null; then
     log "STOP: NaN/inf in loss"; stop_run STOP_NANINF; break
