@@ -79,10 +79,16 @@ if [ "${STALL:-0}" = "1" ]; then
   elif [ "$DRY_RUN" = "1" ]; then
     say "DRY-RUN: would restart block B from newest ws checkpoint via runner (same binary/cfg)"
   else
-    say "   restarting block B once (resume from newest ws checkpoint, same binary/cfg)"
-    "$RUNNER" 13000 >> "$LOG" 2>&1
-    echo 1 > "$RESTART_COUNT"
-    log "auto-restart issued (restart_count=1)"
+    BENV=/tmp/hslm/block.env
+    if [ -f "$BENV" ]; then
+      . "$BENV"
+      say "   restarting block once with RECORDED mode: BIN=${BIN:-./train_hslm} SPEED=${SPEED:-2} TARGET=${TARGET:-13000}"
+      HSLM_BIN="${BIN:-./train_hslm}" HSLM_SPEED="${SPEED:-2}" "$RUNNER" "${TARGET:-13000}" >> "$LOG" 2>&1
+      echo 1 > "$RESTART_COUNT"
+      log "auto-restart issued with recorded block mode (restart_count=1)"
+    else
+      notify "block mode not recorded (/tmp/hslm/block.env missing) - NOT restarting (no silent old-binary fallback). Owner: start the block with a recorded binary+mode."
+    fi
   fi
 fi
 

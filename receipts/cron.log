@@ -50,3 +50,377 @@
 2026-12-14T17:44:35Z 3. workspace free: 354 GiB, external: NOT mounted
 2026-12-14T17:44:35Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
 2026-12-14T17:44:35Z === run end ===
+2026-12-14T17:59:33Z === run start (dry_run=0) ===
+2026-12-14T17:59:33Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T17:59:33Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T17:59:33Z    monitor v2.5: DOWN (owner note)
+2026-12-14T17:59:33Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T17:59:33Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T17:59:33Z === run end ===
+2026-12-14T18:14:34Z === run start (dry_run=0) ===
+2026-12-14T18:14:34Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T18:14:34Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T18:14:34Z    monitor v2.5: DOWN (owner note)
+2026-12-14T18:14:34Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T18:14:34Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T18:14:34Z === run end ===
+2026-12-14T18:29:34Z === run start (dry_run=0) ===
+2026-12-14T18:29:34Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T18:29:34Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T18:29:34Z    monitor v2.5: DOWN (owner note)
+2026-12-14T18:29:34Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T18:29:34Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T18:29:34Z === run end ===
+2026-12-14T18:44:34Z === run start (dry_run=0) ===
+2026-12-14T18:44:34Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T18:44:34Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T18:44:34Z    monitor v2.5: DOWN (owner note)
+2026-12-14T18:44:34Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T18:44:34Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T18:44:34Z === run end ===
+2026-12-14T18:59:34Z === run start (dry_run=0) ===
+2026-12-14T18:59:34Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T18:59:34Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T18:59:34Z    monitor v2.5: DOWN (owner note)
+2026-12-14T18:59:34Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T18:59:34Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T18:59:34Z === run end ===
+2026-12-14T19:14:34Z === run start (dry_run=0) ===
+2026-12-14T19:14:34Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T19:14:34Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T19:14:34Z    monitor v2.5: DOWN (owner note)
+2026-12-14T19:14:34Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T19:14:34Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T19:14:34Z 4. consistency check (2h)
+2026-12-14T19:14:35Z    ws ckpt_13000 sha256 == manifest: OK
+2026-12-14T19:15:28Z    HF ckpt_13000.state sha256 == ws: OK
+2026-12-14T19:15:34Z    HF ckpt_13000.bin sha256 == ws: OK
+2026-12-14T19:15:34Z === run end ===
+2026-12-14T19:30:34Z === run start (dry_run=0) ===
+2026-12-14T19:30:34Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T19:30:34Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T19:30:35Z    monitor v2.5: DOWN (owner note)
+2026-12-14T19:30:35Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T19:30:35Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T19:30:35Z === run end ===
+2026-12-14T19:45:35Z === run start (dry_run=0) ===
+2026-12-14T19:45:35Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T19:45:35Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T19:45:35Z    monitor v2.5: DOWN (owner note)
+2026-12-14T19:45:35Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T19:45:35Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T19:45:35Z === run end ===
+2026-12-14T20:00:35Z === run start (dry_run=0) ===
+2026-12-14T20:00:35Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T20:00:35Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T20:00:35Z    monitor v2.5: DOWN (owner note)
+2026-12-14T20:00:35Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T20:00:35Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T20:00:35Z === run end ===
+2026-12-14T20:15:35Z === run start (dry_run=0) ===
+2026-12-14T20:15:35Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T20:15:35Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T20:15:35Z    monitor v2.5: DOWN (owner note)
+2026-12-14T20:15:35Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T20:15:35Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T20:15:35Z === run end ===
+2026-12-14T20:30:35Z === run start (dry_run=0) ===
+2026-12-14T20:30:35Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T20:30:35Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T20:30:35Z    monitor v2.5: DOWN (owner note)
+2026-12-14T20:30:35Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T20:30:35Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T20:30:35Z === run end ===
+2026-12-14T20:45:35Z === run start (dry_run=0) ===
+2026-12-14T20:45:35Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T20:45:35Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T20:45:35Z    monitor v2.5: DOWN (owner note)
+2026-12-14T20:45:35Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T20:45:35Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T20:45:35Z === run end ===
+2026-12-14T21:00:35Z === run start (dry_run=0) ===
+2026-12-14T21:00:35Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T21:00:35Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T21:00:35Z    monitor v2.5: DOWN (owner note)
+2026-12-14T21:00:35Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T21:00:35Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T21:00:35Z === run end ===
+2026-12-14T21:15:35Z === run start (dry_run=0) ===
+2026-12-14T21:15:36Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T21:15:36Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T21:15:36Z    monitor v2.5: DOWN (owner note)
+2026-12-14T21:15:36Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T21:15:36Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T21:15:36Z 4. consistency check (2h)
+2026-12-14T21:15:36Z    ws ckpt_13000 sha256 == manifest: OK
+2026-12-14T21:16:21Z    HF ckpt_13000.state sha256 == ws: OK
+2026-12-14T21:16:26Z    HF ckpt_13000.bin sha256 == ws: OK
+2026-12-14T21:16:26Z === run end ===
+2026-12-14T21:31:26Z === run start (dry_run=0) ===
+2026-12-14T21:31:27Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T21:31:27Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T21:31:27Z    monitor v2.5: DOWN (owner note)
+2026-12-14T21:31:27Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T21:31:27Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T21:31:27Z === run end ===
+2026-12-14T21:46:27Z === run start (dry_run=0) ===
+2026-12-14T21:46:27Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T21:46:27Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T21:46:27Z    monitor v2.5: DOWN (owner note)
+2026-12-14T21:46:27Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T21:46:27Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T21:46:27Z === run end ===
+2026-12-14T22:01:27Z === run start (dry_run=0) ===
+2026-12-14T22:01:27Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T22:01:27Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T22:01:27Z    monitor v2.5: DOWN (owner note)
+2026-12-14T22:01:27Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T22:01:27Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T22:01:27Z === run end ===
+2026-12-14T22:16:27Z === run start (dry_run=0) ===
+2026-12-14T22:16:27Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T22:16:27Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T22:16:27Z    monitor v2.5: DOWN (owner note)
+2026-12-14T22:16:27Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T22:16:27Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T22:16:27Z === run end ===
+2026-12-14T22:31:27Z === run start (dry_run=0) ===
+2026-12-14T22:31:27Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T22:31:27Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T22:31:27Z    monitor v2.5: DOWN (owner note)
+2026-12-14T22:31:27Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T22:31:27Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T22:31:27Z === run end ===
+2026-12-14T22:46:27Z === run start (dry_run=0) ===
+2026-12-14T22:46:27Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T22:46:27Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T22:46:27Z    monitor v2.5: DOWN (owner note)
+2026-12-14T22:46:27Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T22:46:27Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T22:46:27Z === run end ===
+2026-12-14T23:01:28Z === run start (dry_run=0) ===
+2026-12-14T23:01:28Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T23:01:28Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T23:01:28Z    monitor v2.5: DOWN (owner note)
+2026-12-14T23:01:28Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T23:01:28Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T23:01:28Z === run end ===
+2026-12-14T23:16:28Z === run start (dry_run=0) ===
+2026-12-14T23:16:28Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T23:16:28Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T23:16:28Z    monitor v2.5: DOWN (owner note)
+2026-12-14T23:16:28Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T23:16:28Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T23:16:28Z 4. consistency check (2h)
+2026-12-14T23:16:28Z    ws ckpt_13000 sha256 == manifest: OK
+2026-12-14T23:17:52Z    HF ckpt_13000.state sha256 == ws: OK
+2026-12-14T23:18:01Z    HF ckpt_13000.bin sha256 == ws: OK
+2026-12-14T23:18:01Z === run end ===
+2026-12-14T23:33:01Z === run start (dry_run=0) ===
+2026-12-14T23:33:01Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T23:33:01Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T23:33:01Z    monitor v2.5: DOWN (owner note)
+2026-12-14T23:33:01Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T23:33:01Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T23:33:01Z === run end ===
+2026-12-14T23:48:01Z === run start (dry_run=0) ===
+2026-12-14T23:48:01Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-14T23:48:01Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-14T23:48:01Z    monitor v2.5: DOWN (owner note)
+2026-12-14T23:48:01Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-14T23:48:01Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-14T23:48:01Z === run end ===
+2026-12-15T00:03:01Z === run start (dry_run=0) ===
+2026-12-15T00:03:01Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T00:03:01Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T00:03:01Z    monitor v2.5: DOWN (owner note)
+2026-12-15T00:03:01Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T00:03:01Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T00:03:01Z === run end ===
+2026-12-15T00:18:01Z === run start (dry_run=0) ===
+2026-12-15T00:18:01Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T00:18:01Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T00:18:01Z    monitor v2.5: DOWN (owner note)
+2026-12-15T00:18:01Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T00:18:01Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T00:18:01Z === run end ===
+2026-12-15T00:33:01Z === run start (dry_run=0) ===
+2026-12-15T00:33:01Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T00:33:01Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T00:33:01Z    monitor v2.5: DOWN (owner note)
+2026-12-15T00:33:01Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T00:33:01Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T00:33:01Z === run end ===
+2026-12-15T00:48:01Z === run start (dry_run=0) ===
+2026-12-15T00:48:02Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T00:48:02Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T00:48:02Z    monitor v2.5: DOWN (owner note)
+2026-12-15T00:48:02Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T00:48:02Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T00:48:02Z === run end ===
+2026-12-15T01:03:02Z === run start (dry_run=0) ===
+2026-12-15T01:03:02Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T01:03:02Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T01:03:02Z    monitor v2.5: DOWN (owner note)
+2026-12-15T01:03:02Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T01:03:02Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T01:03:02Z === run end ===
+2026-12-15T01:18:02Z === run start (dry_run=0) ===
+2026-12-15T01:18:02Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T01:18:02Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T01:18:02Z    monitor v2.5: DOWN (owner note)
+2026-12-15T01:18:02Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T01:18:02Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T01:18:02Z 4. consistency check (2h)
+2026-12-15T01:18:02Z    ws ckpt_13000 sha256 == manifest: OK
+2026-12-15T01:18:57Z    HF ckpt_13000.state sha256 == ws: OK
+2026-12-15T01:19:04Z    HF ckpt_13000.bin sha256 == ws: OK
+2026-12-15T01:19:04Z === run end ===
+2026-12-15T01:34:04Z === run start (dry_run=0) ===
+2026-12-15T01:34:04Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T01:34:04Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T01:34:04Z    monitor v2.5: DOWN (owner note)
+2026-12-15T01:34:04Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T01:34:05Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T01:34:05Z === run end ===
+2026-12-15T01:49:05Z === run start (dry_run=0) ===
+2026-12-15T01:49:05Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T01:49:05Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T01:49:05Z    monitor v2.5: DOWN (owner note)
+2026-12-15T01:49:05Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T01:49:05Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T01:49:05Z === run end ===
+2026-12-15T02:04:05Z === run start (dry_run=0) ===
+2026-12-15T02:04:05Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T02:04:05Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T02:04:05Z    monitor v2.5: DOWN (owner note)
+2026-12-15T02:04:05Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T02:04:05Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T02:04:05Z === run end ===
+2026-12-15T02:19:05Z === run start (dry_run=0) ===
+2026-12-15T02:19:05Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T02:19:05Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T02:19:05Z    monitor v2.5: DOWN (owner note)
+2026-12-15T02:19:05Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T02:19:05Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T02:19:05Z === run end ===
+2026-12-15T02:34:05Z === run start (dry_run=0) ===
+2026-12-15T02:34:05Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T02:34:05Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T02:34:05Z    monitor v2.5: DOWN (owner note)
+2026-12-15T02:34:05Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T02:34:05Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T02:34:05Z === run end ===
+2026-12-15T02:49:05Z === run start (dry_run=0) ===
+2026-12-15T02:49:05Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T02:49:05Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T02:49:05Z    monitor v2.5: DOWN (owner note)
+2026-12-15T02:49:05Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T02:49:06Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T02:49:06Z === run end ===
+2026-12-15T03:04:06Z === run start (dry_run=0) ===
+2026-12-15T03:04:06Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T03:04:06Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T03:04:06Z    monitor v2.5: DOWN (owner note)
+2026-12-15T03:04:06Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T03:04:06Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T03:04:06Z === run end ===
+2026-12-15T03:19:06Z === run start (dry_run=0) ===
+2026-12-15T03:19:06Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T03:19:06Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T03:19:06Z    monitor v2.5: DOWN (owner note)
+2026-12-15T03:19:06Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T03:19:06Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T03:19:06Z 4. consistency check (2h)
+2026-12-15T03:19:06Z    ws ckpt_13000 sha256 == manifest: OK
+2026-12-15T03:19:57Z    HF ckpt_13000.state sha256 == ws: OK
+2026-12-15T03:20:03Z    HF ckpt_13000.bin sha256 == ws: OK
+2026-12-15T03:20:03Z === run end ===
+2026-12-15T03:35:03Z === run start (dry_run=0) ===
+2026-12-15T03:35:03Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T03:35:03Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T03:35:03Z    monitor v2.5: DOWN (owner note)
+2026-12-15T03:35:03Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T03:35:03Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T03:35:03Z === run end ===
+2026-12-15T03:50:04Z === run start (dry_run=0) ===
+2026-12-15T03:50:04Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T03:50:04Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T03:50:04Z    monitor v2.5: DOWN (owner note)
+2026-12-15T03:50:04Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T03:50:04Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T03:50:04Z === run end ===
+2026-12-15T04:05:04Z === run start (dry_run=0) ===
+2026-12-15T04:05:04Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T04:05:04Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T04:05:04Z    monitor v2.5: DOWN (owner note)
+2026-12-15T04:05:04Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T04:05:04Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T04:05:04Z === run end ===
+2026-12-15T04:20:04Z === run start (dry_run=0) ===
+2026-12-15T04:20:04Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T04:20:04Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T04:20:04Z    monitor v2.5: DOWN (owner note)
+2026-12-15T04:20:04Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T04:20:04Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T04:20:04Z === run end ===
+2026-12-15T04:35:04Z === run start (dry_run=0) ===
+2026-12-15T04:35:04Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T04:35:04Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T04:35:04Z    monitor v2.5: DOWN (owner note)
+2026-12-15T04:35:04Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T04:35:04Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T04:35:04Z === run end ===
+2026-12-15T04:50:04Z === run start (dry_run=0) ===
+2026-12-15T04:50:04Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T04:50:04Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T04:50:04Z    monitor v2.5: DOWN (owner note)
+2026-12-15T04:50:04Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T04:50:04Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T04:50:04Z === run end ===
+2026-12-15T05:05:04Z === run start (dry_run=0) ===
+2026-12-15T05:05:04Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T05:05:04Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T05:05:04Z    monitor v2.5: DOWN (owner note)
+2026-12-15T05:05:04Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T05:05:04Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T05:05:04Z === run end ===
+2026-12-15T05:20:04Z === run start (dry_run=0) ===
+2026-12-15T05:20:05Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T05:20:05Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T05:20:05Z    monitor v2.5: DOWN (owner note)
+2026-12-15T05:20:05Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T05:20:05Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T05:20:05Z 4. consistency check (2h)
+2026-12-15T05:20:05Z    ws ckpt_13000 sha256 == manifest: OK
+2026-12-15T05:21:12Z    HF ckpt_13000.state sha256 == ws: OK
+2026-12-15T05:21:21Z    HF ckpt_13000.bin sha256 == ws: OK
+2026-12-15T05:21:21Z === run end ===
+2026-12-15T05:36:21Z === run start (dry_run=0) ===
+2026-12-15T05:36:21Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T05:36:21Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T05:36:21Z    monitor v2.5: DOWN (owner note)
+2026-12-15T05:36:21Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T05:36:21Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T05:36:21Z === run end ===
+2026-12-15T05:51:21Z === run start (dry_run=0) ===
+2026-12-15T05:51:21Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T05:51:21Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T05:51:21Z    monitor v2.5: DOWN (owner note)
+2026-12-15T05:51:21Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T05:51:21Z    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+2026-12-15T05:51:21Z === run end ===
+2026-12-15T06:01:03Z === run start (dry_run=1) ===
+2026-12-15T06:01:03Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T06:01:03Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T06:01:03Z    monitor v2.5: DOWN (owner note)
+2026-12-15T06:01:04Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T06:01:04Z    swap: total = 2048.00M  used = 890.94M  free = 1157.06M  (encrypted)
+2026-12-15T06:01:04Z === run end ===
+2026-12-15T06:06:21Z === run start (dry_run=0) ===
+2026-12-15T06:06:21Z 1. block B complete (ws 13000, no trainer/runner)
+2026-12-15T06:06:21Z 2. monitor: no HF upload backlog/failures in recent log
+2026-12-15T06:06:21Z    monitor v2.5: DOWN (owner note)
+2026-12-15T06:06:21Z 3. workspace free: 354 GiB, external: NOT mounted
+2026-12-15T06:06:21Z    swap: total = 2048.00M  used = 890.94M  free = 1157.06M  (encrypted)
+2026-12-15T06:06:21Z === run end ===

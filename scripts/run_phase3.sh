@@ -78,6 +78,7 @@ eval_windows=243
 eval_every=250
 ckpt_every=100
 profile=1
+speed=${HSLM_SPEED:-2}
 EOF
 log "cfg: $(tr '\n' ' ' < /tmp/hslm/train.cfg)"
 
@@ -85,7 +86,7 @@ log "cfg: $(tr '\n' ' ' < /tmp/hslm/train.cfg)"
 if pgrep -x train_hslm >/dev/null; then
   log "trainer already running - attaching monitor"
 else
-  /usr/bin/python3 "$W/scripts/detach_launch.py" "$W/build" "$TLOG" ./train_hslm >> "$RL" 2>&1
+  /usr/bin/python3 "$W/scripts/detach_launch.py" "$W/build" "$TLOG" "${HSLM_BIN:-./train_hslm}" >> "$RL" 2>&1
   sleep 3
   pgrep -x train_hslm >/dev/null && log "trainer launched (new session)" || { log "TRAINER_LAUNCH_FAILED"; exit 1; }
 fi

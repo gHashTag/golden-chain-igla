@@ -5,3 +5,370 @@
 3. workspace free: 354 GiB, external: NOT mounted
    swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
 === run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_13000 sha256 == manifest: OK
+   HF ckpt_13000.state sha256 == ws: OK
+   HF ckpt_13000.bin sha256 == ws: OK
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_13000 sha256 == manifest: OK
+   HF ckpt_13000.state sha256 == ws: OK
+   HF ckpt_13000.bin sha256 == ws: OK
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_13000 sha256 == manifest: OK
+   HF ckpt_13000.state sha256 == ws: OK
+   HF ckpt_13000.bin sha256 == ws: OK
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_13000 sha256 == manifest: OK
+   HF ckpt_13000.state sha256 == ws: OK
+   HF ckpt_13000.bin sha256 == ws: OK
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_13000 sha256 == manifest: OK
+   HF ckpt_13000.state sha256 == ws: OK
+   HF ckpt_13000.bin sha256 == ws: OK
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_13000 sha256 == manifest: OK
+   HF ckpt_13000.state sha256 == ws: OK
+   HF ckpt_13000.bin sha256 == ws: OK
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 898.94M  free = 1149.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 890.94M  free = 1157.06M  (encrypted)
+=== run end ===
