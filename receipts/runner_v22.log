@@ -294,3 +294,15 @@ RUNNER_V22_DONE 16:57:03
 [00:23:22] trainer finished: done steps 3000 objective last27 train_s 21994.47 s_per_step 7.3315 tok_per_s 243.1 first_loss 3.2832 last_loss 3.2449 wall_s 22133.50 io_fail 0 rc 0
 [00:23:22] no stop flags - clean block
 RUNNER_V22_DONE 00:23:22
+[13:11:03] block: verified resume 13000 -> 18000
+[13:11:03] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+92843
+[13:11:07] TRAINER_LAUNCH_FAILED
+[13:12:04] block: verified resume 13000 -> 18000
+[13:12:04] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+94823
+[13:12:07] TRAINER_LAUNCH_FAILED
+[13:13:07] block: verified resume 13000 -> 18000
+[13:13:07] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+96751
+[13:13:10] TRAINER_LAUNCH_FAILED

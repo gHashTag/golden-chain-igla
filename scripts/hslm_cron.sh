@@ -38,7 +38,17 @@ dry(){ if [ "$DRY_RUN" = "1" ]; then say "DRY-RUN: would: $*"; return 1; fi; ret
 if ! mkdir "$LOCKDIR" 2>/dev/null; then log "lock held by another run - exit"; exit 0; fi
 trap 'rmdir "$LOCKDIR" 2>/dev/null' EXIT
 
-say "=== run start (dry_run=$DRY_RUN) ==="
+# audit: recorded mode + binary sha; GAP if the previous run was >20 min ago (sleep/missed intervals)
+BENV=/tmp/hslm/block.env
+if [ -f "$BENV" ]; then . "$BENV"; fi
+_bsha=$(shasum -a 256 "${W}/build/${BIN:-./train_hslm_v2}" 2>/dev/null | awk '{print $1}')
+_lastlog=$(tail -1 "$LOG" 2>/dev/null | awk '{print $1}')
+if [ -n "${_lastlog:-}" ]; then
+  _lt=$(date -j -f "%Y-%m-%dT%H:%M:%SZ" "${_lastlog}" +%s 2>/dev/null || echo 0)
+  _now=$(date +%s)
+  if [ $(( _now - _lt )) -gt 1200 ]; then say "GAP: previous run $(( (_now-_lt)/60 )) min ago (sleep/missed intervals) - not OK"; fi
+fi
+say "=== run start (dry_run=$DRY_RUN) mode=${BIN:-?} speed=${SPEED:-?} target=${TARGET:-?} bin=${_bsha:0:16}… ==="
 
 # --- helpers ---
 last_trainer_step(){ grep -E "^step [0-9]+ objective" "$TLOG" 2>/dev/null | tail -1 | awk '{print $2}'; }
@@ -73,21 +83,37 @@ else
   fi
 fi
 if [ "${STALL:-0}" = "1" ]; then
-  rc=$(cat "$RESTART_COUNT" 2>/dev/null || echo 0)
-  if [ "$rc" -ge 1 ]; then
-    notify "block B STALLED, auto-restart already used (rc=$rc) - ESCALATE to owner"
-  elif [ "$DRY_RUN" = "1" ]; then
-    say "DRY-RUN: would restart block B from newest ws checkpoint via runner (same binary/cfg)"
-  else
-    BENV=/tmp/hslm/block.env
-    if [ -f "$BENV" ]; then
-      . "$BENV"
-      say "   restarting block once with RECORDED mode: BIN=${BIN:-./train_hslm} SPEED=${SPEED:-2} TARGET=${TARGET:-13000}"
-      HSLM_BIN="${BIN:-./train_hslm}" HSLM_SPEED="${SPEED:-2}" "$RUNNER" "${TARGET:-13000}" >> "$LOG" 2>&1
-      echo 1 > "$RESTART_COUNT"
-      log "auto-restart issued with recorded block mode (restart_count=1)"
+  if grep -qiE '(^|[^a-z])nan([^a-z]|$)' "$TLOG" 2>/dev/null; then
+    if [ ! -f /tmp/hslm/diverged ]; then
+      touch /tmp/hslm/diverged
+      notify "NaN/inf in trainer log - stop + one restart from last checkpoint (same mode)"
+      pkill -x train_hslm 2>/dev/null; sleep 2
+      BENV=/tmp/hslm/block.env; . "$BENV" 2>/dev/null
+      HSLM_BIN="${BIN:-./train_hslm_v2}" HSLM_SPEED="${SPEED:-3}" "$RUNNER" "${TARGET:-18000}" >> "$LOG" 2>&1
+      log "diverged: stopped + one restart from last checkpoint"
     else
-      notify "block mode not recorded (/tmp/hslm/block.env missing) - NOT restarting (no silent old-binary fallback). Owner: start the block with a recorded binary+mode."
+      : > /tmp/hslm/PAUSE; notify "NaN/inf again - SAFE PAUSE (owner check). Not restarting."
+    fi
+  elif [ -f /tmp/hslm/PAUSE ]; then
+    notify "SAFE PAUSE active (/tmp/hslm/PAUSE) - not restarting. Owner action needed."
+  else
+    RT=/tmp/hslm/restarts.log; touch "$RT"
+    now=$(date +%s); cnt=$(awk -v n="$now" '$1 > n-3600' "$RT" 2>/dev/null | wc -l)
+    if [ "${cnt:-0}" -ge 3 ]; then
+      : > /tmp/hslm/PAUSE; notify "3 restarts in the last hour - SAFE PAUSE (owner check). Not restarting."
+    elif [ "$DRY_RUN" = "1" ]; then
+      say "DRY-RUN: would restart block with RECORDED mode (block.env)"
+    else
+      BENV=/tmp/hslm/block.env
+      if [ -f "$BENV" ]; then
+        . "$BENV"
+        say "   restarting block with RECORDED mode: BIN=${BIN:-?} SPEED=${SPEED:-?} TARGET=${TARGET:-?}"
+        HSLM_BIN="${BIN:-./train_hslm_v2}" HSLM_SPEED="${SPEED:-3}" "$RUNNER" "${TARGET:-18000}" >> "$LOG" 2>&1
+        echo "$(date +%s)" >> "$RT"
+        log "auto-restart issued with recorded block mode (restart #$((cnt+1)) this hour)"
+      else
+        notify "block mode not recorded (/tmp/hslm/block.env missing) - NOT restarting (no silent fallback)."
+      fi
     fi
   fi
 fi
@@ -179,6 +205,41 @@ EOF
     printf '{"issue":"13999","milestone":"M4","component":"gate-13000-auto","status":"ready","note":"auto gate by cron: eval 13000 + receipt + HF publish; block C needs owner GO"}\n' >> "$R/t27l-2026-12-14.jsonl"
     touch "$GATE_MARK"
     say "   gate done - STOP (no block C / s3 / s4 without owner GO)"
+  fi
+fi
+
+# --- 18000 gate (pre-approved by ORDER 1c): eval 18000 + table + receipt + HF publish, then STOP ---
+if [ "${ws_now:-0}" -ge 18000 ] && [ -f "$OUT/ckpt_18000.state" ] && [ ! -f /tmp/hslm/gate_18000.done ] && ! runner_alive && ! trainer_alive; then
+  say "BLOCK C COMPLETE (18000 present, trainer dead) - running pre-approved gate"
+  if [ "$DRY_RUN" = "1" ]; then
+    say "DRY-RUN: would run full eval 18000, write receipt, publish 18000 to HF, then STOP (s4/threads need GO)"
+  else
+    printf 'steps=18000\ntotal=18000\nresume=18000\nseed=1729\neval_windows=19683\n' > /tmp/hslm/train.cfg
+    ( cd "$W/build" && ./train_hslm ) > "$R/fulleval_18000.log" 2>&1
+    line=$(grep -E "^step 18000 objective" "$R/fulleval_18000.log" | tail -1)
+    getv(){ echo "$line" | awk -v k="$1" '{for(i=1;i<=NF;i++) if($i==k) print $(i+1)}'; }
+    V=$(getv valid_loss); VP=$(getv valid_ppl); F=$(getv valid_full_loss); FP=$(getv valid_full_ppl)
+    say "   eval 18000: valid=$V/$VP full=$F/$FP"
+    cat > "$R/2026-12-15-gate-18000.md" <<EOF
+# Gate 18000 — full eval + publication receipt
+
+Auto-generated by hslm_cron.sh on $(date -u +%Y-%m-%dT%H:%M:%SZ) (pre-approved gate per ORDER 1c).
+Eval: full 19,683 windows, eval-only, old binary (s2; bit-exact vs the s3 training mode), log receipts/fulleval_18000.log.
+
+| Metric (19,683) | 8000 | 10000 | 13000 | 18000 |
+|---|---|---|---|---|
+| valid_loss | 3.2292 | 3.2148 | 3.1839 | ${V:-?} |
+| valid_ppl | 25.26 | 24.90 | 24.14 | ${VP:-?} |
+| full_loss | 3.2352 | 3.2247 | 3.1922 | ${F:-?} |
+| full_ppl | 25.41 | 25.15 | 24.34 | ${FP:-?} |
+
+Gate rules: receipts/2026-12-14-GATE-RULES.md. s4 / threads need separate owner GO.
+EOF
+    hf upload playra/hslm-t27-2m "$OUT/ckpt_18000.state" ckpt_18000.state >/dev/null 2>&1 && say "   published 18000.state" || notify "HF upload 18000.state failed"
+    hf upload playra/hslm-t27-2m "$OUT/ckpt_18000.bin" ckpt_18000.bin >/dev/null 2>&1 && say "   published 18000.bin" || notify "HF upload 18000.bin failed"
+    printf '{"issue":"13999","milestone":"M5","component":"gate-18000-auto","status":"ready","note":"auto gate by cron: eval 18000 + receipt + HF publish; s4/threads need owner GO"}\n' >> "$R/t27l-2026-12-14.jsonl"
+    touch /tmp/hslm/gate_18000.done
+    say "   gate done - STOP (s4/threads need owner GO)"
   fi
 fi
 
