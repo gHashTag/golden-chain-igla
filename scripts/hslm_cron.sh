@@ -42,12 +42,17 @@ trap 'rmdir "$LOCKDIR" 2>/dev/null' EXIT
 BENV=/tmp/hslm/block.env
 if [ -f "$BENV" ]; then . "$BENV"; fi
 _bsha=$(shasum -a 256 "${W}/build/${BIN:-./train_hslm_v2}" 2>/dev/null | awk '{print $1}')
-_lastlog=$(tail -1 "$LOG" 2>/dev/null | awk '{print $1}')
-if [ -n "${_lastlog:-}" ]; then
-  _lt=$(date -j -f "%Y-%m-%dT%H:%M:%SZ" "${_lastlog}" +%s 2>/dev/null || echo 0)
-  _now=$(date +%s)
-  if [ $(( _now - _lt )) -gt 1200 ]; then say "GAP: previous run $(( (_now-_lt)/60 )) min ago (sleep/missed intervals) - not OK"; fi
+# GAP via epoch service file (NOT log-tail parse: macOS date -j -f treats trailing Z as local -> 7h error)
+LAST_EPOCH="$R/last_run_epoch"
+_now=$(date +%s)
+if [ -f "$LAST_EPOCH" ]; then
+  _lt=$(cat "$LAST_EPOCH" 2>/dev/null || echo 0)
+  case "${_lt:-}" in ''|*[!0-9]*) _lt=0 ;; esac
+  if [ "$_lt" -gt 0 ] 2>/dev/null && [ $(( _now - _lt )) -gt 1200 ]; then
+    say "GAP: previous run $(( (_now-_lt)/60 )) min ago (sleep/missed intervals) - not OK"
+  fi
 fi
+date +%s > "$LAST_EPOCH" 2>/dev/null || true
 say "=== run start (dry_run=$DRY_RUN) mode=${BIN:-?} speed=${SPEED:-?} target=${TARGET:-?} bin=${_bsha:0:16}… ==="
 
 # --- helpers ---
