@@ -17,7 +17,7 @@
 # Usage: run_phase3.sh <target_step>   (default 10000)
 set -u
 export PATH="$HOME/.local/bin:$PATH"
-HF_UPLOAD=1
+HF_UPLOAD=${HF_UPLOAD:-0}
 HF_EVERY=1          # per-save upload every N steps (5 = every 500; milestones always)
 HF_FAIL_MAX=3       # consecutive per-save failures before backing off (loud)
 HF_FAIL_STREAK=0
