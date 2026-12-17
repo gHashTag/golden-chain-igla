@@ -58,14 +58,18 @@ say "=== run start (dry_run=$DRY_RUN) mode=${BIN:-?} speed=${SPEED:-?} target=${
 # --- helpers ---
 last_trainer_step(){ grep -E "^step [0-9]+ objective" "$TLOG" 2>/dev/null | tail -1 | awk '{print $2}'; }
 ws_last_step(){ ls "$OUT"/ckpt_*.state 2>/dev/null | sed -nE 's/.*ckpt_([0-9]+)\.state/\1/p' | sort -n | tail -1; }
-# trainer_alive = EXACT binary from recorded block mode (block.env BIN), not -f (no false matches)
+# trainer_alive = the recorded block binary, but NEVER report a live trainer as dead:
+# the recorded BIN can be stale (block.env written by an older block), while a
+# trainer for the CURRENT run is alive under a different name. Checking the
+# recorded name first keeps the "exact binary" intent (no false matches), and the
+# fallback covers both known trainer names so a live run is never called DEAD
+# (a false DEAD verdict makes the cron try to auto-restart a healthy run).
 trainer_alive(){
   if [ -f /tmp/hslm/block.env ]; then
     . /tmp/hslm/block.env
-    pgrep -x "$(basename "${BIN:-train_hslm_v2}")" >/dev/null
-  else
-    pgrep -x train_hslm >/dev/null || pgrep -x train_hslm_v2 >/dev/null
+    pgrep -x "$(basename "${BIN:-train_hslm_v2}")" >/dev/null && return 0
   fi
+  pgrep -x train_hslm >/dev/null || pgrep -x train_hslm_v2 >/dev/null
 }
 block_b_done(){ [ -f "$OUT/ckpt_13000.state" ] && [ -f "$OUT/ckpt_13000.bin" ] && ! trainer_alive; }
 
