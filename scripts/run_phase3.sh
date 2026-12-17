@@ -34,6 +34,13 @@ LOSS_STOP=3.40
 MIN_EXT_KIB=122880  # 120 MiB: must cover a milestone PAIR (53.5 MiB x 2 across the phase) + margin (owner correction 2026-12-14)
 mkdir -p "$OUT" "$FLAGS" 2>/dev/null
 rm -f "$FLAGS"/STOP_* 2>/dev/null
+# safe-pause: refuses to start while a PAUSE marker exists (persistent state/ or /tmp/hslm)
+for _pd in "$W/state" /tmp/hslm; do
+  if [ -f "$_pd/PAUSE" ]; then
+    echo "[$(date +%H:%M:%S)] PAUSE active ($_pd/PAUSE) - not starting training" >> "$RL"
+    exit 1
+  fi
+done
 
 log(){ echo "[$(date +%H:%M:%S)] $*" >> "$RL"; }
 
@@ -90,6 +97,7 @@ eval_every=250
 ckpt_every=100
 profile=1
 speed=${HSLM_SPEED:-2}
+synth=0
 EOF
 log "cfg: $(tr '\n' ' ' < /tmp/hslm/train.cfg)"
 

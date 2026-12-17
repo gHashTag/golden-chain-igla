@@ -12,6 +12,11 @@ EXT="/Volumes/Video:Foto:Doc Playra/Mac-code-backup-playra-20261210/hslm-checkpo
 TLOG="$W/receipts/run_phase2.log"
 RL="$W/receipts/runner_v2.log"
 mkdir -p "$OUT" "$EXT" 2>/dev/null
+# safe-pause: refuses to launch if a PAUSE marker exists anywhere (persistent state/ or /tmp/hslm)
+if [ -f "$W/state/PAUSE" ] || [ -f /tmp/hslm/PAUSE ]; then
+  echo "2026-12-17T14:07:08Z PAUSE active - launch aborted" >> "$RL"
+  exit 1
+fi
 
 log(){ echo "[$(date +%H:%M:%S)] $*" >> "$RL"; }
 

@@ -9,6 +9,11 @@ W=/Users/playra/golden-chain-igla-task
 OUT="$W/checkpoints/resume-2026-12-14"
 LOG="$W/receipts/run_8010_8510.log"
 mkdir -p "$OUT"
+# safe-pause: refuses to start while a PAUSE marker exists (persistent state/ or /tmp/hslm)
+if [ -f "$W/state/PAUSE" ] || [ -f /tmp/hslm/PAUSE ]; then
+  echo "PAUSE active - launch refused" >> "$W/receipts/run_8010_8510.log"
+  exit 1
+fi
 cd "$W/build" || exit 1
 
 /usr/bin/time -l ./train_hslm > "$LOG" 2>&1 &

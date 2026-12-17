@@ -190,7 +190,9 @@ fi
 ws_now=$(ws_last_step)
 if [ "${ws_now:-0}" -ge 13000 ] && [ -f "$OUT/ckpt_13000.state" ] && [ ! -f "$GATE_MARK" ] && ! runner_alive && ! trainer_alive; then
   say "BLOCK B COMPLETE (13000 present, trainer dead) - running pre-approved gate"
-  if [ "$DRY_RUN" = "1" ]; then
+  if [ -f "$W/state/PAUSE" ] || [ -f /tmp/hslm/PAUSE ]; then
+    say "PAUSE active - skipping 13000 gate"
+  elif [ "$DRY_RUN" = "1" ]; then
     say "DRY-RUN: would run full eval 13000, write receipt, publish 13000 to HF, then STOP"
   else
     cp "$TLOG" "$TLOG.cronbak" 2>/dev/null
@@ -226,7 +228,9 @@ fi
 # --- 18000 gate (pre-approved by ORDER 1c): eval 18000 + table + receipt + HF publish, then STOP ---
 if [ "${ws_now:-0}" -ge 18000 ] && [ -f "$OUT/ckpt_18000.state" ] && [ ! -f /tmp/hslm/gate_18000.done ] && ! runner_alive && ! trainer_alive; then
   say "BLOCK C COMPLETE (18000 present, trainer dead) - running pre-approved gate"
-  if [ "$DRY_RUN" = "1" ]; then
+  if [ -f "$W/state/PAUSE" ] || [ -f /tmp/hslm/PAUSE ]; then
+    say "PAUSE active - skipping 18000 gate"
+  elif [ "$DRY_RUN" = "1" ]; then
     say "DRY-RUN: would run full eval 18000, write receipt, publish 18000 to HF, then STOP (s4/threads need GO)"
   else
     printf 'steps=18000\ntotal=18000\nresume=18000\nseed=1729\neval_windows=19683\n' > /tmp/hslm/train.cfg

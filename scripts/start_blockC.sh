@@ -10,7 +10,7 @@ W=/Users/playra/golden-chain-igla-task
 # record the mode (cron restarts use this; no silent old-binary fallback)
 printf 'BIN=./train_hslm_v2\nSPEED=3\nTARGET=18000\n' > /tmp/hslm/block.env
 # safe-pause respect: if the cron put a pause up, do not start/restart
-if [ -f /tmp/hslm/PAUSE ]; then
+if [ -f "$W/state/PAUSE" ] || [ -f /tmp/hslm/PAUSE ]; then
   echo "$(date -u +%FT%TZ) PAUSE active - not starting block C" >> "$W/receipts/cron.log"
   exit 0
 fi

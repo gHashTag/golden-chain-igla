@@ -1,5 +1,7 @@
 # checkpoints: live on internal SSD + HF + external disk (not in git)
 checkpoints/
+# persistent run state: PAUSE marker, train.cfg mirror, token mirrors (not in git)
+state/
 t27/
 build/
 corpus/
