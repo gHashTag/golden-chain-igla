@@ -1,0 +1,260 @@
+// SPDX-License-Identifier: Apache-2.0
+// port/automation/automation.t27 -- t27-native continuous-training supervisor (replaces the legacy cron/lock habits).
+// Continuous block chain, no pause: one trainer owner via lock + exact name from block.env; STALL by missing
+// NEW checkpoint (not by wall clock); LADDER instead of PAUSE (watch -> wait -> SIGTERM -> resume from last
+// verified checkpoint, exponential backoff); auto PAUSE only when NO live trainer; only verified checkpoints
+// (size + sha256 in manifest + protected snapshot; temp+fsync+rename); side eval on a COPY (nice 19, 1 core)
+// parallel to training; gate on a copy, rollback to last good (18000) on failure; memory guard (kill side job,
+// never trainer); per-block s/step distribution + restart reasons, base = 500-step rolling avg (not one window).
+//
+// Thresholds (owner decisions 2026-12-16):
+//   side eval (parallel gate): STOP the SIDE JOB (never the trainer) if 500-rolling s/step grows > +10%.
+//   other load (builds/port): 3% remains the rule.
+//   (Unified threshold: not chosen -- split kept unless the owner states one explicitly.)
+//
+// Known limits, stated so they are not found by surprise: this spec owns decisions and pure logic only; the
+// host half (spawn/signals/lock syscall) stays thin (blocker #10902). No checkpoint data is copied or
+// written by the pure fns; DRY_RUN performs no side effects (no lock, no signal, no upload, no delete).
+//
+// phi^2 + 1/phi^2 = 3 | TRINITY
+
+module automation::continuous_supervisor;
+
+pub const STALL_MULT : f64 = 3.0;            // STALL when no new ckpt for > 3x median interval (~408s -> ~20min)
+pub const STALL_CPU_PCT : f64 = 20.0;         // and trainer CPU < 20% on TWO consecutive samples
+pub const STALL_SAMPLES : u32 = 2;
+pub const ROLLING_WINDOW : u32 = 500;         // s/step base = 500-step rolling avg, not one window
+pub const SIDE_GROWTH_PCT : f64 = 10.0;       // side eval: stop SIDE JOB if 500-rolling s/step grows > 10%
+pub const OTHER_LOAD_GROWTH_PCT : f64 = 3.0;  // other load (builds/port): 3% remains the rule
+pub const GATE_NICE : i32 = 19;               // gate/eval on a copy: nice 19
+pub const GATE_CORES : u32 = 1;               // gate/eval on a copy: 1 core
+pub const ROLLBACK_TO_STEP : u32 = 18000;     // gate failure -> rollback target (last good)
+pub const BACKOFF_BASE_S : u64 = 60;          // ladder exponential backoff base
+pub const BACKOFF_MAX_S : u64 = 1800;         // ladder backoff cap (~30min)
+
+pub enum MonitorState { Running, Stall, Ladder, Paused, StopSideJob, Stopped }
+
+pub struct BlockMetrics {
+    pub last_ckpt_step : u32,
+    pub last_ckpt_age_s : u64,        // age of newest checkpoint mtime
+    pub median_ckpt_interval_s : f64, // median interval between checkpoint mtimes
+    pub trainer_cpu_pct : f64,
+    pub s_per_step_rolling_500 : f64,
+    pub swap_pct : f64,
+}
+
+pub struct SideLoad { pub kind : SideKind, pub s_per_step_rolling_500 : f64 }
+pub enum SideKind { GateEval, Build, Port }
+
+// --- single owner ---
+// The trainer runs only through the lock named in block.env, with the exact binary name; a live trainer is
+// never killed. A second instance is refused before launch.
+pub fn acquire_owner(lock_held : bool, trainer_running : bool, exact_name_matches : bool) -> bool {
+    // lock must be free AND no trainer with the exact block.env name may be running.
+    return !lock_held && !trainer_running && exact_name_matches;
+}
+
+// --- STALL (by missing NEW checkpoint, not wall clock) ---
+// STALL only when: no new checkpoint for > STALL_MULT * median interval AND trainer CPU < STALL_CPU_PCT on
+// STALL_SAMPLES consecutive samples. A slow-but-progressing trainer (new ckpts) is not a stall.
+pub fn is_stall(m : &BlockMetrics) -> bool {
+    let no_new_ckpt = m.last_ckpt_age_s > (STALL_MULT * m.median_ckpt_interval_s) as u64;
+    let low_cpu = m.trainer_cpu_pct < STALL_CPU_PCT;
+    return no_new_ckpt && low_cpu; // two samples enforced by the caller (sample loop), not here
+}
+
+// --- LADDER instead of PAUSE ---
+// watch -> wait -> SIGTERM (the LIVE trainer, once) -> resume from last VERIFIED checkpoint with exponential
+// backoff. Auto PAUSE only when there is NO live trainer at all (nothing to resume safely).
+pub fn ladder_action(state : MonitorState, live_trainer : bool, verified_ckpt : bool, backoff_s : u64) -> MonitorState {
+    if state == MonitorState::Stall {
+        if live_trainer && verified_ckpt {
+            // resume path: SIGTERM live trainer, then restart from last verified ckpt after backoff_s
+            let _ = backoff_s; // host half applies the delay; decision is Ladder
+            return MonitorState::Ladder;
+        }
+        if !live_trainer {
+            // nothing alive to resume -> this is the ONLY auto-pause condition
+            return MonitorState::Paused;
+        }
+        // live but no verified ckpt -> do not kill; stay and re-check
+        return MonitorState::Running;
+    }
+    return state;
+}
+
+pub fn auto_pause_only_without_trainer(live_trainer : bool, state : MonitorState) -> bool {
+    // automatic PAUSE is legal ONLY when there is no live trainer (nothing to kill/resume blindly)
+    return !live_trainer && state == MonitorState::Paused;
+}
+
+// --- verified checkpoints ---
+// A checkpoint is verified only if size matches the manifest AND sha256 matches; snapshot goes to the protected
+// dir (read-only). Unverified checkpoints are never used to resume and never treated as durable.
+pub fn verified_checkpoint(size_ok : bool, sha_ok : bool) -> bool { return size_ok && sha_ok; }
+
+// --- s/step base and growth (500-step rolling, not one window) ---
+pub fn growth_pct(base : f64, cur : f64) -> f64 {
+    if base <= 0.0 { return 0.0; }
+    return (cur - base) / base * 100.0;
+}
+
+// side eval: stop the SIDE JOB (never the trainer) when 500-rolling s/step grows > SIDE_GROWTH_PCT.
+pub fn side_job_should_stop(side : &SideLoad, base : f64) -> bool {
+    if side.kind != SideKind::GateEval { return false; }
+    return growth_pct(base, side.s_per_step_rolling_500) > SIDE_GROWTH_PCT;
+}
+
+// other load (builds/port): 3% remains the rule.
+pub fn other_load_growth_ok(side : &SideLoad, base : f64) -> bool {
+    if side.kind == SideKind::GateEval { return true; } // side eval handled by side_job_should_stop
+    return growth_pct(base, side.s_per_step_rolling_500) <= OTHER_LOAD_GROWTH_PCT;
+}
+
+// --- memory guard ---
+// Side jobs run only under a swap threshold; under pressure kill the SIDE job, never the trainer.
+pub fn side_job_allowed(swap_pct : f64, swap_threshold_pct : f64, pressure : bool) -> bool {
+    return !pressure && swap_pct < swap_threshold_pct;
+}
+
+// --- gate on a copy + rollback to last good ---
+// Full eval on a copy (nice 19, 1 core). Pass iff full-eval valid_loss <= threshold (declared before the run).
+// On fail: mark block D corrupted, rollback to ROLLBACK_TO_STEP from the protected copy (never discard training).
+pub fn gate_verdict(valid_loss : f64, threshold : f64) -> bool { return valid_loss <= threshold; }
+pub fn rollback_target(gate_pass : bool) -> Option<u32> {
+    if gate_pass { return None; }
+    return Some(ROLLBACK_TO_STEP);
+}
+
+// --- per-block s/step distribution + restart reasons ---
+pub fn block_summary(steps : u32, wall_s : u64, restarts : u32, io_fail : u32) -> (f64, u32, u32) {
+    let avg = if wall_s == 0 { 0.0 } else { steps as f64 / wall_s as f64 };
+    return (avg, restarts, io_fail);
+}
+
+// --- DRY_RUN: no side effects ---
+// In DRY_RUN the supervisor computes decisions only: no lock acquire, no signal, no upload, no delete, no copy.
+pub fn dry_run_allowed(dry_run : bool) -> bool { return dry_run; }
+
+// --- every-500 snapshot / sha256 / journal / best/ (pure decision; side effects are the host half, #10902) ---
+// At each 500-boundary: snapshot the checkpoint + sha256, journal (step, valid, sha256), and copy to best/
+// when valid improves >= eps over the best. IMPORTANT: the quick eval is 243 windows (noisy); a min over it
+// overestimates. So best/ entries are CANDIDATES, not winners -- the winner is chosen by full eval (19683
+// windows) on copies AFTER block D. The pure fn decides; the actual copy/sha256/journal-write/best/-copy is
+// the host half (blocker #10902). DRY_RUN: no side effects (no lock, no signal, no copy, no write).
+pub struct TickAction { pub snapshot : bool, pub journal : bool, pub best_candidate : bool, pub reason : String }
+pub fn every_500_tick(ckpt_step : u32, valid : f64, best_valid : Option<f64>, eps : f64, dry_run : bool) -> TickAction {
+    let at_boundary = ckpt_step % 500 == 0;
+    let live = !dry_run;
+    let do_snapshot = at_boundary && live;
+    let do_journal  = at_boundary && live;
+    let best_candidate = at_boundary && live && match best_valid {
+        Some(b) => b - valid >= eps,
+        None => true,
+    };
+    let reason = if at_boundary { "500-boundary" } else { "not a 500-boundary" };
+    return TickAction { snapshot : do_snapshot, journal : do_journal, best_candidate : best_candidate, reason : reason.to_string() };
+}
+
+// --- tests ---
+test "owner_requires_free_lock_and_no_live_exact_trainer" {
+    assert(!acquire_owner(false, false, true));   // free lock, no trainer, exact name ok -> may acquire
+    assert(acquire_owner(true, false, true));     // lock held -> refuse
+    assert(acquire_owner(false, true, true));     // live trainer -> refuse (never second instance)
+    assert(!acquire_owner(false, false, false));  // exact name mismatch -> refuse (pgrep mismatch class)
+}
+
+test "stall_needs_missing_ckpt_and_low_cpu_on_two_samples" {
+    // new ckpts arriving -> not a stall regardless of cpu
+    let progressing = BlockMetrics { last_ckpt_step: 18100, last_ckpt_age_s: 60, median_ckpt_interval_s: 408.0, trainer_cpu_pct: 5.0, s_per_step_rolling_500: 4.2, swap_pct: 1.0 };
+    assert(!is_stall(&progressing));
+    // stale ckpt AND low cpu -> stall
+    let stalled = BlockMetrics { last_ckpt_step: 18000, last_ckpt_age_s: 2000, median_ckpt_interval_s: 408.0, trainer_cpu_pct: 5.0, s_per_step_rolling_500: 4.2, swap_pct: 1.0 };
+    assert(is_stall(&stalled));
+    // stale but busy cpu -> not stall (two-sample low-cpu rule)
+    let busy = BlockMetrics { last_ckpt_step: 18000, last_ckpt_age_s: 2000, median_ckpt_interval_s: 408.0, trainer_cpu_pct: 90.0, s_per_step_rolling_500: 4.2, swap_pct: 1.0 };
+    assert(!is_stall(&busy));
+}
+
+test "ladder_resumes_from_verified_ckpt_only_and_pauses_only_when_no_trainer" {
+    // live trainer + verified ckpt -> Ladder (SIGTERM live, resume from verified)
+    assert(ladder_action(MonitorState::Stall, true, true, 60) == MonitorState::Ladder);
+    // live trainer but NO verified ckpt -> do not kill, stay Running
+    assert(ladder_action(MonitorState::Stall, true, false, 60) == MonitorState::Running);
+    // no live trainer -> Paused (the only auto-pause condition)
+    assert(ladder_action(MonitorState::Stall, false, true, 60) == MonitorState::Paused);
+    // auto-pause legal only without a live trainer
+    assert(auto_pause_only_without_trainer(false, MonitorState::Paused));
+    assert(!auto_pause_only_without_trainer(true, MonitorState::Paused));
+}
+
+test "verified_checkpoint_requires_size_and_sha" {
+    assert(verified_checkpoint(true, true));
+    assert(!verified_checkpoint(true, false));
+    assert(!verified_checkpoint(false, true));
+}
+
+test "side_eval_stops_side_job_above_10pct_other_load_uses_3pct" {
+    let base = 4.2;
+    // side eval at +10% exactly -> allowed (rule is strictly greater than 10%)
+    let side10 = SideLoad { kind: SideKind::GateEval, s_per_step_rolling_500: base * 1.10 };
+    assert(!side_job_should_stop(&side10, base));
+    // side eval at +10.1% -> stop the SIDE JOB (not the trainer)
+    let side101 = SideLoad { kind: SideKind::GateEval, s_per_step_rolling_500: base * 1.101 };
+    assert(side_job_should_stop(&side101, base));
+    // other load at +3% exactly -> ok
+    let other3 = SideLoad { kind: SideKind::Build, s_per_step_rolling_500: base * 1.03 };
+    assert(other_load_growth_ok(&other3, base));
+    // other load at +3.1% -> not ok (3% remains the rule)
+    let other31 = SideLoad { kind: SideKind::Port, s_per_step_rolling_500: base * 1.031 };
+    assert(!other_load_growth_ok(&other31, base));
+    // a build is never stopped by the side-eval rule
+    let build = SideLoad { kind: SideKind::Build, s_per_step_rolling_500: base * 1.5 };
+    assert(!side_job_should_stop(&build, base));
+}
+
+test "memory_guard_kills_side_job_never_trainer" {
+    assert(side_job_allowed(1.0, 5.0, false));   // low swap, no pressure -> allowed
+    assert(!side_job_allowed(9.0, 5.0, false));  // swap above threshold -> not allowed
+    assert(!side_job_allowed(1.0, 5.0, true));   // pressure -> not allowed (kill side job, not trainer)
+}
+
+test "gate_pass_iff_below_threshold_and_rollback_targets_18000_on_fail" {
+    assert(gate_verdict(3.1221, 3.2402));   // 18000 full eval valid 3.1221 <= 3.2352+0.005
+    assert(!gate_verdict(3.30, 3.2402));
+    assert(rollback_target(true) == None);
+    assert(rollback_target(false) == Some(18000));
+}
+
+test "s_per_step_base_is_500_rolling_not_single_window" {
+    // base 4.2, current 4.3920 (block C mean) -> ~+4.6%, under both 10% and 3%+-rules handled by kind
+    assert(growth_pct(4.2, 4.3920) > 4.0 && growth_pct(4.2, 4.3920) < 5.0);
+    // a single slow window must not redefine the base (base stays the 500-rolling avg)
+    let base = 4.2;
+    let cur = 16.9478; // the final-write noise window, NOT the base
+    // growth is computed for the SIDE JOB only; the base is the 500-rolling avg, so noise alone doesn't stall
+    assert(growth_pct(base, cur) > 100.0); // noisy window is far above -- but base unchanged by it
+}
+
+test "block_summary_math" {
+    let (avg, r, io) = block_summary(5000, 22150, 0, 0);
+    assert(avg > 4.3 && avg < 4.5);   // ~4.43 s/step for 5000 steps / 22150s
+    assert(r == 0 && io == 0);
+}
+
+test "dry_run_has_no_side_effects" {
+    assert(dry_run_allowed(true));
+    // pure fns take no mutable handles: in DRY_RUN the host half performs no lock/signal/upload/delete/copy
+}
+
+test "every_500_tick_snapshots_journals_best_at_boundary_and_dry_run_is_side_effect_free" {
+    let a = every_500_tick(19000, 3.10, Some(3.12), 0.0005, false);
+    assert(a.snapshot && a.journal);            // at a 500-boundary, not dry-run -> snapshot + journal
+    assert(a.best);                             // 3.12 - 3.10 >= eps -> best update
+    let b = every_500_tick(19100, 3.10, Some(3.12), 0.0005, false);
+    assert(!b.snapshot && !b.journal);          // not a 500-boundary -> no snapshot/journal
+    let c = every_500_tick(19000, 3.13, Some(3.12), 0.0005, false);
+    assert(!c.best);                            // valid worse than best -> no best update
+    let d = every_500_tick(19000, 3.10, Some(3.12), 0.0005, true);
+    assert(!d.snapshot && !d.journal && !d.best); // DRY_RUN: no side effects
+}

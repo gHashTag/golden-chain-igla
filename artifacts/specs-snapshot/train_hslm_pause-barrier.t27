@@ -1,0 +1,33 @@
+// SPDX-License-Identifier: Apache-2.0
+; specs/ml/train_hslm_pause-barrier.t27 — PAUSE barrier contract for HSLM training launch
+;
+; WHAT IS REUSED, NOT COPIED: the PAUSE guard protocol (both paths), the synth=0
+; transition guard, the block.env ordering (PAUSE check before mode recording).
+; Issue: gHashTag/t27#10372+pause.
+;
+; THE MODEL: HSLM training run with resume=24000 → 28000, valid_loss baseline 3.1128 at ckpt_24000.
+; THE STEP: resume from verified ckpt_24000 to 28000; eval every 100 steps; valid_loss must remain near 3.11.
+; THE FILES:
+;   /tmp/hslm/PAUSE           — pause marker (owner-controlled); if present, NO start/restart
+;   /state/PAUSE            — persistent pause marker (survives launch); if present, NO start/restart
+;   /tmp/hslm/block.env       — recorded mode (BIN/SPEED/TARGET) for cron auto-restart;
+;                             MUST be written AFTER PAUSE guard; stale BIN causes false DEAD verdict
+;   /tmp/hslm/train.cfg       — config with steps=28000 total=28000 resume=24000 seed=1729
+;                             synth=0  (no synthetic data transition)
+;   scripts/start_blockC.sh   — PAUSE guard BEFORE block.env write; if PAUSE active → exit 0
+;   scripts/hslm_cron.sh      — trainer_alive() checks both train_hslm and train_hslm_v2;
+;                             never reports live trainer as DEAD (no false-stall auto-restart)
+;   scripts/run_phase3.sh     — resume=24000 → 28000; synth=0 explicit in heredoc
+;
+; CONTRACT:
+; 1. PAUSE is checked on BOTH paths (/state/PAUSE AND /tmp/hslm/PAUSE) BEFORE any mode recording or launch
+; 2. block.env is recorded ONLY if PAUSE is inactive on both paths
+; 3. synth=0 is explicit in train.cfg; no synthetic data transition is active
+; 4. trainer_alive() dual-name fallback covers both train_hslm and train_hslm_v2;
+;    a live trainer is NEVER reported as DEAD/STALLED (prevents silent auto-restart with wrong binary)
+; 5. Cron supervisor runs hslm_cron.sh every 15 min outside launchd; does not survive reboot without re-launch
+;
+; certify: scripts/start_blockC.sh line 13 checks PAUSE before line 11 block.env write
+; certify: scripts/hslm_cron.sh trainer_alive() has pgrep train_hslm || pgrep train_hslm_v2 fallback
+; certify: /tmp/hslm/train.cfg contains synth=0
+;
