@@ -9,3 +9,6 @@ corpus/
 *.bin
 .DS_Store
 __pycache__/
+
+# post_train cron log — owner instruction 2026-12-18 (не коммитить)
+receipts/post_train.log
