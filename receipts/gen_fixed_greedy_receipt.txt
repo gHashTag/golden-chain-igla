@@ -1,0 +1,20 @@
+step 28000 prompt_bytes 16 prompt_tokens 3 generated 40 seed 0 temp_milli 800 eos 0 load_secs_ms 45 gen_secs_ms 6749 tok_per_s_milli 5926
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 463 105 268 615 560 118 266 303 414 277 294 400 551 323 535 533 280 383 88 282 114 488 346 273 87 121 610 276 112 526 272 113 279 446 314 383 453 104 289 522 592 118
+---decoded---
+Once upon a timend of the story is that he was not happy. They played together and said, "Thank you, Suddenly, the mouse and said, "I don't worr
+step 28000 prompt_bytes 38 prompt_tokens 9 generated 40 seed 0 temp_milli 800 eos 0 load_secs_ms 45 gen_secs_ms 7790 tok_per_s_milli 5134
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 427 644 498 566 340 472 121 354 273 277 511 379 485 260 461 512 513 280 104 101 261 314 383 88 282 114 488 346 273 473 273 550 442 678 113 260 464 410 696 473 540 618 440 461 298 267 278 440
+---decoded---
+The little girl was very happy because, he saw a big tree with their mom and dad and said, "Thank you, Tim, can you help me there was a little boy named Tim. Tim loved to play with its to play 
+step 28000 prompt_bytes 28 prompt_tokens 14 generated 40 seed 0 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 8590 tok_per_s_milli 4656
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 88 108 324 406 102 423 396 111 114 624 265 436 115 104 119 323 424 369 551 323 424 369 551 323 424 435 551 323 424 369 551 323 424 369 551 323 424 369 551 323 424 369 551 323 424 369 551 323 424 369 551 323 424
+---decoded---
+There was a brave knight whods. They were very happy. They were very happy. They were so happy. They were very happy. They were very happy. They were very happy. They were very happy. They were very happy. They were 
+step 28000 prompt_bytes 31 prompt_tokens 13 generated 40 seed 0 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 8350 tok_per_s_milli 4790
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 427 585 118 367 275 430 107 286 104 276 263 569 310 268 102 112 544 294 400 551 323 424 369 551 321 445 440 461 298 267 418 636 323 424 369 551 323 424 369 551 323 424 369 551 323 424 369 551 323 424 369 551
+---decoded---
+The dog ran into the garden andwind blue was not happy. They were very happy. He wanted to play with its in the park. They were very happy. They were very happy. They were very happy. They were very happy. They w

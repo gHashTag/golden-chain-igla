@@ -1,0 +1,400 @@
+=== SUITE 2: 60 sampled stories ===
+--- seed=1 ---
+step 28000 prompt_bytes 55 prompt_tokens 8 generated 17 seed 1 temp_milli 800 eos 1 load_secs_ms 57 gen_secs_ms 3423 tok_per_s_milli 4965
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 473 264 343 0 108 360 635 125 486 484 661 119 342 71 367 442 550 534 470 50
+---decoded---
+Once upon a time, there was a little boy named Tim. dayhim try!" Lily says, "Can you can have fun.
+--- seed=2 ---
+step 28000 prompt_bytes 57 prompt_tokens 11 generated 80 seed 2 temp_milli 800 eos 0 load_secs_ms 55 gen_secs_ms 23286 tok_per_s_milli 3435
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 69 114 114 101 264 713 0 112 121 106 106 266 501 115 112 465 294 659 280 103 363 333 423 275 267 415 36 435 622 370 273 394 679 414 345 303 414 394 357 710 623 518 116 296 120 121 301 119 119 271 353 111 352 263 518 636 263 267 115 331 280 560 330 271 298 280 119 123 105 286 280 605 118 452 663 280 441 287 663 273 81 286 315 696 70 276
+---decoded---
+Once upon a time, there was a little boy named Anna. Lilyluffy cool. It was down and cup. The rains car so much, they saw that it is that they both thought the porturessed making at the park as over and stopped it and swear and shared the cat and saw the cat, Mara boy named Ben
+--- seed=3 ---
+step 28000 prompt_bytes 56 prompt_tokens 8 generated 80 seed 3 temp_milli 800 eos 0 load_secs_ms 57 gen_secs_ms 22222 tok_per_s_milli 3599
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 563 281 290 0 120 444 114 267 434 103 308 105 341 375 278 440 461 298 263 337 343 273 81 284 497 660 115 104 292 606 36 294 365 104 321 118 326 263 267 275 457 354 101 104 529 87 121 610 276 112 125 264 81 118 266 294 285 261 314 106 675 456 119 321 118 300 260 278 678 113 260 120 105 337 659 323 534 315 111 109 268 422 718
+---decoded---
+Once upon a time, there was a little girl named Tom. Timturns her came. She had to play with it all day, Mommy food.
+Sam was bad. He run as in his sead."
+Suddenly. Mry was sad and fly looks. He ride to help me tell down. They have a kind named Luc
+--- seed=4 ---
+step 28000 prompt_bytes 56 prompt_tokens 12 generated 27 seed 4 temp_milli 800 eos 1 load_secs_ms 90 gen_secs_ms 7153 tok_per_s_milli 3774
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 87 121 105 541 114 114 101 0 118 300 510 332 103 298 366 323 672 287 560 474 314 272 359 323 579 315 379 102 112 121 102 36 533 50
+---decoded---
+Once upon a time, there was a little boy named Sue. Annaride and excited. They took the store and the end. They like a big blub together.
+--- seed=5 ---
+step 28000 prompt_bytes 55 prompt_tokens 8 generated 80 seed 5 temp_milli 800 eos 0 load_secs_ms 65 gen_secs_ms 21840 tok_per_s_milli 3662
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 524 281 284 0 276 646 102 423 707 699 107 620 280 538 313 265 530 454 287 549 120 409 666 637 615 115 428 323 375 278 479 340 487 523 264 74 559 294 609 366 634 664 408 393 272 119 674 103 411 119 292 76 299 506 383 72 289 522 302 36 442 302 36 123 288 105 588 294 285 261 314 557 286 455 314 374 120 267 371 283 310 446 340
+---decoded---
+Once upon a time, there was a little boy named Max. Tomen, the braceful gent and had a lot for help the but's go out of the other. They had to be best friends. Fin was scared. But it was time, the success.
+Her mom said, "Don't do you do wheep was sad and looked around and wants of a wise be
+--- seed=6 ---
+step 28000 prompt_bytes 57 prompt_tokens 11 generated 80 seed 6 temp_milli 800 eos 0 load_secs_ms 77 gen_secs_ms 22440 tok_per_s_milli 3565
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 73 113 353 318 121 105 0 267 278 469 591 280 667 272 423 102 336 265 615 343 646 335 126 126 266 604 267 424 566 278 440 418 681 600 280 626 440 418 111 298 370 276 465 406 369 340 487 665 372 688 264 82 115 347 277 294 609 271 108 624 36 436 324 277 425 265 430 493 120 125 264 484 498 566 436 324 277 375 367 300 475 321 354 545 272 274
+---decoded---
+Once upon a time, there was a little girl named Emma. Sues to talk and put the rabbit of the day, the lizzy things were happy to play in the toy ball and started to play in the kitchen. It was a very best friends forever. Now he was scared high where he got to the party. Lily was very happy where he had an idea. He sees the wa
+--- seed=7 ---
+step 28000 prompt_bytes 55 prompt_tokens 9 generated 80 seed 7 temp_milli 800 eos 0 load_secs_ms 53 gen_secs_ms 23647 tok_per_s_milli 3383
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 70 276 264 524 0 293 366 333 410 567 294 566 414 277 672 287 450 364 36 424 340 514 270 321 498 698 116 311 354 119 443 421 680 271 315 560 116 280 724 263 556 323 645 306 649 295 107 296 260 315 102 112 544 372 457 380 264 403 114 624 120 273 394 104 300 705 335 122 411 281 697 337 445 440 327 283 410 585 312 121 334 321 684 610
+---decoded---
+Once upon a time, there was a little boy named Ben. Maxlled. The little boy was happy that he took the fish were better. He was very surprises, and she walked a stop and ran away. They tried to find angore a blue for his friend. One night, they didn't lives. They all wanted to play with a little dog stuck. He pudd
+--- seed=8 ---
+step 28000 prompt_bytes 57 prompt_tokens 13 generated 54 seed 8 temp_milli 800 eos 1 load_secs_ms 140 gen_secs_ms 16912 tok_per_s_milli 3192
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 86 121 102 125 264 73 113 353 0 280 608 629 266 119 109 107 114 270 377 278 404 120 280 107 109 396 326 114 459 120 283 600 263 686 568 91 282 120 263 686 479 111 109 268 315 112 279 261 499 278 412 361 105 268 615 560 474 345 406 542 707 50
+---decoded---
+Once upon a time, there was a little boy named Ruby. Emma and make many signerce to get and give unny at a ball again. "What againbe kind a loud bird to his friend of the store it was a face.
+--- seed=9 ---
+step 28000 prompt_bytes 56 prompt_tokens 10 generated 80 seed 9 temp_milli 800 eos 0 load_secs_ms 80 gen_secs_ms 24582 tok_per_s_milli 3254
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 80 105 115 509 276 0 301 119 119 263 668 366 628 285 265 555 452 104 121 490 626 103 112 290 102 36 530 454 325 703 101 305 321 623 265 557 286 455 272 107 288 105 312 452 635 308 545 418 468 125 37 432 427 113 279 446 676 519 361 105 268 593 266 103 313 490 559 298 267 599 380 321 441 457 470 541 268 309 459 337 535 482 573 326 332
+---decoded---
+Once upon a time, there was a little girl named Leo. Benress agreed.
+The sat liked the duck started to climb for helping some air. He thought looked around the gheested the trames in the sky!"
+The mouse found a new friend ely clock in its with the friend. He saw his fun. And they all played together unex
+--- seed=10 ---
+step 28000 prompt_bytes 56 prompt_tokens 9 generated 14 seed 10 temp_milli 800 eos 1 load_secs_ms 86 gen_secs_ms 2962 tok_per_s_milli 4725
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 713 264 328 105 0 335 572 415 36 304 295 260 101 337 375 582 401 50
+---decoded---
+Once upon a time, there was a little boy named Lily. Onelion car plane all had would play.
+--- seed=11 ---
+step 28000 prompt_bytes 55 prompt_tokens 8 generated 80 seed 11 temp_milli 800 eos 0 load_secs_ms 61 gen_secs_ms 25638 tok_per_s_milli 3120
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 473 264 343 0 413 270 273 442 550 120 105 268 272 365 261 119 319 109 354 333 499 294 104 289 105 281 350 582 479 312 314 445 479 103 301 413 109 620 280 678 115 428 477 549 307 104 107 271 315 269 356 714 607 427 585 565 277 294 400 106 305 312 323 584 335 126 271 108 290 342 453 123 105 286 333 499 294 382 487 445 635 266 278
+---decoded---
+Once upon a time, there was a little boy named Tim. dayater, you can tend the bad snoise. The bird was done. Tom would be stand wanted to be creatient and help others and buildged a told her?" The dog said he was not first. They realized him, "I wear. The bird was nest wanted to try to 
+--- seed=12 ---
+step 28000 prompt_bytes 58 prompt_tokens 11 generated 80 seed 12 temp_milli 800 eos 0 load_secs_ms 89 gen_secs_ms 25653 tok_per_s_milli 3118
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 69 114 114 101 264 713 0 376 421 104 503 300 306 666 430 493 488 652 519 380 273 473 481 345 502 430 636 323 535 599 111 109 293 115 289 264 86 105 497 631 290 116 296 120 125 292 76 653 617 436 270 393 345 577 116 271 345 430 577 355 278 440 461 298 264 578 656 315 379 658 36 502 278 703 312 118 289 291 278 479 278 301 104 321 294 348
+---decoded---
+Once upon a time, there was a little girl named Anna. Lilyen she decided to go to the park with his new friend, Tim, but it came to the park. They played with the killoon. Remy was so importy.
+Hello, where, it hoped it to the hole to play with it. You are a big box came to some strong to be to red. He was ok
+--- seed=13 ---
+step 28000 prompt_bytes 55 prompt_tokens 8 generated 21 seed 13 temp_milli 800 eos 1 load_secs_ms 91 gen_secs_ms 5590 tok_per_s_milli 3756
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 563 281 290 0 472 293 426 319 610 431 108 632 107 271 78 276 634 434 365 337 542 312 339 50
+---decoded---
+Once upon a time, there was a little boy named Tom. Timcally and nodded and hugged Jen. But her ball fastle.
+--- seed=14 ---
+step 28000 prompt_bytes 56 prompt_tokens 12 generated 80 seed 14 temp_milli 800 eos 0 load_secs_ms 96 gen_secs_ms 25958 tok_per_s_milli 3081
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 87 121 105 541 114 114 101 0 488 346 273 277 375 680 271 357 348 36 120 475 370 323 424 369 727 684 514 270 106 306 680 271 414 272 340 101 121 720 699 700 292 612 376 394 511 379 340 101 370 281 697 337 555 452 690 321 516 396 314 596 266 278 571 121 487 272 471 312 101 334 280 285 122 325 313 120 267 517 119 471 289 119 607 484 548 431 383
+---decoded---
+Once upon a time, there was a little boy named Sue. Annak you, he had walked book teach. They were very happy and putterfed to walked that the beautiful bird.
+When they saw a big beach. They all liked the sun. He gave and key to frust the postack and saving lots on the spoons?" Lily smiled and said, "
+--- seed=15 ---
+step 28000 prompt_bytes 56 prompt_tokens 8 generated 80 seed 15 temp_milli 800 eos 0 load_secs_ms 116 gen_secs_ms 27048 tok_per_s_milli 2957
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 524 281 284 0 572 262 376 442 550 440 461 654 709 70 662 486 657 118 367 278 412 665 424 400 369 123 307 261 278 401 280 345 278 440 327 491 523 273 87 121 105 341 383 77 43 495 119 296 118 526 719 120 263 118 455 412 472 596 486 466 603 369 715 279 261 343 273 668 276 263 468 271 315 469 111 545 81 284 264 73 369 590 421
+---decoded---
+Once upon a time, there was a little girl named Max. Tomon then you can play with them. 
+Bob!" They ran to his friends were not very wild to play and it to play with her friends, Sue. She said, "I'm sorry, Spot around his cake!" Tim felt very proud day, green asked a takes Mom. Every day she 
+--- seed=16 ---
+step 28000 prompt_bytes 56 prompt_tokens 11 generated 1 seed 16 temp_milli 800 eos 1 load_secs_ms 71 gen_secs_ms 339 tok_per_s_milli 2943
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 73 113 353 318 121 105 0
+---decoded---
+Once upon a time, there was a little boy named E
+--- seed=17 ---
+step 28000 prompt_bytes 55 prompt_tokens 9 generated 70 seed 17 temp_milli 800 eos 1 load_secs_ms 82 gen_secs_ms 19009 tok_per_s_milli 3682
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 70 276 264 524 0 107 114 36 340 514 299 278 401 481 277 626 663 370 452 302 107 119 341 294 103 311 411 656 442 695 608 272 102 286 260 294 119 296 118 125 321 112 295 263 102 637 265 654 263 353 126 266 560 330 271 637 571 350 414 119 109 572 278 401 280 508 337 483 470 323 424 357 125 50
+---decoded---
+Once upon a time, there was a little boy named Ben. Maxgn better to play, but he started to catched the dogs. She was cries are you will make the bare was sorry. He lan about t them amazy stopped out from that sion to play and full of fun. They were boy.
+--- seed=18 ---
+step 28000 prompt_bytes 58 prompt_tokens 13 generated 80 seed 18 temp_milli 800 eos 0 load_secs_ms 52 gen_secs_ms 21552 tok_per_s_milli 3711
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 86 121 102 125 264 73 113 353 0 118 326 267 278 412 513 263 113 280 104 503 300 306 469 405 345 113 624 120 280 276 110 121 334 271 345 363 36 104 503 300 306 469 112 488 105 268 278 608 272 116 115 520 120 121 301 267 424 435 622 527 470 634 262 376 104 105 286 36 498 694 394 123 307 111 267 418 111 275 273 464 602 337 269 507 36 517 469 102
+---decoded---
+Once upon a time, there was a little girl named Ruby. Emmaruns to his mom am and decided to take it might and enjucked it up decided to talk end to make the poictures were so much fun. But then dear was very good they wilks in the kin, there was a small town on the tab
+--- seed=19 ---
+step 28000 prompt_bytes 55 prompt_tokens 10 generated 80 seed 19 temp_milli 800 eos 0 load_secs_ms 52 gen_secs_ms 20936 tok_per_s_milli 3820
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 80 105 115 509 276 0 115 107 109 396 345 108 444 120 266 278 108 360 278 102 326 114 266 688 125 598 111 109 268 582 479 298 318 471 265 294 602 293 320 284 260 269 329 353 420 300 475 264 91 260 550 440 461 346 273 473 458 77 265 550 608 442 285 261 314 272 436 307 105 323 424 120 475 698 260 418 636 341 374 265 107 423 119 119 607
+---decoded---
+Once upon a time, there was a little boy named Leo. Benogive it hurty to him to bunny everyone kind would be it. Spot was small home too maid idea. We can play with you, Tim! It can make you sad and the while. They were teasure in the park. She want grass?" 
+--- seed=20 ---
+step 28000 prompt_bytes 56 prompt_tokens 9 generated 80 seed 20 temp_milli 800 eos 0 load_secs_ms 49 gen_secs_ms 19151 tok_per_s_milli 4177
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 713 264 328 105 0 116 413 109 572 269 329 442 655 440 575 554 105 402 36 303 579 272 340 487 633 458 657 456 36 538 379 485 260 533 264 73 36 113 305 260 464 644 422 87 544 538 102 112 121 105 318 121 610 276 112 526 272 103 313 119 121 301 67 38 287 116 520 120 444 260 485 510 557 314 589 503 109 564 323 535 461 298 280 104
+---decoded---
+Once upon a time, there was a little boy named Lily. Onepation too you want to play outside. I is like the best too! They look had a big tree together. E mire there was a little girl named Sue had a blue. Suddenly, the closure?" the picture tree and looked and special. They played with it and d
+--- seed=21 ---
+step 28000 prompt_bytes 56 prompt_tokens 8 generated 78 seed 21 temp_milli 800 eos 1 load_secs_ms 45 gen_secs_ms 17561 tok_per_s_milli 4441
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 473 264 343 0 122 105 532 87 617 664 408 393 75 724 104 118 125 625 719 265 631 551 458 69 267 484 673 271 414 421 531 456 263 556 628 114 101 639 120 295 120 477 294 698 116 311 354 267 461 313 120 267 272 295 594 125 321 445 440 461 298 687 267 648 101 409 397 284 341 596 105 116 280 703 519 357 322 275 354 104 50
+---decoded---
+Once upon a time, there was a little girl named Tim. dayve." So, it was time, Grandry. One day, Spot was so happy! As Lily learned that she could look away.
+The naughtants and was surprises with lots the angry. He wanted to play with it.
+As Mia's room. She keep and some new boat insed.
+--- seed=22 ---
+step 28000 prompt_bytes 57 prompt_tokens 11 generated 80 seed 22 temp_milli 800 eos 0 load_secs_ms 45 gen_secs_ms 17643 tok_per_s_milli 4534
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 69 114 114 101 264 713 0 276 646 302 105 318 711 266 511 379 485 260 375 367 300 475 321 626 103 311 366 321 302 545 400 374 120 341 724 280 682 120 105 268 315 353 107 520 36 294 668 376 277 294 285 106 510 108 345 272 340 487 380 273 473 458 453 579 272 120 123 275 536 608 272 113 367 383 76 299 506 383 93 411 273 339 120 409 401 292
+---decoded---
+Once upon a time, there was a little boy named Anna. Lilyen, the doe. Sally saw a big tree had an idea. He started to cried. He does not want. She ran and pretend a magic was green he was safe and hit the best friend, Tim! I like the twint to make the man said, "Her mom said, "Yes, let's play.
+
+--- seed=23 ---
+step 28000 prompt_bytes 55 prompt_tokens 8 generated 60 seed 23 temp_milli 800 eos 1 load_secs_ms 45 gen_secs_ms 12741 tok_per_s_milli 4708
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 563 281 290 0 276 121 119 283 379 302 103 280 589 326 287 106 286 109 36 345 365 334 529 427 113 279 446 599 501 112 300 325 461 335 116 120 266 278 673 271 418 636 292 612 307 260 272 499 679 651 326 332 116 503 712 358 276 271 434 340 487 523 50
+---decoded---
+Once upon a time, there was a little boy named Tom. Timenus a big doc and spun the fari it back."
+The mouse with the coliding with lipty to learned in the park.
+While the bird saw something unexpected happened her best friends.
+--- seed=24 ---
+step 28000 prompt_bytes 57 prompt_tokens 12 generated 68 seed 24 temp_milli 800 eos 1 load_secs_ms 44 gen_secs_ms 15264 tok_per_s_milli 4454
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 87 121 105 541 114 114 101 0 279 267 272 285 113 102 270 271 123 580 294 435 677 273 435 277 104 503 300 267 278 412 380 273 663 333 585 557 677 273 277 582 643 260 575 554 510 312 101 639 120 263 337 278 440 275 554 105 529 74 112 121 120 670 272 549 291 294 727 383 76 275 121 119 263 686 50
+---decoded---
+Once upon a time, there was a little girl named Sue. Annaous the sambered what was so sad, so he decids to his friend, cat. The dog looked sad, he would come outside and staught all to play inside."
+Flut.
+One day, the bug was happy and said, "Hinus again.
+--- seed=25 ---
+step 28000 prompt_bytes 55 prompt_tokens 8 generated 80 seed 25 temp_milli 800 eos 0 load_secs_ms 46 gen_secs_ms 17035 tok_per_s_milli 4696
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 524 281 284 0 303 622 487 592 261 315 119 114 101 490 548 431 383 93 411 273 442 655 120 653 263 265 108 300 105 264 403 690 114 266 343 486 648 315 349 568 71 411 273 453 550 116 413 607 421 104 503 300 306 302 36 435 622 527 116 105 115 304 260 105 321 498 566 418 103 305 260 371 283 379 336 265 582 301 467 119 119 273 473
+---decoded---
+Once upon a time, there was a little boy named Max. Tomis must word a snack smiled and said, "Yes, you want to tell at hide. One sunny day!" Mia said. "Ces, I can pat?" she decided to do so much people e. He was very happy in the cire of a big bit would relass, Tim
+--- seed=26 ---
+step 28000 prompt_bytes 56 prompt_tokens 11 generated 80 seed 26 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 17576 tok_per_s_milli 4551
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 73 113 353 318 121 105 0 376 278 339 268 314 451 278 107 598 604 267 533 402 120 263 337 343 323 375 340 514 270 283 104 101 261 706 341 618 440 599 717 600 280 277 525 315 339 101 354 280 339 514 270 352 280 626 103 112 290 102 271 714 281 350 115 356 272 379 485 260 451 278 440 659 287 365 334 273 277 511 379 310 268 294 401 325 470 114
+---decoded---
+Once upon a time, there was a little boy named Emma. Sueen to lend and went to gone things together. It all day. They had better a dad tree. She loved to play with the red ball and he did a lease and lettering and started to climbed her. Tom old the big tree went to play down the back, he saw a big wind was playing funn
+--- seed=27 ---
+step 28000 prompt_bytes 56 prompt_tokens 9 generated 55 seed 27 temp_milli 800 eos 1 load_secs_ms 45 gen_secs_ms 11589 tok_per_s_milli 4745
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 70 276 264 524 0 364 275 266 354 286 36 613 367 335 572 120 444 114 271 412 513 263 351 270 283 410 504 112 341 498 698 116 311 354 104 292 612 376 394 511 379 485 510 272 622 120 269 118 299 262 376 604 267 394 340 502 694 523 50
+---decoded---
+Once upon a time, there was a little girl named Ben. Maxshiny sear mean lion turned his mom after a little girl. She was very surprised.
+When they saw a big tree and the muttorer then things they became good friends.
+--- seed=28 ---
+step 28000 prompt_bytes 57 prompt_tokens 13 generated 71 seed 28 temp_milli 800 eos 1 load_secs_ms 48 gen_secs_ms 15886 tok_per_s_milli 4469
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 86 121 102 125 264 73 113 353 0 444 36 517 102 276 112 125 411 283 102 584 106 106 260 113 528 320 270 496 106 305 260 312 109 337 363 36 108 279 354 529 606 36 538 380 273 713 264 403 343 273 277 104 503 300 306 534 315 104 724 104 323 103 121 105 292 657 722 431 103 467 330 271 414 294 272 111 300 119 50
+---decoded---
+Once upon a time, there was a little boy named Ruby. Emmaur on the benlyes a breaffe mis her, a fire still up house."
+Sam had a friend, Lily. One day, he decided to have a drand. They cue.
+They laughed and clapped that was the kids.
+--- seed=29 ---
+step 28000 prompt_bytes 55 prompt_tokens 10 generated 80 seed 29 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 17578 tok_per_s_milli 4551
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 80 105 115 509 276 0 406 410 357 125 443 466 451 430 636 273 70 286 104 321 623 265 345 278 440 652 106 308 307 266 596 116 265 340 108 360 110 537 116 271 269 263 104 122 620 121 301 120 267 278 401 283 470 114 266 681 365 334 280 383 88 282 120 263 293 287 379 548 105 292 88 108 704 623 265 289 352 263 686 341 724 107 121 120 477
+---decoded---
+Once upon a time, there was a little boy named Leo. Benwas a little boy, and Tim went to the park, Bard. He thought it to play with his family kept behim jumped to adventurets to play a funny toy back and said, "That all the big smile.
+Then, thought oning again. She ranguts and 
+--- seed=30 ---
+step 28000 prompt_bytes 57 prompt_tokens 9 generated 80 seed 30 temp_milli 800 eos 0 load_secs_ms 46 gen_secs_ms 17363 tok_per_s_milli 4607
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 713 264 328 105 0 472 293 280 479 369 698 260 315 106 305 260 102 311 362 265 345 406 340 514 270 481 345 364 115 347 294 285 261 314 609 271 651 326 332 116 503 712 358 276 366 342 72 289 522 671 123 287 493 488 652 304 295 109 126 366 321 294 566 414 277 441 320 360 278 434 506 372 283 340 108 109 377 301 101 596 105 588 414 272
+---decoded---
+Once upon a time, there was a little girl named Lily. Onecall and be very sure a fire bright it was a better, but it show was sad and scared something unexpected happened, "Don't know the park with his planized. He was happy that he saw him to her mom for a behice reakeep that the 
+--- seed=31 ---
+step 28000 prompt_bytes 55 prompt_tokens 8 generated 80 seed 31 temp_milli 800 eos 0 load_secs_ms 71 gen_secs_ms 17350 tok_per_s_milli 4610
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 473 264 343 0 664 408 260 277 406 269 329 622 527 470 634 262 276 321 103 279 114 120 352 283 382 366 104 321 374 712 345 269 329 123 282 536 302 264 640 294 469 405 345 108 284 105 264 81 101 103 411 267 373 586 125 553 105 709 427 340 101 121 720 699 684 610 339 670 466 294 104 300 705 671 123 725 565 473 280 606 402 36 550
+---decoded---
+Once upon a time, there was a little boy named Tim. dayit was time he was a too much fun. But then. He counting a needd. He wanted it too what to do. Max was take it home. Macess was anymore. 
+The beautiful puddle.
+One day, Tim was didn't know," said Tim and Sam. I can 
+--- seed=32 ---
+step 28000 prompt_bytes 57 prompt_tokens 11 generated 1 seed 32 temp_milli 800 eos 1 load_secs_ms 45 gen_secs_ms 199 tok_per_s_milli 5010
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 69 114 114 101 264 713 0
+---decoded---
+Once upon a time, there was a little boy named A
+--- seed=33 ---
+step 28000 prompt_bytes 56 prompt_tokens 8 generated 80 seed 33 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 17101 tok_per_s_milli 4677
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 563 281 290 0 107 683 105 376 112 279 261 483 274 266 605 118 452 690 36 562 671 123 283 340 472 691 277 294 104 105 335 364 271 358 276 366 323 445 119 112 300 510 274 345 278 364 558 271 412 125 105 286 36 345 282 119 586 263 265 383 88 108 376 661 119 458 76 260 722 431 383 453 642 483 404 518 107 286 104 118 276 263 293
+---decoded---
+Once upon a time, there was a little girl named Tom. Timgqueen loud of way shared the sun did not know a because he was delished happened. They wanted to slide and wait to showed his year it has an at said, "Then says! He laughed and said, "I made of get the gardren all
+--- seed=34 ---
+step 28000 prompt_bytes 56 prompt_tokens 12 generated 19 seed 34 temp_milli 800 eos 1 load_secs_ms 45 gen_secs_ms 3614 tok_per_s_milli 5256
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 87 121 105 541 114 114 101 0 116 307 280 682 120 270 267 421 601 370 452 103 282 267 418 125 653 50
+---decoded---
+Once upon a time, there was a little boy named Sue. Annapil and preters she watched the chas in the yell.
+--- seed=35 ---
+step 28000 prompt_bytes 55 prompt_tokens 8 generated 80 seed 35 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 17174 tok_per_s_milli 4658
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 524 281 284 0 260 550 302 36 346 486 87 711 266 618 107 397 347 275 430 123 115 115 104 102 125 260 278 412 513 540 498 551 341 618 440 461 629 266 604 267 424 727 262 303 111 109 268 303 497 608 116 275 488 365 334 125 402 114 287 119 352 280 119 339 123 320 284 510 119 339 119 119 687 267 272 115 312 118 289 291 375 105 369
+---decoded---
+Once upon a time, there was a little boy named Max. Tome can do you!" Sally loved to grow into the woodbye to his mom. Tim was very happy. She loved to play with many things were happy and this kind is my make pink backy. In the sing and slew home and sless.
+As the ostrong had every 
+--- seed=36 ---
+step 28000 prompt_bytes 57 prompt_tokens 11 generated 80 seed 36 temp_milli 800 eos 0 load_secs_ms 43 gen_secs_ms 17523 tok_per_s_milli 4565
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 73 113 353 318 121 105 0 118 121 102 36 559 298 292 77 265 294 677 540 294 372 262 118 539 287 312 118 289 291 412 594 279 446 314 315 119 296 118 266 310 364 452 472 596 264 718 266 294 104 101 104 273 630 379 485 260 327 283 116 279 118 109 377 372 283 120 653 109 545 479 272 467 119 299 278 454 320 270 323 535 461 563 280 548 431 383
+---decoded---
+Once upon a time, there was a little girl named Emma. Suerub in it.
+It was sad. Tim was forthrough the strong his grouse and a sorry wished the cake. Lucy was dad, in a big tree with a pourice for a tellies be the laser to help her. They played with Tom and smiled and said, "
+--- seed=37 ---
+step 28000 prompt_bytes 55 prompt_tokens 9 generated 80 seed 37 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 17277 tok_per_s_milli 4630
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 70 276 264 524 0 122 105 458 88 108 704 30 273 442 534 278 512 519 600 646 105 113 125 625 394 574 120 263 102 637 123 580 294 275 111 325 298 267 119 279 569 273 429 693 315 668 322 300 475 341 623 265 345 716 278 312 109 334 112 125 264 718 266 445 440 461 703 660 583 314 113 275 488 442 278 401 325 102 289 104 321 672 36 345
+---decoded---
+Once upon a time, there was a little boy named Ben. Maxve! Then, , you have to their new ball, the emy. One day, they felt about what was inking its sound, there lived a great idea. She thought it back to stickly. Lucy wanted to play with some food and mink you to playing bond. He took it 
+--- seed=38 ---
+step 28000 prompt_bytes 57 prompt_tokens 13 generated 80 seed 38 temp_milli 800 eos 0 load_secs_ms 45 gen_secs_ms 17890 tok_per_s_milli 4471
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 86 121 102 125 264 73 113 353 0 275 119 264 484 535 599 357 104 105 125 264 612 376 394 676 379 116 413 120 520 105 323 424 401 325 461 103 118 121 102 336 265 108 284 105 725 421 349 586 36 38 81 284 273 81 284 273 277 531 400 285 261 314 557 322 272 104 121 334 333 379 658 36 451 430 106 286 382 366 541 268 309 459 337 119 296 118 526 302
+---decoded---
+Once upon a time, there was a little boy named Ruby. Emmains. Lily played with the bodey. When they found a big pattice. They were playing with crubbit home," she said an "Mom, Mom, he could not sad and looked at the duck. The big box went to the farneed. And they all sorry, do
+--- seed=39 ---
+step 28000 prompt_bytes 56 prompt_tokens 10 generated 80 seed 39 temp_milli 800 eos 0 load_secs_ms 46 gen_secs_ms 17526 tok_per_s_milli 4564
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 80 105 115 509 276 0 276 366 443 272 302 107 333 415 36 383 93 411 273 76 109 273 453 678 346 263 337 343 263 337 343 625 277 294 319 120 263 293 263 518 450 593 262 280 560 330 271 363 36 418 636 273 394 511 379 357 322 121 119 271 659 287 113 367 278 312 101 490 298 264 83 123 352 263 267 421 582 120 123 329 592 107 109 295 265
+---decoded---
+Once upon a time, there was a little girl named Leo. Benened, and the dog. The car said, "Yes, Hi, I help you all day all day. One day, he was not all at the fielth and stopped up in the park, they saw a big boat used down the man to stack it. Owing as she would two worgiant 
+--- seed=40 ---
+step 28000 prompt_bytes 56 prompt_tokens 9 generated 80 seed 40 temp_milli 800 eos 0 load_secs_ms 46 gen_secs_ms 17273 tok_per_s_milli 4631
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 713 264 328 105 0 301 477 277 619 334 271 269 283 379 302 107 280 274 112 488 430 636 273 106 305 260 119 296 118 125 443 345 303 119 296 118 266 335 312 276 306 666 278 479 272 585 262 301 105 265 483 470 321 294 107 423 707 333 450 288 286 646 102 584 104 266 468 109 490 345 301 304 109 366 321 692 276 271 72 329 340 293 325 279
+---decoded---
+Once upon a time, there was a little boy named Lily. Oneres and he picked to a big dog and walk to the park, fire sorry, and it is sorry listened to go to be the dog threet of fun. He was grace. The fihear, the bready skick it replied. He opened Do belling ou
+--- seed=41 ---
+step 28000 prompt_bytes 55 prompt_tokens 8 generated 80 seed 41 temp_milli 800 eos 0 load_secs_ms 45 gen_secs_ms 17174 tok_per_s_milli 4658
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 473 264 343 0 329 294 566 278 401 320 624 340 487 380 532 77 265 451 326 708 287 108 279 446 314 269 356 87 711 526 272 304 101 377 530 454 333 111 109 268 102 311 362 120 263 102 637 577 347 278 479 123 284 105 628 553 260 125 105 286 280 673 271 414 277 511 379 415 36 119 296 118 266 278 440 461 346 595 108 300 260 103 397
+---decoded---
+Once upon a time, there was a little boy named Tim. dayo was happy to play highbest friend." It went under the house and told Sally, the place for help. The kind bright about how to be wome.
+The more year and learned that he saw a big car sorry to play with your hide cro
+--- seed=42 ---
+step 28000 prompt_bytes 58 prompt_tokens 11 generated 80 seed 42 temp_milli 800 eos 0 load_secs_ms 45 gen_secs_ms 17747 tok_per_s_milli 4507
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 69 114 114 101 264 713 0 326 114 125 321 501 293 266 451 278 119 370 115 115 269 116 273 277 382 366 267 278 627 272 365 337 301 304 105 105 265 451 430 700 333 275 495 278 114 332 265 690 36 528 267 517 107 423 102 336 105 341 642 315 720 334 280 119 115 351 271 101 337 483 102 313 295 265 483 470 292 88 108 276 114 125 402 36 695 119
+---decoded---
+Once upon a time, there was a little girl named Anna. Lilyunny. He colly went to schootop, he needs to see the ball repleet went to the bird. The inm to next sun iss on the grabbie. She made a tick and softed all of bloant of fun.
+Thenny. I will s
+--- seed=43 ---
+step 28000 prompt_bytes 55 prompt_tokens 8 generated 80 seed 43 temp_milli 800 eos 0 load_secs_ms 43 gen_secs_ms 17209 tok_per_s_milli 4648
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 563 281 290 0 397 116 320 624 36 294 275 554 105 37 14 69 114 114 101 280 645 306 102 467 490 661 267 298 283 102 112 121 105 465 294 400 609 366 481 421 471 330 271 286 455 272 357 348 119 37 432 395 426 70 653 315 631 566 278 440 327 491 587 267 340 472 691 412 513 280 104 101 261 511 111 109 268 502 575 321 445 103 311
+---decoded---
+Once upon a time, there was a little boy named Tom. Timrop high was inside!
+Anna and tried to black says it a blue. It was not scared, but she popped around the books!"
+Lily and Bella was so happy to play with her toys because his mom and dad saw a kind came out. He wanted to cri
+--- seed=44 ---
+step 28000 prompt_bytes 56 prompt_tokens 12 generated 80 seed 44 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 17831 tok_per_s_milli 4486
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 87 121 105 541 114 114 101 0 326 121 120 323 582 400 660 115 104 625 513 497 294 285 261 295 125 598 406 369 111 105 123 352 477 535 599 601 299 498 551 341 383 77 265 103 423 119 119 323 103 279 112 104 705 102 467 334 540 618 440 599 304 101 377 434 340 372 260 363 287 472 596 264 73 369 343 273 473 443 70 662 36 626 119 382 125 670 272
+---decoded---
+Once upon a time, there was a little boy named Sue. Annaunut. They would not food. One day, mommy was sad anyone was a very kewings and played with the water was very happy. She said, "It crass. They couldn't black. Tim loved to play with the place her before up the cake. Every day, Tim, and Bob started to sney.
+One day, the 
+--- seed=45 ---
+step 28000 prompt_bytes 56 prompt_tokens 8 generated 80 seed 45 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 17142 tok_per_s_milli 4666
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 524 281 284 0 376 294 312 109 334 477 120 423 102 336 111 545 430 577 339 37 432 606 280 484 424 282 122 105 273 713 532 473 280 70 376 531 400 649 298 263 102 339 116 265 553 260 340 101 121 720 699 472 312 355 633 628 114 624 120 263 118 279 569 119 465 406 619 334 267 550 608 315 680 325 372 491 513 273 400 105 413 264 612
+---decoded---
+Once upon a time, there was a little girl named Max. Tomen was sticks and trabbikes to the hole!"
+Sam and Lily were have, Lily." Tim and Ben could not find it ablept more beautiful castle too.
+The night arounds. It was a picks can make a walking for her mom, not eat. Wh
+--- seed=46 ---
+step 28000 prompt_bytes 56 prompt_tokens 11 generated 43 seed 46 temp_milli 800 eos 1 load_secs_ms 43 gen_secs_ms 9098 tok_per_s_milli 4726
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 73 113 353 318 121 105 0 574 266 598 103 289 508 112 264 578 36 262 305 112 526 453 550 605 474 652 113 367 453 534 315 346 114 291 436 376 69 113 125 264 640 294 319 120 264 73 369 343 50
+---decoded---
+Once upon a time, there was a little boy named Emma. Suefely one conful. You thirly, I can share with his man I have a young when Amy. Max was not. Every day.
+--- seed=47 ---
+step 28000 prompt_bytes 55 prompt_tokens 9 generated 80 seed 47 temp_milli 800 eos 0 load_secs_ms 43 gen_secs_ms 17137 tok_per_s_milli 4668
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 70 276 264 524 0 616 322 272 379 372 105 312 273 473 409 638 284 321 383 72 289 522 592 118 526 700 465 618 401 321 101 468 366 342 91 580 303 119 115 351 273 435 421 104 503 300 306 107 109 122 411 341 445 479 523 532 657 118 367 716 430 493 488 652 380 321 564 435 383 453 534 278 434 513 113 492 263 293 263 265 512 106 286 283
+---decoded---
+Once upon a time, there was a little boy named Ben. Maxved at the big forest, Tim's paom. He said, "Don't worry, bird. It loved to play. He asked, "What is soft, so she decided to gives. She wanted to be friends." They ran back to the park with his friend. He also said, "I have to her mommet all at their far a 
+--- seed=48 ---
+step 28000 prompt_bytes 58 prompt_tokens 13 generated 1 seed 48 temp_milli 800 eos 1 load_secs_ms 43 gen_secs_ms 229 tok_per_s_milli 4354
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 86 121 102 125 264 73 113 353 0
+---decoded---
+Once upon a time, there was a little girl named Ruby. Em
+--- seed=49 ---
+step 28000 prompt_bytes 55 prompt_tokens 10 generated 80 seed 49 temp_milli 800 eos 0 load_secs_ms 42 gen_secs_ms 17440 tok_per_s_milli 4586
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 80 105 115 509 276 0 107 109 396 272 102 311 362 265 582 643 393 464 103 311 366 568 80 492 409 440 327 491 513 280 104 121 510 469 405 298 280 340 286 36 651 326 332 116 503 712 358 276 366 443 512 397 284 341 383 76 653 617 119 339 101 122 411 323 375 103 279 112 104 352 283 614 273 119 371 265 303 651 593 118 266 437 347 414 412
+---decoded---
+Once upon a time, there was a little boy named Leo. Bengive the bright would come, there was a cried. "Let's play with her mom and due and take it and bear something unexpected happened, and their room. She said, "Hello, sleaves. They had coulding a big, soft is something elry few that his 
+--- seed=50 ---
+step 28000 prompt_bytes 56 prompt_tokens 9 generated 80 seed 50 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 17231 tok_per_s_milli 4642
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 713 264 328 105 0 107 467 104 125 341 538 103 301 308 280 676 450 362 265 560 118 266 379 108 121 692 283 519 543 80 115 348 273 563 280 640 424 274 116 304 105 323 375 382 701 372 283 353 107 520 36 372 425 120 263 293 287 302 103 269 118 264 91 260 550 319 36 120 305 271 430 493 120 526 123 260 108 300 510 434 513 113 125 333
+---decoded---
+Once upon a time, there was a little boy named Lily. Oneglady. She had a cream and found a fight story big huop a new .
+"Look, Tom and Max were wapple. They had never for a magic forgot all the doctor. We can no tired to the party, we hide and her mommy. The 
+--- seed=51 ---
+step 28000 prompt_bytes 56 prompt_tokens 8 generated 64 seed 51 temp_milli 800 eos 1 load_secs_ms 45 gen_secs_ms 13505 tok_per_s_milli 4738
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 473 264 343 0 122 105 588 418 125 286 104 529 38 91 109 685 277 445 107 109 396 412 361 105 268 436 329 103 295 522 592 118 526 648 101 280 70 376 103 118 125 486 427 542 305 266 111 519 414 104 295 103 306 272 553 101 321 557 579 315 319 120 260 272 115 104 50
+---decoded---
+Once upon a time, there was a little girl named Tim. dayvep in the yard."
+"Wif he wanted to give his friend who can't worry, Mia and Ben cry!" The fairy knew that danced to the mora. He looked like a note the od.
+--- seed=52 ---
+step 28000 prompt_bytes 57 prompt_tokens 11 generated 80 seed 52 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 17684 tok_per_s_milli 4523
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 69 114 114 101 264 713 0 122 266 424 629 459 337 401 325 371 283 600 280 673 36 414 272 115 340 487 454 271 315 589 503 109 105 268 272 103 308 275 125 333 340 104 625 272 113 279 354 104 323 535 599 115 101 104 541 36 642 345 277 441 287 113 101 102 637 123 260 534 278 357 348 119 281 108 704 651 326 332 116 503 120 452 450 364 36 294
+---decoded---
+Once upon a time, there was a little boy named Anna. Lilyvy were many all playing of a ball and learn that the obest helped a speciend the caminy. The bed. One day, the moused. They played with the oad. A made it he saw the mabout we have to books. Then, something unexpected the fish was 
+--- seed=53 ---
+step 28000 prompt_bytes 55 prompt_tokens 8 generated 80 seed 53 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 17064 tok_per_s_milli 4688
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 563 281 290 0 120 230 132 157 119 481 412 506 349 292 87 121 610 276 112 125 352 280 516 396 113 260 364 275 426 412 469 312 270 264 74 118 350 414 590 289 675 365 261 314 421 303 613 295 457 112 279 119 292 657 722 431 645 116 273 484 294 103 279 112 104 323 424 677 264 74 118 289 107 270 273 435 421 511 104 289 522 592 118
+---decoded---
+Once upon a time, there was a little boy named Tom. Timt’s, but his mom said.
+Suddenlying and gave me shiny and his taster. From that day only bad and she is mean his lous.
+They laughed and trip, Lily was could. They were sad. Fronger, so she saw a don't worr
+--- seed=54 ---
+step 28000 prompt_bytes 57 prompt_tokens 12 generated 80 seed 54 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 17786 tok_per_s_milli 4497
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 87 121 105 541 114 114 101 0 121 301 529 81 286 341 631 332 103 298 271 358 459 686 264 484 552 300 475 273 484 498 698 116 311 119 125 316 299 345 303 272 658 292 621 547 422 70 121 610 266 294 584 261 314 339 101 122 452 706 333 357 348 287 700 409 506 548 366 273 473 273 579 278 666 123 580 81 284 273 435 277 111 300 119 273 394 424 369
+---decoded---
+Once upon a time, there was a little girl named Sue. Annaure."
+Mar. She was so excited happy again. Lily found idea, Lily was very surprisy. Her it is the box.
+One day, a girl named Buddy was read and leaved the tree. The book the bird's mom smiled, Tim, like to go what Mom, so he kids, they were very 
+--- seed=55 ---
+step 28000 prompt_bytes 55 prompt_tokens 8 generated 80 seed 55 temp_milli 800 eos 0 load_secs_ms 45 gen_secs_ms 17090 tok_per_s_milli 4680
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 524 281 284 0 276 110 115 266 294 400 114 121 431 70 653 101 280 87 544 472 103 301 413 409 348 297 273 81 284 273 81 118 266 303 408 105 496 113 289 335 289 491 104 101 261 104 300 705 671 347 103 423 103 717 600 280 564 556 267 107 489 314 103 313 334 119 496 302 293 280 118 367 430 493 488 327 491 575 554 105 292 403 690
+---decoded---
+Once upon a time, there was a little boy named Max. Tomenjoy was not nued and Bella and Sue cacreat's okay, Mom, Mry is time, a monlion her dad didn't know cracred ball and always game and clocks, a doll and ran to the park with her outside.
+One sun
+--- seed=56 ---
+step 28000 prompt_bytes 56 prompt_tokens 11 generated 7 seed 56 temp_milli 800 eos 1 load_secs_ms 45 gen_secs_ms 1004 tok_per_s_milli 6970
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 73 113 353 318 121 105 0 335 105 268 101 686 50
+---decoded---
+Once upon a time, there was a little boy named Emma. Sueliend again.
+--- seed=57 ---
+step 28000 prompt_bytes 56 prompt_tokens 9 generated 80 seed 57 temp_milli 800 eos 0 load_secs_ms 43 gen_secs_ms 17263 tok_per_s_milli 4633
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 70 276 264 524 0 301 321 445 440 327 491 397 490 363 273 513 287 108 290 541 337 678 442 104 289 522 671 123 283 614 273 312 109 337 343 281 350 406 614 280 538 669 343 263 337 590 689 107 264 73 331 459 114 624 120 273 435 277 104 300 705 106 275 270 109 293 266 498 551 465 294 275 554 260 272 485 411 280 394 357 710 623 265 664
+---decoded---
+Once upon a time, there was a little girl named Ben. Maxre. He wanted to play with her rock up, mom the him. All help you don't know a big, still day. Tom was a big and had a fun day all day long. Every anight, so he didn't finerilly was very happy. It was inside the trees and they both thought it was 
+--- seed=58 ---
+step 28000 prompt_bytes 57 prompt_tokens 13 generated 43 seed 58 temp_milli 800 eos 1 load_secs_ms 45 gen_secs_ms 9313 tok_per_s_milli 4616
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 86 121 102 125 264 73 113 353 0 363 36 652 523 323 511 379 571 121 298 333 635 121 334 675 335 377 483 110 653 266 278 113 653 320 290 264 73 122 376 115 356 101 468 366 342 91 105 329 294 551 50
+---decoded---
+Once upon a time, there was a little boy named Ruby. Emmaup with his friends. They saw a big fruit. The truckly lice of jelly to mell him. Even old asked, "Weo was happy.
+--- seed=59 ---
+step 28000 prompt_bytes 55 prompt_tokens 10 generated 80 seed 59 temp_milli 800 eos 0 load_secs_ms 46 gen_secs_ms 17581 tok_per_s_milli 4550
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 410 696 80 105 115 509 276 0 376 451 106 286 113 270 543 91 558 273 81 284 105 264 74 118 350 414 590 289 273 81 284 113 125 341 274 266 272 636 646 499 294 103 112 279 104 321 310 364 271 108 290 280 277 645 306 666 275 491 274 266 278 404 518 450 364 36 548 366 568 80 109 405 101 337 590 689 107 443 272 274 266 379 717 485 260 461 563
+---decoded---
+Once upon a time, there was a little boy named Leo. Benen went farmer.
+"Wow, Mome. From that day on, Mommy. She way the park, the bird was cloud. He wished him and he tried to go in her way to get the fish smiled. "Like all day long, and the way big red tree with Tom
+--- seed=60 ---
+step 28000 prompt_bytes 57 prompt_tokens 9 generated 9 seed 60 temp_milli 800 eos 1 load_secs_ms 45 gen_secs_ms 1166 tok_per_s_milli 7715
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 476 464 644 422 713 264 328 105 0 367 278 434 506 575 554 105 50
+---decoded---
+Once upon a time, there was a little girl named Lily. Onean to her mom o
+SUITES DONE

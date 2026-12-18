@@ -1,0 +1,56 @@
+==============================================================================
+PROMPT: 'Once upon a time'   rc=0
+step 28000 prompt_bytes 16 prompt_tokens 4 generated 60 seed 0 temp_milli 800 eos 0 load_secs_ms 82 gen_secs_ms 28854 tok_per_s_milli 2079
+params_hash_before 01135ad7dd76bdf9 after 01135ad7dd76bdf9
+ids 1 463 105 2 476 464 410 696 466 451 430 493 488 278 412 513 280 104 101 261 314 383 453 104 289 522 592 118 526 435 277 104 503 300 306 479 415 105 508 112 280 383 88 282 114 488 346 273 87 121 610 276 112 526 272 103 112 279 261 314 383 453 695 678
+---decoded---
+Once upon a timeOnce upon a time, there was a little boy named Tim went to the park to his mom and dad and said, "I don't worry, so he decided to be careful and said, "Thank you, Suddenly, the cloud and said, "I will help
+==============================================================================
+PROMPT: 'The little girl was very happy because'   rc=0
+step 28000 prompt_bytes 38 prompt_tokens 10 generated 60 seed 0 temp_milli 800 eos 0 load_secs_ms 165 gen_secs_ms 48361 tok_per_s_milli 1240
+params_hash_before 01135ad7dd76bdf9 after 01135ad7dd76bdf9
+ids 1 427 644 498 566 340 472 121 354 2 476 464 410 696 473 540 618 440 461 512 513 280 104 101 261 314 383 453 695 678 442 678 113 260 302 36 400 655 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461
+---decoded---
+The little girl was very happy becauseOnce upon a time, there was a little boy named Tim. Tim loved to play with their mom and dad and said, "I will help you help me do not want to play with its to play with its to play with its to play with its to play with its to play with its
+==============================================================================
+PROMPT: 'There was a brave knight who'   rc=0
+step 28000 prompt_bytes 28 prompt_tokens 15 generated 60 seed 0 temp_milli 800 eos 0 load_secs_ms 186 gen_secs_ms 45848 tok_per_s_milli 1308
+params_hash_before 01135ad7dd76bdf9 after 01135ad7dd76bdf9
+ids 1 88 108 324 406 102 423 396 111 114 624 265 436 115 2 476 464 410 696 473 540 618 440 461 298 267 278 440 461 298 267 278 440 461 298 267 418 636 323 424 369 551 323 424 369 551 323 424 369 551 323 424 369 551 323 424 369 551 323 424 369 551 323 424 369 551 323 424 369 551 323 424 369 551 323
+---decoded---
+There was a brave knight whoOnce upon a time, there was a little boy named Tim. Tim loved to play with its to play with its to play with its in the park. They were very happy. They were very happy. They were very happy. They were very happy. They were very happy. They were very happy. They were very
+==============================================================================
+PROMPT: 'The dog ran into the garden and'   rc=0
+step 28000 prompt_bytes 31 prompt_tokens 14 generated 60 seed 0 temp_milli 800 eos 0 load_secs_ms 126 gen_secs_ms 52381 tok_per_s_milli 1145
+params_hash_before 01135ad7dd76bdf9 after 01135ad7dd76bdf9
+ids 1 427 585 118 367 275 430 107 286 104 276 263 569 2 476 464 410 696 473 540 618 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298
+---decoded---
+The dog ran into the garden andOnce upon a time, there was a little boy named Tim. Tim loved to play with its to play with its to play with its to play with its to play with its to play with its to play with its to play with its to play with its to play with its to play with it
+==============================================================================
+PROMPT: 'She looked at the big red house'   rc=0
+step 28000 prompt_bytes 31 prompt_tokens 12 generated 60 seed 0 temp_milli 800 eos 0 load_secs_ms 116 gen_secs_ms 35155 tok_per_s_milli 1706
+params_hash_before 01135ad7dd76bdf9 after 01135ad7dd76bdf9
+ids 1 87 277 557 322 272 379 717 108 279 354 2 476 464 410 696 473 540 618 440 461 298 267 483 470 264 578 36 550 678 346 273 473 273 550 442 678 113 260 550 678 442 302 36 442 678 113 260 364 115 347 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278
+---decoded---
+She looked at the big red houseOnce upon a time, there was a little boy named Tim. Tim loved to play with its of fun. You can help you, Tim, can you help me can help you do you help me show to play with its to play with its to play with its to play with its to
+==============================================================================
+PROMPT: 'A small bird sat on the branch and'   rc=0
+step 28000 prompt_bytes 34 prompt_tokens 15 generated 24 seed 0 temp_milli 800 eos 1 load_secs_ms 65 gen_secs_ms 9438 tok_per_s_milli 2542
+params_hash_before 01135ad7dd76bdf9 after 01135ad7dd76bdf9
+ids 1 69 36 602 337 499 285 265 517 102 724 370 263 569 2 476 464 410 696 473 540 618 440 461 298 267 278 440 461 298 267 278 440 461 298 263 337 343 50
+---decoded---
+A small bird sat on the branch andOnce upon a time, there was a little boy named Tim. Tim loved to play with its to play with its to play with it all day.
+==============================================================================
+PROMPT: 'The farmer had three brown cows'   rc=0
+step 28000 prompt_bytes 31 prompt_tokens 18 generated 60 seed 0 temp_milli 800 eos 0 load_secs_ms 57 gen_secs_ms 40316 tok_per_s_milli 1488
+params_hash_before 01135ad7dd76bdf9 after 01135ad7dd76bdf9
+ids 1 427 106 286 113 299 375 262 301 260 102 397 507 36 501 123 119 2 476 464 410 696 473 540 618 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298
+---decoded---
+The farmer had three brown cowsOnce upon a time, there was a little boy named Tim. Tim loved to play with its to play with its to play with its to play with its to play with its to play with its to play with its to play with its to play with its to play with its to play with it
+==============================================================================
+PROMPT: 'One day the boy found a shiny silver'   rc=0
+step 28000 prompt_bytes 36 prompt_tokens 13 generated 14 seed 0 temp_milli 800 eos 1 load_secs_ms 83 gen_secs_ms 5396 tok_per_s_milli 2594
+params_hash_before 01135ad7dd76bdf9 after 01135ad7dd76bdf9
+ids 1 403 590 272 567 676 364 275 266 119 307 331 2 476 464 410 696 473 540 618 440 461 298 267 483 470 50
+---decoded---
+One day the boy found a shiny silverOnce upon a time, there was a little boy named Tim. Tim loved to play wi

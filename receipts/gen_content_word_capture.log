@@ -1,0 +1,122 @@
+=== SUITE 1: content-word conditioning ===
+--- test word=forest ---
+step 28000 prompt_bytes 49 prompt_tokens 13 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 58 gen_secs_ms 6839 tok_per_s_milli 4386
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 372 105 312 318 288 286 261 315 112 279 261 314 383 453 695 678 346 273 87 121 105 264 578 36 550 678 442 302 36 442 655 440 461 298 267
+---decoded---
+One day the little girl walked to the forest. Sheard a loud and said, "I will help you, Sue. You can help you do you want to play with its 
+--- ctrl word=forest ---
+step 28000 prompt_bytes 47 prompt_tokens 11 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 48 gen_secs_ms 6253 tok_per_s_milli 4797
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 636 318 288 101 122 105 321 294 566 278 440 461 298 267 278 440 461 298 267 418 636 323 424 369 551 323 424 435 551 323 424 369 551
+---decoded---
+One day the little girl walked to the park. Sheave. He was happy to play with its to play with its in the park. They were very happy. They were so happy. They were 
+--- test word=beach ---
+step 28000 prompt_bytes 48 prompt_tokens 13 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 50 gen_secs_ms 6707 tok_per_s_milli 4472
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 340 101 370 318 288 286 261 315 112 279 261 314 383 453 695 678 346 273 87 121 610 276 112 526 272 113 279 446 294 285 261 314 272 340 487
+---decoded---
+One day the little girl walked to the beach. Sheard a loud and said, "I will help you, Suddenly, the mouse was sad and the best 
+--- ctrl word=beach ---
+step 28000 prompt_bytes 47 prompt_tokens 11 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 6573 tok_per_s_milli 4564
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 636 318 288 101 122 105 321 294 566 278 440 461 298 267 278 440 461 298 267 418 636 323 424 369 551 323 424 435 551 323 424 369 551
+---decoded---
+One day the little girl walked to the park. Sheave. He was happy to play with its to play with its in the park. They were very happy. They were so happy. They were 
+--- test word=mountain ---
+step 28000 prompt_bytes 51 prompt_tokens 15 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 48 gen_secs_ms 7177 tok_per_s_milli 4179
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 113 279 114 469 275 318 288 101 261 314 383 453 695 678 346 273 473 273 550 442 678 442 103 295 522 592 118 526 435 277 104 503 300 306 479 415 105
+---decoded---
+One day the little girl walked to the mountain. Shead and said, "I will help you, Tim, can you help you can't worry, so he decided to be care
+--- ctrl word=mountain ---
+step 28000 prompt_bytes 47 prompt_tokens 11 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 6315 tok_per_s_milli 4750
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 636 318 288 101 122 105 321 294 566 278 440 461 298 267 278 440 461 298 267 418 636 323 424 369 551 323 424 435 551 323 424 369 551
+---decoded---
+One day the little girl walked to the park. Sheave. He was happy to play with its to play with its in the park. They were very happy. They were so happy. They were 
+--- test word=river ---
+step 28000 prompt_bytes 48 prompt_tokens 12 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 44 gen_secs_ms 5983 tok_per_s_milli 5014
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 311 331 318 288 101 261 314 383 88 282 114 488 346 273 473 273 550 442 678 113 260 364 115 347 278 440 461 298 267 278 440 461 298 263
+---decoded---
+One day the little girl walked to the river. Shead and said, "Thank you, Tim, can you help me show to play with its to play with it a
+--- ctrl word=river ---
+step 28000 prompt_bytes 47 prompt_tokens 11 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 95 gen_secs_ms 5813 tok_per_s_milli 5160
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 636 318 288 101 122 105 321 294 566 278 440 461 298 267 278 440 461 298 267 418 636 323 424 369 551 323 424 435 551 323 424 369 551
+---decoded---
+One day the little girl walked to the park. Sheave. He was happy to play with its to play with its in the park. They were very happy. They were so happy. They were 
+--- test word=castle ---
+step 28000 prompt_bytes 49 prompt_tokens 13 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 43 gen_secs_ms 6083 tok_per_s_milli 4931
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 472 312 339 318 288 101 122 105 321 294 566 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 440 461 298 267 278 479 415 105
+---decoded---
+One day the little girl walked to the castle. Sheave. He was happy to play with its to play with its to play with its to play with its to be care
+--- ctrl word=castle ---
+step 28000 prompt_bytes 47 prompt_tokens 11 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 43 gen_secs_ms 6154 tok_per_s_milli 4874
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 636 318 288 101 122 105 321 294 566 278 440 461 298 267 278 440 461 298 267 418 636 323 424 369 551 323 424 435 551 323 424 369 551
+---decoded---
+One day the little girl walked to the park. Sheave. He was happy to play with its to play with its in the park. They were very happy. They were so happy. They were 
+--- test word=garden ---
+step 28000 prompt_bytes 49 prompt_tokens 14 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 46 gen_secs_ms 6844 tok_per_s_milli 4382
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 107 286 104 276 318 288 101 261 314 383 453 695 678 346 273 473 273 104 101 261 383 453 695 678 442 678 113 260 364 115 347 278 440 461 298 267
+---decoded---
+One day the little girl walked to the garden. Shead and said, "I will help you, Tim, dad said, "I will help you help me show to play with its 
+--- ctrl word=garden ---
+step 28000 prompt_bytes 47 prompt_tokens 11 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 57 gen_secs_ms 6340 tok_per_s_milli 4731
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 636 318 288 101 122 105 321 294 566 278 440 461 298 267 278 440 461 298 267 418 636 323 424 369 551 323 424 435 551 323 424 369 551
+---decoded---
+One day the little girl walked to the park. Sheave. He was happy to play with its to play with its in the park. They were very happy. They were so happy. They were 
+--- test word=zoo ---
+step 28000 prompt_bytes 46 prompt_tokens 13 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 46 gen_secs_ms 6568 tok_per_s_milli 4567
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 126 115 115 318 288 286 36 294 400 551 321 445 454 287 108 279 354 273 435 277 104 503 300 306 469 405 272 113 279 446 294 285 261 314 272
+---decoded---
+One day the little girl walked to the zoo. Shear was not happy. He wanted to help the house, so he decided to take the mouse was sad and the 
+--- ctrl word=zoo ---
+step 28000 prompt_bytes 47 prompt_tokens 11 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 48 gen_secs_ms 6293 tok_per_s_milli 4766
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 636 318 288 101 122 105 321 294 566 278 440 461 298 267 278 440 461 298 267 418 636 323 424 369 551 323 424 435 551 323 424 369 551
+---decoded---
+One day the little girl walked to the park. Sheave. He was happy to play with its to play with its in the park. They were very happy. They were so happy. They were 
+--- test word=desert ---
+step 28000 prompt_bytes 49 prompt_tokens 14 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 46 gen_secs_ms 7031 tok_per_s_milli 4266
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 104 411 270 120 318 288 101 261 314 383 453 695 678 346 273 473 273 104 121 334 119 263 118 455 272 119 683 305 301 378 615 560 118 266 303 400
+---decoded---
+One day the little girl walked to the desert. Shead and said, "I will help you, Tim, ducks around the squirrel of the story is not 
+--- ctrl word=desert ---
+step 28000 prompt_bytes 47 prompt_tokens 11 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 54 gen_secs_ms 7118 tok_per_s_milli 4214
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 636 318 288 101 122 105 321 294 566 278 440 461 298 267 278 440 461 298 267 418 636 323 424 369 551 323 424 435 551 323 424 369 551
+---decoded---
+One day the little girl walked to the park. Sheave. He was happy to play with its to play with its in the park. They were very happy. They were so happy. They were 
+--- test word=island ---
+step 28000 prompt_bytes 49 prompt_tokens 14 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 49 gen_secs_ms 8691 tok_per_s_milli 3451
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 528 112 295 104 318 288 101 122 411 280 383 88 282 114 488 346 273 87 121 105 264 578 36 550 678 442 550 678 442 302 36 442 678 113 260 364
+---decoded---
+One day the little girl walked to the island. Sheaves and said, "Thank you, Sue. You can help you can help you do you help me sh
+--- ctrl word=island ---
+step 28000 prompt_bytes 47 prompt_tokens 11 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 58 gen_secs_ms 8475 tok_per_s_milli 3539
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 636 318 288 101 122 105 321 294 566 278 440 461 298 267 278 440 461 298 267 418 636 323 424 369 551 323 424 435 551 323 424 369 551
+---decoded---
+One day the little girl walked to the park. Sheave. He was happy to play with its to play with its in the park. They were very happy. They were so happy. They were 
+--- test word=farm ---
+step 28000 prompt_bytes 47 prompt_tokens 13 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 63 gen_secs_ms 8143 tok_per_s_milli 3683
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 106 286 113 318 288 101 122 411 280 383 88 282 114 488 346 273 87 121 105 264 578 36 550 678 442 550 678 442 678 113 260 550 678 346 273
+---decoded---
+One day the little girl walked to the farm. Sheaves and said, "Thank you, Sue. You can help you can help you help me can help you, 
+--- ctrl word=farm ---
+step 28000 prompt_bytes 47 prompt_tokens 11 generated 30 seed 0 temp_milli 800 eos 0 load_secs_ms 133 gen_secs_ms 8244 tok_per_s_milli 3638
+params_hash_before 0000000094f4cba1 after 0000000094f4cba1
+ids 1 403 590 272 644 680 306 272 636 318 288 101 122 105 321 294 566 278 440 461 298 267 278 440 461 298 267 418 636 323 424 369 551 323 424 435 551 323 424 369 551
+---decoded---
+One day the little girl walked to the park. Sheave. He was happy to play with its to play with its in the park. They were very happy. They were so happy. They were 
+SUITES DONE

@@ -15,12 +15,69 @@ Every number below is generated from run artifacts; this file is never hand-edit
 
 ## Quick start
 
-TODO: build command, `bin/tri gen readme`, expected output. (Fill from docs, not from memory.)
+- Restore the run inputs (SHA-checked): `scripts/restore_hslm_tmp.sh`
+- Rebuild the harness from the spec (spec -> Zig -> binary):
+  `t27/target/release/t27c gen t27/specs/ml/eval_hslm.t27 > /tmp/eval_hslm.zig`, then
+  `zig build-exe /tmp/eval_hslm.zig -femit-bin=build/eval_hslm`
+- Evaluate: put `step=28000` and `windows=243` in /tmp/hslm/eval.cfg, run `build/eval_hslm`;
+  it prints one `eval step ... last_loss ...` line and writes /tmp/hslm/eval_28000.txt
+- Generate: `prompt.txt` + `gen.cfg` (step / max_new / seed / temp_milli), then `build/generate_hslm`;
+  the receipt is /tmp/hslm/gen_out.txt
+- Regenerate this file: `scripts/ml_verify_receipt.sh && python3 scripts/ml_baselines.py`,
+  then `bin/tri gen readme` (fail-closed: a missing measurement blocks the write)
+- Verify the generator contract: `scripts/test_readme.sh`
+- The harness binaries carry no special build flags: the FNV hash in
+  `specs/ml/generate_hslm.t27` used to overflow u64 and only ran under `-O ReleaseFast`;
+  on branch `fix/generate-harness` it uses the trainer's mod-scheme digest instead
+
+## Model
+
+- IGLA-HSLM (t27/Zig), 2130138 parameters, ternary weights; steps 28000 of 28000
+- Vocabulary 729 (HSLM BPE, marker <|endoftext|>); context window 27 tokens
+- Shape: 3 blocks, embed 243, FF 729; trained CPU-only, single run
+- Corpus: TinyStories stories (Ronen Eldan, Yuanzhi Li), tokenised to train.tok / valid.tok
+
+## Metrics
+
+Same yardstick for every row: 243 windows of 28 tokens, evenly spaced exactly as the
+trainer spaces them, scored at the window's last position (nats, cross-entropy).
+
+| model | last_loss | perplexity |
+|---|---|---|
+| HSLM ckpt_28000 (this model) | 3.0885 | 21.94 |
+| unigram baseline (add-1) | 5.8069 | 332.57 |
+| bigram baseline (backoff) | 3.9057 | 49.69 |
+| interpolated 0.8*bigram + 0.2*unigram | 4.0714 | 58.64 |
+
+The model beats the bigram baseline by 0.82 nats
+of loss (perplexity 2.3x lower).
+Caveat: the window is only 27 tokens, so no claim is made about long-range coherence;
+these numbers measure next-token fit inside one window only.
+
+## Verification (measured, after the harness fix)
+
+- Eval reproduces the trainer\'s number: `build/eval_hslm` gives last_loss 3.0885,
+  full_loss 2.9997 over 243 windows, matching run_phase3.log's valid_loss 3.0885.
+- Shuffled-context control: with the tokens shuffled inside each 28-token block the loss rises
+  to 8.6511 (from 3.0885). The model reads the sequence, not just token frequencies.
+- Prompt conditioning: 4 of 4 fixed prompts produce UNIQUE continuations
+  (before the fix every prompt produced the same opening, because the prompt was encoded with
+  a trailing EOS and the logits were not recomputed for sampled picks).
+- Sampling: with seed 42, temp 0.8 the forward pass runs (5393 ms for 30 tokens, was 0 ms
+  when the bug was live) and the same seed reproduces the same ids (hash b026324c6904b2a9).
+- Generation quality over 60 sampled stories: out-of-vocab ids 0,
+  repetition-heavy stories 0%, distinct-2 0.942, stories ending in EOS 33%.
+- Prompt-level conditioning is NOT confirmed: over 50 name prompts and 50
+  name-swapped controls, the continuation used the given name or the matching pronoun
+  34% of the time on the real prompts and 34% on the controls -- no
+  advantage from the prompt itself. The harness now feeds the prompt as live context
+  (that part is fixed and proven), but this 2M-parameter model does not resolve the
+  reference at that resolution.
 
 ## Data and weights
 
 - Corpus: `train.tok` / `valid.tok` (not in git), derived from TinyStories (Ronen Eldan, Yuanzhi Li)
-- Dataset license: CDLA-Sharing-1.0 (TinyStories). Code and specs: Apache-2.0
+- Dataset license: CDLA-Sharing-1.0 (TinyStories). Specs (.t27): Apache-2.0.
 - No license-compatibility claim is made pending legal review; the corpus is not redistributed publicly until that review resolves
 - Weights: private HF repo (ckpt_24000, ckpt_28000, train.cfg, SHA256SUMS)
 - Integrity: `SHA256SUMS` lists the 273 HF-present files; the full 407-entry manifest lives in git
@@ -38,20 +95,44 @@ TODO: build command, `bin/tri gen readme`, expected output. (Fill from docs, not
 - `scripts/post_train.sh`: archive → SHA256 verify → HF upload (rsync fallback)
 - PID lock with stale detection; `PAUSE` guard is owner-only; no auto-restart
 - `scripts/restore_hslm_tmp.sh`: restore /tmp/hslm after reboot (SHA-checked)
+## Limitations
+
+- Small model (2.1M params), CPU-trained, single run; no safety evaluation and no
+  bias audit has been performed.
+- Context is 27 tokens: the model cannot hold a long thread, and per-position loss
+  does NOT fall with position inside a window (only position 0 is worse); the plateau
+  near 3.09 is consistent with that.
+- Prompt-level conditioning by name or content word is NOT confirmed (see
+  Verification). The harness bugs that hid it (prompt EOS, stale logits when
+  sampling) are FIXED on branch fix/generate-harness; the residual is the model.
+- Greedy decoding falls into repetition loops within a few dozen tokens.
+- Trainer is CPU-only; no CUDA/Metal backend.
 
 ## Lessons learned
 
 1. /tmp is volatile: keep a persistent, hash-verified copy outside it.
-2. It happened for real: ckpt_18000 was destroyed when /tmp/hslm was cleaned on a VPS and could not be recovered.
-3. Verify with rendered/real artifacts, not by grepping sources.
-4. Bake loops need an explicit state machine with a recovery path (ECSM).
-5. Upload over the slow route is 8 KB/s; use HF, then pull from the datacenter.
+2. The checkpoints 25500-27900 were never lost; they were sitting in
+   checkpoints/resume-2026-12-14 and were synced to the HF mirror.
+3. The resume point actually used was 25400 (not the 24400 the earlier cfg carried);
+   train.cfg was corrected to the real point.
+4. ckpt_8000.state has two valid hashes, 9034e049 (HF base) and e5bcdac0
+   (local migrated) -- documented, not corruption.
+5. Tokens rebuild bit-for-bit from the pinned corpus (train.tok 9631d315,
+   valid.tok d076d9e8).
+6. The loss plateau sits near 3.09 and the observed speed is 16.7 s/step
+   (3.6x the baseline); more steps on this corpus would buy little.
+7. A test harness can hide two defects at once: a prompt encoded with EOS made
+   every prompt produce the same opening, and sampling never recomputed the logits.
+   Both looked like model behaviour until the harness was fixed.
 
-## Limitations
+## License
 
-Small model, CPU-trained, single run; no safety evaluation. TODO bias/limits.
+- Corpus: TinyStories (Ronen Eldan, Yuanzhi Li), dataset license CDLA-Sharing-1.0.
+- Code and specs (.t27): Apache-2.0.
+- Public redistribution is NOT settled: no license-compatibility claim is made
+  pending legal review.
 
 ## Reproducibility
 
-SHA256SUMS, commit hash, `train.cfg`, tool versions (TODO).
+SHA256SUMS, commit hash, train.cfg, tool versions (TODO).
 

@@ -1,0 +1,1 @@
+eval step 28000 windows 243 positions 6561 last_loss 3.0885 last_ppl 21.94 full_loss 2.9997 full_ppl 20.08
