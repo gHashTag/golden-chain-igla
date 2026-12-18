@@ -38,7 +38,7 @@ TODO: build command, `bin/tri gen readme`, expected output. (Fill from docs, not
 ## Lessons learned
 
 1. /tmp is volatile: keep a persistent, hash-verified copy outside it.
-2. Never test restore scripts against the live directory (lost ckpt 25500–27900).
+2. Never test restore scripts against the live directory (lost ckpt 25500–27900; now recovered and SHA‑verified on HF).
 3. Verify with rendered/real artifacts, not by grepping sources.
 4. Bake loops need an explicit state machine with a recovery path (ECSM).
 5. Upload over the slow route is 8 KB/s; use HF, then pull from the datacenter.

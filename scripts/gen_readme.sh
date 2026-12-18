@@ -131,7 +131,7 @@ fi
   echo "## Lessons learned"
   echo ""
   echo "1. /tmp is volatile: keep a persistent, hash-verified copy outside it."
-  echo "2. Never test restore scripts against the live directory (lost ckpt 25500–27900)."
+  echo "2. Never test restore scripts against the live directory (lost ckpt 25500–27900; now recovered and SHA‑verified on HF)."
   echo "3. Verify with rendered/real artifacts, not by grepping sources."
   echo "4. Bake loops need an explicit state machine with a recovery path (ECSM)."
   echo "5. Upload over the slow route is 8 KB/s; use HF, then pull from the datacenter."
