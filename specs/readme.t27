@@ -16,7 +16,7 @@
 ;   train.cfg                 -- steps/total/resume/seed/eval/ckpt cadence
 ;   receipts/run_phase3.log   -- final objective line (last step + metrics)
 ;   receipts/runner_v22.log   -- runner cfg: steps=N, wall, rc, io_fail
-;   SHA256SUMS.txt           -- artifact integrity, used for "verified" wording
+;   SHA256SUMS               -- artifact integrity, used for "verified" wording
 ;   checkpoints/final-2026-12-18/train.cfg -- the run that produced ckpt_28000
 ;
 ; CONTRACT (owner law 2026-12-06, t27os-ladder/AGENTS.md "Language law"):
@@ -78,6 +78,7 @@ pub const FORBIDDEN_PATTERNS : [str] = [
     "BOT_TOKEN",
     "API_KEY",
     "hf_",
+    "/Users/",
 ];
 
 // --- how the generator decides the status line (fail-closed rules) -----------
