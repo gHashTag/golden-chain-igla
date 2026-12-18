@@ -41,3 +41,14 @@ or I carry it as the first port item. The trainer KeepAlive job keeps the traine
   separate (only what .t27 has). Acceptance = equivalent behavior (event→action table, dry-run
   read-only, matches script) on block B logs.
 - Replacement of the alarm only between blocks and by GO. Tonight: untouched.
+
+## 2026-12-16 update
+- The one-off `after_window_waiter.sh` (waited for D ~19000, after-window check) is REMOVED
+  from `/tmp/hslm` (exit 0, marker present; evidence: `receipts/2026-12-16-after_window_waiter.evidence.md`).
+  It is not the until-D observer.
+- The active temporary .sh layer is now **only the observer** `/tmp/hslm/d_watcher.sh`
+  (bash, 46 lines / 2557 bytes) — to be deleted after D ends and `automation.t27` is ready.
+  It reads `receipts/run_phase3.log` + `/tmp/hslm/ws/checkpoints`, copies checkpoints to
+  `snapshots/`/`best/`, writes sha256/journal/best to `receipts/merge-journal.log` +
+  `snapshots/`/`best/`; it does NOT write to `/tmp/hslm/ws` and does NOT kill the trainer.
+- Legacy `scripts/hslm_cron.sh` / `run_phase3.sh` remain frozen (bugfixes only, port items).

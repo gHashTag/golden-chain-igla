@@ -372,3 +372,936 @@
 3. workspace free: 354 GiB, external: NOT mounted
    swap: total = 2048.00M  used = 890.94M  free = 1157.06M  (encrypted)
 === run end ===
+GAP: previous run 425 min ago (sleep/missed intervals) - not OK
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+   restarting block with RECORDED mode: BIN=./train_hslm_v2 SPEED=3 TARGET=18000
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 350 GiB, external: NOT mounted
+   swap: total = 6144.00M  used = 4724.31M  free = 1419.69M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 13000 unchanged since last run
+   restarting block with RECORDED mode: BIN=./train_hslm_v2 SPEED=3 TARGET=18000
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 345 GiB, external: NOT mounted
+   swap: total = 11264.00M  used = 10767.81M  free = 496.19M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 13000 unchanged since last run
+   restarting block with RECORDED mode: BIN=./train_hslm_v2 SPEED=3 TARGET=18000
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 336 GiB, external: NOT mounted
+   swap: total = 20480.00M  used = 19824.88M  free = 655.12M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 13000 unchanged since last run
+ESCALATE: 3 restarts in the last hour - SAFE PAUSE (owner check). Not restarting.
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 325 GiB, external: NOT mounted
+   swap: total = 31744.00M  used = 30248.06M  free = 1495.94M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 325 GiB, external: NOT mounted
+   swap: total = 31744.00M  used = 30796.56M  free = 947.44M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_13000 sha256 == manifest: OK
+ESCALATE: could not download HF ckpt_13000.state to verify
+   HF ckpt_13000.bin sha256 == ws: OK
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 326 GiB, external: NOT mounted
+   swap: total = 31744.00M  used = 30962.25M  free = 781.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 325 GiB, external: NOT mounted
+   swap: total = 32768.00M  used = 31417.81M  free = 1350.19M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 326 GiB, external: NOT mounted
+   swap: total = 31744.00M  used = 31098.94M  free = 645.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 326 GiB, external: NOT mounted
+   swap: total = 31744.00M  used = 30823.62M  free = 920.38M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 326 GiB, external: NOT mounted
+   swap: total = 31744.00M  used = 31021.00M  free = 723.00M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 325 GiB, external: NOT mounted
+   swap: total = 32768.00M  used = 31674.38M  free = 1093.62M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 325 GiB, external: NOT mounted
+   swap: total = 32768.00M  used = 31533.62M  free = 1234.38M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 325 GiB, external: NOT mounted
+   swap: total = 32768.00M  used = 31422.06M  free = 1345.94M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_13000 sha256 == manifest: OK
+   HF ckpt_13000.state sha256 == ws: OK
+   HF ckpt_13000.bin sha256 == ws: OK
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 325 GiB, external: NOT mounted
+   swap: total = 32768.00M  used = 31546.88M  free = 1221.12M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 325 GiB, external: NOT mounted
+   swap: total = 32768.00M  used = 31653.56M  free = 1114.44M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 328 GiB, external: NOT mounted
+   swap: total = 32768.00M  used = 31605.12M  free = 1162.88M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 328 GiB, external: NOT mounted
+   swap: total = 32768.00M  used = 31814.69M  free = 953.31M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 328 GiB, external: NOT mounted
+   swap: total = 32768.00M  used = 31802.75M  free = 965.25M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 328 GiB, external: NOT mounted
+   swap: total = 32768.00M  used = 31918.69M  free = 849.31M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 327 GiB, external: NOT mounted
+   swap: total = 33792.00M  used = 33281.88M  free = 510.12M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 327 GiB, external: NOT mounted
+   swap: total = 33792.00M  used = 32307.12M  free = 1484.88M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_13000 sha256 == manifest: OK
+   HF ckpt_13000.state sha256 == ws: OK
+   HF ckpt_13000.bin sha256 == ws: OK
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 328 GiB, external: NOT mounted
+   swap: total = 32768.00M  used = 32014.88M  free = 753.12M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 327 GiB, external: NOT mounted
+   swap: total = 33792.00M  used = 32819.94M  free = 972.06M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 327 GiB, external: NOT mounted
+   swap: total = 33792.00M  used = 32779.44M  free = 1012.56M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 327 GiB, external: NOT mounted
+   swap: total = 33792.00M  used = 33081.06M  free = 710.94M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 327 GiB, external: NOT mounted
+   swap: total = 33792.00M  used = 32772.44M  free = 1019.56M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 327 GiB, external: NOT mounted
+   swap: total = 33792.00M  used = 32835.44M  free = 956.56M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 329 GiB, external: NOT mounted
+   swap: total = 33792.00M  used = 32758.31M  free = 1033.69M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 329 GiB, external: NOT mounted
+   swap: total = 33792.00M  used = 33350.81M  free = 441.19M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_13000 sha256 == manifest: OK
+   HF ckpt_13000.state sha256 == ws: OK
+   HF ckpt_13000.bin sha256 == ws: OK
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 329 GiB, external: NOT mounted
+   swap: total = 33792.00M  used = 32695.19M  free = 1096.81M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 329 GiB, external: NOT mounted
+   swap: total = 33792.00M  used = 33075.50M  free = 716.50M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 328 GiB, external: NOT mounted
+   swap: total = 34816.00M  used = 33462.44M  free = 1353.56M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 329 GiB, external: NOT mounted
+   swap: total = 33792.00M  used = 33064.88M  free = 727.12M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 329 GiB, external: NOT mounted
+   swap: total = 33792.00M  used = 32882.69M  free = 909.31M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 328 GiB, external: NOT mounted
+   swap: total = 34816.00M  used = 33691.31M  free = 1124.69M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 326 GiB, external: NOT mounted
+   swap: total = 36864.00M  used = 35178.12M  free = 1685.88M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 326 GiB, external: NOT mounted
+   swap: total = 33792.00M  used = 31829.31M  free = 1962.69M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_13000 sha256 == manifest: OK
+ESCALATE: could not download HF ckpt_13000.state to verify
+   HF ckpt_13000.bin sha256 == ws: OK
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. orphan train_hslm without runner (eval/manual) - not block B, not managed
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 324 GiB, external: NOT mounted
+   swap: total = 33792.00M  used = 33073.19M  free = 718.81M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 353 GiB, external: NOT mounted
+   swap: total = 3072.00M  used = 1582.00M  free = 1490.00M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 976.31M  free = 1071.69M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 354 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 896.25M  free = 1151.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 353 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 752.25M  free = 1295.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 353 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 752.25M  free = 1295.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B complete (ws 13000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 353 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 752.25M  free = 1295.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 13300 (was 13000) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 352 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 744.25M  free = 1303.75M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_13300 sha256 not in manifest (expected until block finalization - manifest is per-block)
+ESCALATE: HF ckpt_13300.state sha256 != ws - mismatch
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 13400 (was 13300) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 352 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 744.25M  free = 1303.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 13600 (was 13400) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 351 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 736.25M  free = 1311.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 13750 (was 13600) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 351 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 736.25M  free = 1311.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 14000 (was 13750) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 351 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 736.25M  free = 1311.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 14250 (was 14000) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 350 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 736.25M  free = 1311.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 14400 (was 14250) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 350 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 736.25M  free = 1311.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 14700 (was 14400) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 350 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 736.25M  free = 1311.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 14900 (was 14700) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 350 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 736.25M  free = 1311.75M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_14900 sha256 not in manifest (expected until block finalization - manifest is per-block)
+ESCALATE: HF ckpt_14900.state sha256 != ws - mismatch
+ESCALATE: HF ckpt_14900.bin sha256 != ws - mismatch
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 15100 (was 14900) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 350 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 728.25M  free = 1319.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 15400 (was 15100) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 349 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 728.25M  free = 1319.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 15600 (was 15400) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 349 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 728.25M  free = 1319.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 15900 (was 15600) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 349 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 728.25M  free = 1319.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 16100 (was 15900) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 348 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 728.25M  free = 1319.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 16400 (was 16100) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 348 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 728.25M  free = 1319.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 16600 (was 16400) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 348 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 728.25M  free = 1319.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 16900 (was 16600) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 348 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 728.25M  free = 1319.75M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_16900 sha256 not in manifest (expected until block finalization - manifest is per-block)
+ESCALATE: HF ckpt_16900.state sha256 != ws - mismatch
+ESCALATE: HF ckpt_16900.bin sha256 != ws - mismatch
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 17100 (was 16900) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 347 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 728.25M  free = 1319.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 17400 (was 17100) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 347 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 728.25M  free = 1319.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 17700 (was 17400) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 347 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 728.25M  free = 1319.75M  (encrypted)
+=== run end ===
+GAP: previous run 55 min ago (sleep/missed intervals) - not OK
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 17900 (was 17700) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 347 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 712.25M  free = 1335.75M  (encrypted)
+=== run end ===
+GAP: previous run 61 min ago (sleep/missed intervals) - not OK
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B complete (ws 18000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 347 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 712.25M  free = 1335.75M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_18000 sha256 == manifest: OK
+ESCALATE: HF ckpt_18000.state sha256 != ws - mismatch
+ESCALATE: HF ckpt_18000.bin sha256 != ws - mismatch
+BLOCK C COMPLETE (18000 present, trainer dead) - running pre-approved gate
+   eval 18000: valid=3.1221/22.69 full=3.1291/22.85
+   published 18000.state
+   published 18000.bin
+   gate done - STOP (s4/threads need owner GO)
+=== run end ===
+GAP: previous run 179 min ago (sleep/missed intervals) - not OK
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B complete (ws 18000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 346 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 696.25M  free = 1351.75M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_18000 sha256 == manifest: OK
+   HF ckpt_18000.state sha256 == ws: OK
+   HF ckpt_18000.bin sha256 == ws: OK
+=== run end ===
+GAP: previous run 33 min ago (sleep/missed intervals) - not OK
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B complete (ws 18000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 346 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 696.25M  free = 1351.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B complete (ws 18000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 346 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 696.25M  free = 1351.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B complete (ws 18000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 346 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 696.25M  free = 1351.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B complete (ws 18000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 346 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 696.25M  free = 1351.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B complete (ws 18000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 346 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 696.25M  free = 1351.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B complete (ws 18000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 346 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 680.25M  free = 1367.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B complete (ws 18000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 346 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 680.25M  free = 1367.75M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_18000 sha256 == manifest: OK
+   HF ckpt_18000.state sha256 == ws: OK
+   HF ckpt_18000.bin sha256 == ws: OK
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=18000 bin=316250b75afa57b4… ===
+1. block B alive, step 18000 (was 17900) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 346 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 680.25M  free = 1367.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 18250 (was 18000) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 346 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 680.25M  free = 1367.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 18500 (was 18250) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 346 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 680.25M  free = 1367.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 18700 (was 18500) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 345 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 680.25M  free = 1367.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 18900 (was 18700) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 345 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 680.25M  free = 1367.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 19100 (was 18900) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 345 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 672.25M  free = 1375.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 19300 (was 19100) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 344 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 19500 (was 19300) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 344 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_19500 sha256 not in manifest (expected until block finalization - manifest is per-block)
+ESCALATE: HF ckpt_19500.state sha256 != ws - mismatch
+ESCALATE: HF ckpt_19500.bin sha256 != ws - mismatch
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 19800 (was 19500) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 344 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 20000 (was 19800) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 344 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 20200 (was 20000) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 343 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 20400 (was 20200) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 343 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 20700 (was 20400) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 343 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 20900 (was 20700) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 342 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 21250 (was 20900) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 342 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 21500 (was 21250) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 342 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_21400 sha256 not in manifest (expected until block finalization - manifest is per-block)
+ESCALATE: HF ckpt_21400.state sha256 != ws - mismatch
+ESCALATE: HF ckpt_21400.bin sha256 != ws - mismatch
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 21750 (was 21500) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 342 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 22000 (was 21750) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 341 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 22250 (was 22000) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 341 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 22500 (was 22250) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 341 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B alive, step 22750 (was 22500) - OK
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 340 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B complete (ws 23000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 340 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B complete (ws 23000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 340 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B complete (ws 23000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 340 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_23000 sha256 == manifest: OK
+ESCALATE: HF ckpt_23000.state sha256 != ws - mismatch
+ESCALATE: HF ckpt_23000.bin sha256 != ws - mismatch
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B complete (ws 23000, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 340 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+   restarting block with RECORDED mode: BIN=./train_hslm_v2 SPEED=3 TARGET=23000
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 340 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+   restarting block with RECORDED mode: BIN=./train_hslm_v2 SPEED=3 TARGET=23000
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 340 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+   restarting block with RECORDED mode: BIN=./train_hslm_v2 SPEED=3 TARGET=23000
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 340 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B complete (ws 23200, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 340 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. block B complete (ws 23200, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 340 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+   restarting block with RECORDED mode: BIN=./train_hslm_v2 SPEED=3 TARGET=23000
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 340 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+   restarting block with RECORDED mode: BIN=./train_hslm_v2 SPEED=3 TARGET=23000
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 340 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_23200 sha256 == manifest: OK
+ESCALATE: HF ckpt_23200.state sha256 != ws - mismatch
+ESCALATE: HF ckpt_23200.bin sha256 != ws - mismatch
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+   restarting block with RECORDED mode: BIN=./train_hslm_v2 SPEED=3 TARGET=23000
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 340 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+ESCALATE: 3 restarts in the last hour - SAFE PAUSE (owner check). Not restarting.
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 340 GiB, external free: 1313 MiB (mounted)
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+ESCALATE: SAFE PAUSE active (/tmp/hslm/PAUSE) - not restarting. Owner action needed.
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 340 GiB, external free: 1229 MiB (mounted)
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+ESCALATE: SAFE PAUSE active (/tmp/hslm/PAUSE) - not restarting. Owner action needed.
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 340 GiB, external free: 1662 MiB (mounted)
+   swap: total = 2048.00M  used = 664.25M  free = 1383.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+ESCALATE: SAFE PAUSE active (/tmp/hslm/PAUSE) - not restarting. Owner action needed.
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 339 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 656.25M  free = 1391.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+ESCALATE: SAFE PAUSE active (/tmp/hslm/PAUSE) - not restarting. Owner action needed.
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 339 GiB, external free: 1839 MiB (mounted)
+   swap: total = 2048.00M  used = 656.25M  free = 1391.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+ESCALATE: SAFE PAUSE active (/tmp/hslm/PAUSE) - not restarting. Owner action needed.
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 340 GiB, external free: 1492 MiB (mounted)
+   swap: total = 2048.00M  used = 656.25M  free = 1391.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+ESCALATE: SAFE PAUSE active (/tmp/hslm/PAUSE) - not restarting. Owner action needed.
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 340 GiB, external: NOT mounted
+   swap: total = 2048.00M  used = 656.25M  free = 1391.75M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_24100 sha256 not in manifest (expected until block finalization - manifest is per-block)
+ESCALATE: HF ckpt_24100.state sha256 != ws - mismatch
+ESCALATE: HF ckpt_24100.bin sha256 != ws - mismatch
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+ESCALATE: SAFE PAUSE active (/tmp/hslm/PAUSE) - not restarting. Owner action needed.
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 340 GiB, external free: 163 MiB (mounted)
+   swap: total = 2048.00M  used = 656.25M  free = 1391.75M  (encrypted)
+=== run end ===
+=== run start (dry_run=0) mode=./train_hslm_v2 speed=3 target=23000 bin=316250b75afa57b4… ===
+1. runner alive but trainer DEAD - STALLED
+ESCALATE: SAFE PAUSE active (/tmp/hslm/PAUSE) - not restarting. Owner action needed.
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: up
+3. workspace free: 339 GiB, external free: 1824 MiB (mounted)
+   swap: total = 2048.00M  used = 656.25M  free = 1391.75M  (encrypted)
+=== run end ===
+GAP: previous run 42 min ago (sleep/missed intervals) - not OK
+=== run start (dry_run=0) mode=/Users/playra/golden-chain-igla-task/build/train_hslm speed=? target=? bin=… ===
+1. block B complete (ws 24400, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 360 GiB, external free: 1741 MiB (mounted)
+   swap: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+4. consistency check (2h)
+   ws ckpt_24400 sha256 not in manifest (expected until block finalization - manifest is per-block)
+ESCALATE: HF ckpt_24400.state sha256 != ws - mismatch
+ESCALATE: HF ckpt_24400.bin sha256 != ws - mismatch
+BLOCK B COMPLETE (13000 present, trainer dead) - running pre-approved gate
+   eval 13000: valid=/ full=/
+   published 13000.state
+   published 13000.bin
+   gate done - STOP (no block C / s3 / s4 without owner GO)
+BLOCK C COMPLETE (18000 present, trainer dead) - running pre-approved gate
+   eval 18000: valid=/ full=/
+   published 18000.state
+   published 18000.bin
+   gate done - STOP (s4/threads need owner GO)
+=== run end ===
+=== run start (dry_run=0) mode=/Users/playra/golden-chain-igla-task/build/train_hslm speed=? target=? bin=… ===
+1. block B complete (ws 24400, no trainer/runner)
+2. monitor: no HF upload backlog/failures in recent log
+   monitor v2.5: DOWN (owner note)
+3. workspace free: 360 GiB, external free: 1896 MiB (mounted)
+   swap: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+=== run end ===
