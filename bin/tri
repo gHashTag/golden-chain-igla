@@ -4,9 +4,16 @@
 # "flags:none" missed a 29x slowdown), trainer check for BOTH exact names
 # (train_hslm / train_hslm_v2) so v2 isn't a false negative, labelled "–"/blank,
 # and a timestamped/watch interval/Ctrl-C clean `watch`.
+# 2026-12-16 fix: live step from the NEWEST checkpoint (not only the eval-cadence
+# "^step N objective" line, which left the bar pinned at the restored baseline);
+# total from the RUNNER's actual cfg (latest "cfg: steps=N") > block.env TARGET >
+# train.cfg > TLOG (not the stale gate-eval train.cfg); eta shows "–" when s/step
+# is unknown instead of falsely "done"; metrics line labelled with its objective step.
 W=/Users/playra/golden-chain-igla-task
 LOG="$W/receipts/run_phase3.log"
+RUNNERLOG="$W/receipts/runner_v22.log"
 CFG=/tmp/hslm/train.cfg
+BLOCKENV=/tmp/hslm/block.env
 FLAGS="$W/receipts/flags"
 OUT="$W/checkpoints/resume-2026-12-14"
 
@@ -39,21 +46,31 @@ bar(){ # bar current total width -> bar + percent
     printf "%s %d/%d (%d%%)", s, c, t, p }'
 }
 
-eta(){ # eta remaining steps * s_per_step
+eta(){ # eta remaining steps * s_per_step; "–" when speed unknown, "done" only when finished
   awk -v r="$1" -v s="$2" 'BEGIN{
-    if (r<=0 || s+0<=0) { print "done"; exit }
+    if (r<=0) { print "done"; exit }
+    if (s+0<=0) { print "–"; exit }
     m = r*s/60; h=int(m/60); mm=int(m%60);
     if (h>0) printf "%dh %dm left", h, mm; else printf "%dm left", mm }'
 }
 
 tri_status(){
-  local step total from tl vl tps sps el trn mon flags ck_tmp ck_ws synced eta_s ratio slow spv spt trn_name
+  local step total from tl vl tps sps el trn mon flags ck_tmp ck_ws synced eta_s ratio slow spv spt trn_name obj_step ck_step
 
-  step=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{print $2}')
-  total=$(grep -m1 -oE "^steps=[0-9]+" "$CFG" 2>/dev/null | cut -d= -f2)
+  # current step: newest checkpoint (live, every 100) beats the last objective line (eval cadence)
+  obj_step=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{print $2}')
+  ck_step=$(ls /tmp/hslm/ckpt_* 2>/dev/null | sed -E 's/.*ckpt_([0-9]+)\..*/\1/' | sort -n | tail -1)
+  step=${obj_step:-0}
+  if [ -n "${ck_step:-}" ] && { [ -z "${obj_step:-}" ] || [ "$ck_step" -gt "$obj_step" ] 2>/dev/null; }; then step=$ck_step; fi
+
+  # total: the runner's ACTUAL cfg (latest "cfg: steps=N") first, then block.env TARGET, then train.cfg, then TLOG
+  total=$(grep -oE "cfg: steps=[0-9]+" "$RUNNERLOG" 2>/dev/null | tail -1 | grep -oE "[0-9]+")
+  [ -z "$total" ] && total=$(grep -m1 -oE '^TARGET=[0-9]+' "$BLOCKENV" 2>/dev/null | cut -d= -f2)
+  [ -z "$total" ] && total=$(grep -m1 -oE "^steps=[0-9]+" "$CFG" 2>/dev/null | cut -d= -f2)
   [ -z "$total" ] && total=$(grep -m1 -oE "steps [0-9]+ total [0-9]+" "$LOG" 2>/dev/null | awk '{print $4}')
   [ -z "$step" ] && step=0
   [ -z "$total" ] && total=0
+
   from=$(grep -oE "from_step [0-9]+" "$LOG" 2>/dev/null | tail -1 | awk '{print $2}')
   tl=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{for(i=1;i<=NF;i++) if($i=="train_loss_last27") print $(i+1)}')
   vl=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{for(i=1;i<=NF;i++) if($i=="valid_loss") print $(i+1)}')
@@ -103,9 +120,9 @@ tri_status(){
 
   printf '\n%sIGLA-HSLM%s  block %s → %s%s\n' "$CB" "$C0" "${from:-?}" "${total:-?}" "$C0"
   printf '  %s\n' "$(bar "$step" "$total" | sed "s/^/${CC}/; s/\x1b\[36m//")"
-  printf '  %strain_last27%s %s    %svalid_loss%s %s   %stok/s%s %s   %ss/step%s %s%s\n' \
+  printf '  %strain_last27%s %s   %svalid_loss%s %s   %stok/s%s %s   %ss/step%s %s%s   (last obj %s)\n' \
     "$CB" "$C0" "${tl:-–}" "$CB" "$C0" "${vl:-–}" "$CB" "$C0" "${tps:-–}" "$CB" "$C0" "${sps:-–}" \
-    "${ratio:+  (${ratio}× baseline)}"
+    "${ratio:+ (${ratio}× base)}" "${obj_step:-–}"
   printf '  trend valid: %s   train: %s\n' "$spv_lbl" "$spt_lbl"
   printf '  trainer %s   monitor %s   ckpts tmp/ws %s/%s   last synced %s\n' "$trn" "$mon" "$ck_tmp" "$ck_ws" "${synced:-none}"
   printf '  elapsed %s   eta %s   flags: %s\n\n' "$el" "$eta_s" "$flags"
@@ -126,5 +143,18 @@ case "${1:-status}" in
   health) tri_status | grep -E 'SUMMARY|SLOW' ;;
   tail)   N="${2:-40}"; tail -n "$N" "$LOG" ;;
   flags)  ls "$FLAGS" 2>/dev/null || echo "no flags" ;;
-  *) echo "usage: tri status | watch [sec] | health | tail [N] | flags"; exit 1 ;;
+  gen)
+    # `tri gen readme [out.md]` — generate README.md from specs/readme.t27 + artifacts.
+    # Fail-closed: missing required source exits non-zero and writes nothing.
+    HERE="$(cd "$(dirname "$0")" && pwd)"
+    OUT=""
+    # find the first non-"readme" positional after "gen"
+    for a in "$@"; do
+      case "$a" in
+        readme|status|watch|health|tail|flags|gen) ;;
+        *) OUT="$a" ;;
+      esac
+    done
+    exec bash "$HERE/../scripts/gen_readme.sh" ${OUT:+"$OUT"} ;;
+  *) echo "usage: tri status | watch [sec] | health | tail [N] | flags | gen readme [out.md]"; exit 1 ;;
 esac
