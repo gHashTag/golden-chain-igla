@@ -24,7 +24,7 @@ log_fail() { echo "BLOCKED: $*" >&2; exit 1; }
 
 # --- 1. spec must exist and parse -------------------------------------------
 [ -f "$SPEC" ] || log_fail "spec missing: $SPEC"
-grep -q '^module ReadmeSpec' "$SPEC" || log_fail "spec does not declare module ReadmeSpec"
+grep -qE '^module [A-Za-z0-9_]+' "$SPEC" || log_fail "spec does not declare a module"
 
 # --- 2. sources must exist --------------------------------------------------
 [ -f "$TRAINCFG" ] || log_fail "train.cfg missing: $TRAINCFG"

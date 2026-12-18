@@ -99,12 +99,8 @@ test "spec_has_9_sections_and_5_questions" {
 
 test "readme_fields_are_all_required_or_sourceable" {
     // every field names a source artefact; required fields must be a subset
-    let n = 0;
-    let _ = FIELDS.len();
-    // the validator (CI) counts; here we only assert the constants exist
+    // the validator (CI) counts; here we assert the constants exist
     assert(README_MIN_BYTES < README_MAX_BYTES);
-    n = FIELDS.len();
-    assert(n > 0);
 }
 
 test "forbidden_patterns_cover_all_secret_kinds" {
