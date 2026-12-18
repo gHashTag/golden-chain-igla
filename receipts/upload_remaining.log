@@ -1,0 +1,69 @@
+Fri Dec 18 14:41:16 +07 2026 === upload_remaining start (25400..27900) ===
+Fri Dec 18 14:41:32 +07 2026 OK   ckpt_25400.bin (4971796 bytes)
+Fri Dec 18 14:46:12 +07 2026 OK   ckpt_25400.state (51123376 bytes)
+Fri Dec 18 14:46:34 +07 2026 OK   ckpt_25500.bin (4971796 bytes)
+Fri Dec 18 14:48:46 +07 2026 OK   ckpt_25500.state (51123376 bytes)
+Fri Dec 18 14:49:06 +07 2026 OK   ckpt_25600.bin (4971796 bytes)
+Fri Dec 18 14:51:36 +07 2026 === upload_remaining start (25400..27900) ===
+Fri Dec 18 14:51:41 +07 2026 OK   ckpt_25400.bin (4971796 bytes)
+Fri Dec 18 14:51:45 +07 2026 OK   ckpt_25400.state (51123376 bytes)
+Fri Dec 18 14:51:49 +07 2026 OK   ckpt_25500.bin (4971796 bytes)
+Fri Dec 18 14:51:54 +07 2026 OK   ckpt_25500.state (51123376 bytes)
+Fri Dec 18 14:51:57 +07 2026 OK   ckpt_25600.bin (4971796 bytes)
+Fri Dec 18 14:54:55 +07 2026 === upload_remaining start (25700..27900) ===
+Fri Dec 18 14:55:29 +07 2026 OK   ckpt_25700.bin (4971796 bytes)
+Fri Dec 18 14:57:28 +07 2026 OK   ckpt_25700.state (51123376 bytes)
+Fri Dec 18 14:57:57 +07 2026 OK   ckpt_25800.bin (4971796 bytes)
+Fri Dec 18 15:00:05 +07 2026 OK   ckpt_25800.state (51123376 bytes)
+Fri Dec 18 15:00:27 +07 2026 OK   ckpt_25900.bin (4971796 bytes)
+Fri Dec 18 15:02:40 +07 2026 OK   ckpt_25900.state (51123376 bytes)
+Fri Dec 18 15:03:11 +07 2026 OK   ckpt_26000.bin (4971796 bytes)
+Fri Dec 18 15:08:18 +07 2026 OK   ckpt_26000.state (51123376 bytes)
+Fri Dec 18 15:08:48 +07 2026 OK   ckpt_26100.bin (4971796 bytes)
+Fri Dec 18 15:11:44 +07 2026 OK   ckpt_26100.state (51123376 bytes)
+Fri Dec 18 15:12:28 +07 2026 OK   ckpt_26200.bin (4971796 bytes)
+Fri Dec 18 15:15:52 +07 2026 OK   ckpt_26200.state (51123376 bytes)
+Fri Dec 18 15:16:22 +07 2026 OK   ckpt_26300.bin (4971796 bytes)
+Fri Dec 18 15:20:12 +07 2026 OK   ckpt_26300.state (51123376 bytes)
+Fri Dec 18 15:20:59 +07 2026 OK   ckpt_26400.bin (4971796 bytes)
+Fri Dec 18 15:24:18 +07 2026 OK   ckpt_26400.state (51123376 bytes)
+Fri Dec 18 15:24:55 +07 2026 OK   ckpt_26500.bin (4971796 bytes)
+Fri Dec 18 15:28:17 +07 2026 OK   ckpt_26500.state (51123376 bytes)
+Fri Dec 18 15:28:45 +07 2026 OK   ckpt_26600.bin (4971796 bytes)
+Fri Dec 18 15:32:55 +07 2026 OK   ckpt_26600.state (51123376 bytes)
+Fri Dec 18 15:33:25 +07 2026 OK   ckpt_26700.bin (4971796 bytes)
+Fri Dec 18 15:36:45 +07 2026 OK   ckpt_26700.state (51123376 bytes)
+Fri Dec 18 15:37:24 +07 2026 OK   ckpt_26800.bin (4971796 bytes)
+Fri Dec 18 15:46:46 +07 2026 OK   ckpt_26800.state (51123376 bytes)
+Fri Dec 18 15:47:30 +07 2026 OK   ckpt_26900.bin (4971796 bytes)
+Fri Dec 18 15:56:43 +07 2026 OK   ckpt_26900.state (51123376 bytes)
+Fri Dec 18 15:57:39 +07 2026 OK   ckpt_27000.bin (4971796 bytes)
+Fri Dec 18 16:01:00 +07 2026 OK   ckpt_27000.state (51123376 bytes)
+Fri Dec 18 16:01:31 +07 2026 OK   ckpt_27100.bin (4971796 bytes)
+Fri Dec 18 16:05:22 +07 2026 OK   ckpt_27100.state (51123376 bytes)
+Fri Dec 18 16:05:52 +07 2026 OK   ckpt_27200.bin (4971796 bytes)
+Fri Dec 18 16:08:59 +07 2026 OK   ckpt_27200.state (51123376 bytes)
+Fri Dec 18 16:09:40 +07 2026 OK   ckpt_27300.bin (4971796 bytes)
+Fri Dec 18 16:12:39 +07 2026 OK   ckpt_27300.state (51123376 bytes)
+Fri Dec 18 16:13:21 +07 2026 OK   ckpt_27400.bin (4971796 bytes)
+Fri Dec 18 16:16:14 +07 2026 OK   ckpt_27400.state (51123376 bytes)
+Fri Dec 18 16:16:44 +07 2026 OK   ckpt_27500.bin (4971796 bytes)
+Fri Dec 18 16:21:54 +07 2026 OK   ckpt_27500.state (51123376 bytes)
+Fri Dec 18 16:23:06 +07 2026 OK   ckpt_27600.bin (4971796 bytes)
+Fri Dec 18 16:25:16 +07 2026 OK   ckpt_27600.state (51123376 bytes)
+Fri Dec 18 16:26:05 +07 2026 OK   ckpt_27700.bin (4971796 bytes)
+Fri Dec 18 16:28:31 +07 2026 OK   ckpt_27700.state (51123376 bytes)
+Fri Dec 18 16:29:05 +07 2026 OK   ckpt_27800.bin (4971796 bytes)
+Fri Dec 18 16:31:42 +07 2026 OK   ckpt_27800.state (51123376 bytes)
+Fri Dec 18 16:32:14 +07 2026 OK   ckpt_27900.bin (4971796 bytes)
+Fri Dec 18 16:34:49 +07 2026 OK   ckpt_27900.state (51123376 bytes)
+Fri Dec 18 16:34:50 +07 2026 OK   state/train.cfg
+Fri Dec 18 16:35:34 +07 2026 OK   state/archive/pre-fix/ckpt_24400.bin
+Fri Dec 18 16:37:31 +07 2026 OK   state/archive/pre-fix/ckpt_24400.state
+Fri Dec 18 16:37:31 +07 2026 --- verifying uploaded range via HF listing ---
+Fri Dec 18 16:37:58 +07 2026 VERIFY OK   ckpt_25700.bin  sha=9b526a6b7fbd716cb59c9613fda9bf396618d1b7fbaf0717bd75f6ed16985a95
+Fri Dec 18 16:40:55 +07 2026 VERIFY OK   ckpt_25700.state  sha=80fe82bdf1b86621ec9fc0251f3dd0acd0b5f1cdd9b6c7325dd30e31d55a4b16
+Fri Dec 18 16:41:08 +07 2026 VERIFY OK   ckpt_27900.bin  sha=7056ef2d733ee183a139610a5e0db5c3cd18685f859bf917285891f87ddc16f2
+Fri Dec 18 16:43:22 +07 2026 VERIFY OK   ckpt_27900.state  sha=53a463b8c033c87e5e6975c7da9c5d76caba284e1125476d399848ef791fdfc7
+Fri Dec 18 16:43:22 +07 2026 === upload_remaining COMPLETE, 0 failures ===
+=== UPLOAD COMPLETE ===

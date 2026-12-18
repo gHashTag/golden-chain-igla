@@ -1,0 +1,15 @@
+train_hslm: token files missing or bad, code 10
+train_hslm: token files missing or bad, code 10
+
+  assertion failed:
+    tr_main() = 10
+    RC_OK = 0
+thread 36838 panic: assertion failed
+/Users/playra/golden-chain-igla-task/build/train_hslm.zig:11:9: 0x100620873 in __t27_assert_fail__anon_2390 (train_hslm)
+        @panic("assertion failed");
+        ^
+/Users/playra/golden-chain-igla-task/build/train_hslm.zig:3150:49: 0x100620857 in main (train_hslm)
+    if (!(tr_main() == RC_OK)) __t27_assert_fail("\n  assertion failed:\n    tr_main() = {any}\n    RC_OK = {any}\n", .{ tr_main(), RC_OK });
+                                                ^
+???:?:?: 0x18cb23153 in start (/usr/lib/dyld)
+/Users/playra/golden-chain-igla-task/scripts/hslm_cron.sh: line 259:  5700 Abort trap: 6           ./train_hslm

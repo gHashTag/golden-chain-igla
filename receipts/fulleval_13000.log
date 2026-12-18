@@ -1,3 +1,15 @@
-train_hslm: train_tokens 8557893 valid_tokens 7689354 nparam 2130138 batch 66 steps 13000 total 13000 warmup 2000 seed 1729 speed 2 loss_positions 27 from_step 13000
-step 13000 objective last27 train_loss - train_ppl - avg_loss - valid_loss 3.1839 valid_ppl 24.14 valid_full_loss 3.1922 valid_full_ppl 24.34 tok_per_s - s_per_step - lr 0.00000000 gnorm 0.0000
-train_hslm: NO UPDATES PLANNED -- restored step 13000 >= target steps 13000; to continue training, raise steps (and total) above the restored step
+train_hslm: token files missing or bad, code 10
+train_hslm: token files missing or bad, code 10
+
+  assertion failed:
+    tr_main() = 10
+    RC_OK = 0
+thread 36091 panic: assertion failed
+/Users/playra/golden-chain-igla-task/build/train_hslm.zig:11:9: 0x10247c873 in __t27_assert_fail__anon_2390 (train_hslm)
+        @panic("assertion failed");
+        ^
+/Users/playra/golden-chain-igla-task/build/train_hslm.zig:3150:49: 0x10247c857 in main (train_hslm)
+    if (!(tr_main() == RC_OK)) __t27_assert_fail("\n  assertion failed:\n    tr_main() = {any}\n    RC_OK = {any}\n", .{ tr_main(), RC_OK });
+                                                ^
+???:?:?: 0x18cb23153 in start (/usr/lib/dyld)
+/Users/playra/golden-chain-igla-task/scripts/hslm_cron.sh: line 224:  5531 Abort trap: 6           ./train_hslm

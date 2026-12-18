@@ -318,3 +318,692 @@ RUNNER_V22_DONE 00:23:22
 [13:17:50] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
 4183
 [13:17:54] TRAINER_LAUNCH_FAILED
+[13:19:38] block: verified resume 13000 -> 18000
+[13:19:38] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+6467
+[13:19:41] TRAINER_LAUNCH_FAILED
+[13:21:48] block: verified resume 13000 -> 18000
+[13:21:48] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+9451
+[13:21:52] TRAINER_LAUNCH_FAILED
+[13:22:37] block: verified resume 13000 -> 18000
+[13:22:37] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+11306
+[13:22:41] TRAINER_LAUNCH_FAILED
+[13:24:19] block: verified resume 13000 -> 18000
+[13:24:19] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+13176
+[13:24:23] TRAINER_LAUNCH_FAILED
+[13:27:36] block: verified resume 13000 -> 18000
+[13:27:36] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+16435
+[13:27:39] TRAINER_LAUNCH_FAILED
+[13:30:33] block: verified resume 13000 -> 18000
+[13:30:33] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+19120
+[13:30:36] TRAINER_LAUNCH_FAILED
+[13:32:50] block: verified resume 13000 -> 18000
+[13:32:50] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+22114
+[13:32:55] TRAINER_LAUNCH_FAILED
+[13:35:47] block: verified resume 13000 -> 18000
+[13:35:47] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+24955
+[13:35:50] TRAINER_LAUNCH_FAILED
+[13:38:56] block: verified resume 13000 -> 18000
+[13:38:56] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+29154
+[13:39:00] TRAINER_LAUNCH_FAILED
+[13:39:01] block: verified resume 13000 -> 18000
+[13:39:01] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+29424
+[13:39:04] TRAINER_LAUNCH_FAILED
+[13:41:59] block: verified resume 13000 -> 18000
+[13:41:59] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+32114
+[13:42:02] TRAINER_LAUNCH_FAILED
+[13:44:08] block: verified resume 13000 -> 18000
+[13:44:08] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+34594
+[13:44:11] TRAINER_LAUNCH_FAILED
+[13:46:41] block: verified resume 13000 -> 18000
+[13:46:41] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+37078
+[13:46:45] TRAINER_LAUNCH_FAILED
+[13:49:25] block: verified resume 13000 -> 18000
+[13:49:25] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+39731
+[13:49:29] TRAINER_LAUNCH_FAILED
+[13:51:22] block: verified resume 13000 -> 18000
+[13:51:22] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+42069
+[13:51:25] TRAINER_LAUNCH_FAILED
+[13:52:46] block: verified resume 13000 -> 18000
+[13:52:46] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+44107
+[13:52:49] TRAINER_LAUNCH_FAILED
+[13:54:22] block: verified resume 13000 -> 18000
+[13:54:22] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+46743
+[13:54:25] TRAINER_LAUNCH_FAILED
+[13:55:16] block: verified resume 13000 -> 18000
+[13:55:16] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+48678
+[13:55:19] TRAINER_LAUNCH_FAILED
+[13:56:25] block: verified resume 13000 -> 18000
+[13:56:25] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+50160
+[13:56:28] TRAINER_LAUNCH_FAILED
+[13:57:50] block: verified resume 13000 -> 18000
+[13:57:50] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+52203
+[13:57:54] TRAINER_LAUNCH_FAILED
+[13:59:28] block: verified resume 13000 -> 18000
+[13:59:28] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+54417
+[13:59:31] TRAINER_LAUNCH_FAILED
+[14:00:58] block: verified resume 13000 -> 18000
+[14:00:59] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+56460
+[14:01:02] TRAINER_LAUNCH_FAILED
+[14:02:26] block: verified resume 13000 -> 18000
+[14:02:26] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+58643
+[14:02:30] TRAINER_LAUNCH_FAILED
+[14:04:31] block: verified resume 13000 -> 18000
+[14:04:31] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+60989
+[14:04:35] TRAINER_LAUNCH_FAILED
+[14:05:57] block: verified resume 13000 -> 18000
+[14:05:57] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+63019
+[14:06:00] TRAINER_LAUNCH_FAILED
+[14:07:26] block: verified resume 13000 -> 18000
+[14:07:26] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+65046
+[14:07:30] TRAINER_LAUNCH_FAILED
+[14:08:54] reject ckpt_13100.state: sha not in ws manifest
+[14:09:05] block: verified resume 13000 -> 18000
+[14:09:06] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+67241
+[14:09:10] TRAINER_LAUNCH_FAILED
+[14:10:43] reject ckpt_13100.state: sha not in ws manifest
+[14:10:59] block: verified resume 13000 -> 18000
+[14:10:59] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+69651
+[14:11:03] TRAINER_LAUNCH_FAILED
+[00:23:05] reject ckpt_13100.state: sha not in ws manifest
+[00:23:05] reject ckpt_13200.state: sha not in ws manifest
+[00:23:05] reject ckpt_13300.state: sha not in ws manifest
+[00:23:10] block: verified resume 13000 -> 18000
+[00:23:10] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+29155
+[00:23:13] trainer launched (new session)
+[00:23:14] ws  ckpt_13100.state sha OK
+[00:26:50] hf  ckpt_13100.state uploaded (per-save durability)
+[00:26:51] ws  ckpt_13200.state sha OK
+[00:30:26] hf  ckpt_13200.state uploaded (per-save durability)
+[00:30:26] ws  ckpt_13300.state sha OK
+[00:34:32] hf  ckpt_13300.state uploaded (per-save durability)
+[00:34:32] ws  ckpt_13100.bin sha OK
+[00:35:21] hf  ckpt_13100.bin uploaded (per-save durability)
+[00:35:21] ws  ckpt_13200.bin sha OK
+[00:36:12] hf  ckpt_13200.bin uploaded (per-save durability)
+[00:36:12] ws  ckpt_13300.bin sha OK
+[00:36:57] hf  ckpt_13300.bin uploaded (per-save durability)
+[00:37:57] ws  ckpt_13100.state sha OK
+[00:38:01] hf  ckpt_13100.state uploaded (per-save durability)
+[00:38:01] ws  ckpt_13200.state sha OK
+[00:38:05] hf  ckpt_13200.state uploaded (per-save durability)
+[00:38:05] ws  ckpt_13200.bin sha OK
+[00:38:09] hf  ckpt_13200.bin uploaded (per-save durability)
+[00:42:10] ws  ckpt_13300.state sha OK
+[00:42:14] hf  ckpt_13300.state uploaded (per-save durability)
+[00:42:14] ws  ckpt_13300.bin sha OK
+[00:42:17] hf  ckpt_13300.bin uploaded (per-save durability)
+[00:48:20] ws  ckpt_13400.state sha OK
+[00:52:15] hf  ckpt_13400.state uploaded (per-save durability)
+[00:52:15] ws  ckpt_13400.bin sha OK
+[00:52:47] hf  ckpt_13400.bin uploaded (per-save durability)
+[00:55:48] ws  ckpt_13500.state sha OK
+[01:00:24] hf  ckpt_13500.state uploaded (per-save durability)
+[01:00:24] ws  ckpt_13500.bin sha OK
+[01:00:50] hf  ckpt_13500.bin uploaded (per-save durability)
+[01:02:51] ws  ckpt_13600.state sha OK
+[01:12:31] hf  ckpt_13600.state uploaded (per-save durability)
+[01:12:31] ws  ckpt_13600.bin sha OK
+[01:12:51] hf  ckpt_13600.bin uploaded (per-save durability)
+[01:13:52] ws  ckpt_13700.state sha OK
+[01:18:19] hf  ckpt_13700.state uploaded (per-save durability)
+[01:18:19] ws  ckpt_13700.bin sha OK
+[01:18:54] hf  ckpt_13700.bin uploaded (per-save durability)
+[01:19:54] ws  ckpt_13800.state sha OK
+[01:24:23] reject ckpt_13100.state: sha not in ws manifest
+[01:24:23] reject ckpt_13200.state: sha not in ws manifest
+[01:24:23] reject ckpt_13300.state: sha not in ws manifest
+[01:24:23] reject ckpt_13400.state: sha not in ws manifest
+[01:24:24] reject ckpt_13500.state: sha not in ws manifest
+[01:24:24] reject ckpt_13600.state: sha not in ws manifest
+[01:24:24] reject ckpt_13700.state: sha not in ws manifest
+[01:24:25] reject ckpt_13800.state: sha not in ws manifest
+[01:24:39] reject ckpt_13100.state: sha not in ws manifest
+[01:24:40] reject ckpt_13200.state: sha not in ws manifest
+[01:24:40] reject ckpt_13300.state: sha not in ws manifest
+[01:24:40] reject ckpt_13400.state: sha not in ws manifest
+[01:24:41] reject ckpt_13500.state: sha not in ws manifest
+[01:24:41] reject ckpt_13600.state: sha not in ws manifest
+[01:24:41] reject ckpt_13700.state: sha not in ws manifest
+[01:24:41] reject ckpt_13800.state: sha not in ws manifest
+[01:24:42] reject ckpt_13900.state: sha not in ws manifest
+[01:24:48] block: verified resume 13000 -> 18000
+[01:24:48] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+[01:24:48] trainer already running - attaching monitor
+[01:24:49] ws  ckpt_13900.state sha OK
+[01:27:50] hf  ckpt_13900.state uploaded (per-save durability)
+[01:27:50] ws  ckpt_13800.bin sha OK
+[01:28:24] hf  ckpt_13800.bin uploaded (per-save durability)
+[01:28:24] ws  ckpt_13900.bin sha OK
+[01:28:49] hf  ckpt_13900.bin uploaded (per-save durability)
+[01:29:41] reject ckpt_13100.state: sha not in ws manifest
+[01:29:42] reject ckpt_13200.state: sha not in ws manifest
+[01:29:42] reject ckpt_13300.state: sha not in ws manifest
+[01:29:42] reject ckpt_13400.state: sha not in ws manifest
+[01:29:43] reject ckpt_13500.state: sha not in ws manifest
+[01:29:43] reject ckpt_13600.state: sha not in ws manifest
+[01:29:43] reject ckpt_13700.state: sha not in ws manifest
+[01:29:44] reject ckpt_13800.state: sha not in ws manifest
+[01:29:44] reject ckpt_13900.state: sha not in ws manifest
+[01:30:02] reject ckpt_13100.state: sha not in ws manifest
+[01:30:02] reject ckpt_13200.state: sha not in ws manifest
+[01:30:02] reject ckpt_13300.state: sha not in ws manifest
+[01:30:03] reject ckpt_13400.state: sha not in ws manifest
+[01:30:03] reject ckpt_13500.state: sha not in ws manifest
+[01:30:03] reject ckpt_13600.state: sha not in ws manifest
+[01:30:04] reject ckpt_13700.state: sha not in ws manifest
+[01:30:04] reject ckpt_13800.state: sha not in ws manifest
+[01:30:04] reject ckpt_13900.state: sha not in ws manifest
+[01:30:12] block: verified resume 13000 -> 18000
+[01:30:12] cfg: steps=18000 total=18000 resume=13000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+[01:30:12] trainer already running - attaching monitor
+[01:32:13] ws  ckpt_14000.state sha OK
+[01:32:14] ws  ckpt_14000.bin sha OK
+[01:39:17] ws  ckpt_14100.state sha OK
+[01:39:17] ws  ckpt_14100.bin sha OK
+[01:46:19] ws  ckpt_14200.state sha OK
+[01:46:19] ws  ckpt_14200.bin sha OK
+[01:52:21] ws  ckpt_14300.state sha OK
+[01:52:22] ws  ckpt_14300.bin sha OK
+[01:59:24] ws  ckpt_14400.state sha OK
+[01:59:24] ws  ckpt_14400.bin sha OK
+[02:06:27] ws  ckpt_14500.state sha OK
+[02:06:27] ws  ckpt_14500.bin sha OK
+[02:11:29] ws  ckpt_14600.state sha OK
+[02:11:29] ws  ckpt_14600.bin sha OK
+[02:17:31] ws  ckpt_14700.state sha OK
+[02:17:31] ws  ckpt_14700.bin sha OK
+[02:24:34] ws  ckpt_14800.state sha OK
+[02:24:34] ws  ckpt_14800.bin sha OK
+[02:31:37] ws  ckpt_14900.state sha OK
+[02:31:37] ws  ckpt_14900.bin sha OK
+[02:38:40] ws  ckpt_15000.state sha OK
+[02:38:40] ws  ckpt_15000.bin sha OK
+[02:44:42] ws  ckpt_15100.state sha OK
+[02:44:43] ws  ckpt_15100.bin sha OK
+[02:51:46] ws  ckpt_15200.state sha OK
+[02:51:46] ws  ckpt_15200.bin sha OK
+[02:57:48] ws  ckpt_15300.state sha OK
+[02:57:48] ws  ckpt_15300.bin sha OK
+[03:03:50] ws  ckpt_15400.state sha OK
+[03:03:51] ws  ckpt_15400.bin sha OK
+[03:08:53] ws  ckpt_15500.state sha OK
+[03:08:53] ws  ckpt_15500.bin sha OK
+[03:14:55] ws  ckpt_15600.state sha OK
+[03:14:55] ws  ckpt_15600.bin sha OK
+[03:20:58] ws  ckpt_15700.state sha OK
+[03:20:58] ws  ckpt_15700.bin sha OK
+[03:27:00] ws  ckpt_15800.state sha OK
+[03:27:00] ws  ckpt_15800.bin sha OK
+[03:33:03] ws  ckpt_15900.state sha OK
+[03:33:03] ws  ckpt_15900.bin sha OK
+[03:39:05] ws  ckpt_16000.state sha OK
+[03:39:06] ws  ckpt_16000.bin sha OK
+[03:45:08] ws  ckpt_16100.state sha OK
+[03:45:08] ws  ckpt_16100.bin sha OK
+[03:50:10] ws  ckpt_16200.state sha OK
+[03:50:10] ws  ckpt_16200.bin sha OK
+[03:56:12] ws  ckpt_16300.state sha OK
+[03:56:13] ws  ckpt_16300.bin sha OK
+[04:02:15] ws  ckpt_16400.state sha OK
+[04:02:15] ws  ckpt_16400.bin sha OK
+[04:08:18] ws  ckpt_16500.state sha OK
+[04:08:18] ws  ckpt_16500.bin sha OK
+[04:14:20] ws  ckpt_16600.state sha OK
+[04:14:21] ws  ckpt_16600.bin sha OK
+[04:20:23] ws  ckpt_16700.state sha OK
+[04:20:23] ws  ckpt_16700.bin sha OK
+[04:26:26] ws  ckpt_16800.state sha OK
+[04:26:26] ws  ckpt_16800.bin sha OK
+[04:31:28] ws  ckpt_16900.state sha OK
+[04:31:28] ws  ckpt_16900.bin sha OK
+[04:37:31] ws  ckpt_17000.state sha OK
+[04:37:31] ws  ckpt_17000.bin sha OK
+[04:43:34] ws  ckpt_17100.state sha OK
+[04:43:34] ws  ckpt_17100.bin sha OK
+[04:49:36] ws  ckpt_17200.state sha OK
+[04:49:37] ws  ckpt_17200.bin sha OK
+[04:55:39] ws  ckpt_17300.state sha OK
+[04:55:39] ws  ckpt_17300.bin sha OK
+[05:01:42] ws  ckpt_17400.state sha OK
+[05:01:42] ws  ckpt_17400.bin sha OK
+[05:07:45] ws  ckpt_17500.state sha OK
+[05:07:45] ws  ckpt_17500.bin sha OK
+[05:12:47] ws  ckpt_17600.state sha OK
+[05:12:47] ws  ckpt_17600.bin sha OK
+[05:18:50] ws  ckpt_17700.state sha OK
+[05:18:50] ws  ckpt_17700.bin sha OK
+[05:39:53] ws  ckpt_17800.state sha OK
+[05:39:53] ws  ckpt_17800.bin sha OK
+[06:11:12] ws  ckpt_17900.state sha OK
+[06:11:12] ws  ckpt_17900.bin sha OK
+[06:32:48] ws  ckpt_18000.state sha OK
+[06:32:48] ws  ckpt_18000.bin sha OK
+[06:35:05] trainer finished: done steps 5000 objective last27 train_s 21960.01 s_per_step 4.3920 tok_per_s 405.7 first_loss 3.1259 last_loss 3.1230 wall_s 22150.36 io_fail 0 rc 0
+[06:35:05] no stop flags - clean block
+RUNNER_V22_DONE 06:35:05
+[12:31:03] block: verified resume 18000 -> 23000
+[12:31:03] cfg: steps=23000 total=23000 resume=18000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=3 
+26177
+[12:31:06] trainer launched (new session)
+[12:38:10] ws  ckpt_18100.state sha OK
+[12:38:10] ws  ckpt_18100.bin sha OK
+[12:44:13] ws  ckpt_18200.state sha OK
+[12:44:13] ws  ckpt_18200.bin sha OK
+[12:51:16] ws  ckpt_18300.state sha OK
+[12:51:17] ws  ckpt_18300.bin sha OK
+[12:58:20] ws  ckpt_18400.state sha OK
+[12:58:20] ws  ckpt_18400.bin sha OK
+[13:04:23] ws  ckpt_18500.state sha OK
+[13:04:24] ws  ckpt_18500.bin sha OK
+[13:11:27] ws  ckpt_18600.state sha OK
+[13:11:27] ws  ckpt_18600.bin sha OK
+[13:18:31] ws  ckpt_18700.state sha OK
+[13:18:31] ws  ckpt_18700.bin sha OK
+[13:25:34] ws  ckpt_18800.state sha OK
+[13:25:34] ws  ckpt_18800.bin sha OK
+[13:32:38] ws  ckpt_18900.state sha OK
+[13:32:38] ws  ckpt_18900.bin sha OK
+[13:38:41] ws  ckpt_19000.state sha OK
+[13:38:41] ws  ckpt_19000.bin sha OK
+[13:44:44] ws  ckpt_19100.state sha OK
+[13:44:44] ws  ckpt_19100.bin sha OK
+[13:51:48] ws  ckpt_19200.state sha OK
+[13:51:48] ws  ckpt_19200.bin sha OK
+[13:58:52] ws  ckpt_19300.state sha OK
+[13:58:52] ws  ckpt_19300.bin sha OK
+[14:06:57] ws  ckpt_19400.state sha OK
+[14:06:58] ws  ckpt_19400.bin sha OK
+[14:14:02] ws  ckpt_19500.state sha OK
+[14:14:02] ws  ckpt_19500.bin sha OK
+[14:21:06] ws  ckpt_19600.state sha OK
+[14:21:06] ws  ckpt_19600.bin sha OK
+[14:27:10] ws  ckpt_19700.state sha OK
+[14:27:10] ws  ckpt_19700.bin sha OK
+[14:33:13] ws  ckpt_19800.state sha OK
+[14:33:13] ws  ckpt_19800.bin sha OK
+[14:40:18] ws  ckpt_19900.state sha OK
+[14:40:18] ws  ckpt_19900.bin sha OK
+[14:48:22] ws  ckpt_20000.state sha OK
+[14:48:23] ws  ckpt_20000.bin sha OK
+[14:56:27] ws  ckpt_20100.state sha OK
+[14:56:27] ws  ckpt_20100.bin sha OK
+[15:02:30] ws  ckpt_20200.state sha OK
+[15:02:31] ws  ckpt_20200.bin sha OK
+[15:08:33] ws  ckpt_20300.state sha OK
+[15:08:34] ws  ckpt_20300.bin sha OK
+[15:14:36] ws  ckpt_20400.state sha OK
+[15:14:37] ws  ckpt_20400.bin sha OK
+[15:20:40] ws  ckpt_20500.state sha OK
+[15:20:40] ws  ckpt_20500.bin sha OK
+[15:26:43] ws  ckpt_20600.state sha OK
+[15:26:43] ws  ckpt_20600.bin sha OK
+[15:32:46] ws  ckpt_20700.state sha OK
+[15:32:46] ws  ckpt_20700.bin sha OK
+[15:38:49] ws  ckpt_20800.state sha OK
+[15:38:49] ws  ckpt_20800.bin sha OK
+[15:43:52] ws  ckpt_20900.state sha OK
+[15:43:52] ws  ckpt_20900.bin sha OK
+[15:49:55] ws  ckpt_21000.state sha OK
+[15:49:56] ws  ckpt_21000.bin sha OK
+[15:55:59] ws  ckpt_21100.state sha OK
+[15:55:59] ws  ckpt_21100.bin sha OK
+[16:02:02] ws  ckpt_21200.state sha OK
+[16:02:02] ws  ckpt_21200.bin sha OK
+[16:08:05] ws  ckpt_21300.state sha OK
+[16:08:06] ws  ckpt_21300.bin sha OK
+[16:14:08] ws  ckpt_21400.state sha OK
+[16:14:09] ws  ckpt_21400.bin sha OK
+[16:20:12] ws  ckpt_21500.state sha OK
+[16:20:12] ws  ckpt_21500.bin sha OK
+[16:25:15] ws  ckpt_21600.state sha OK
+[16:25:15] ws  ckpt_21600.bin sha OK
+[16:31:18] ws  ckpt_21700.state sha OK
+[16:31:19] ws  ckpt_21700.bin sha OK
+[16:37:22] ws  ckpt_21800.state sha OK
+[16:37:22] ws  ckpt_21800.bin sha OK
+[16:43:25] ws  ckpt_21900.state sha OK
+[16:43:26] ws  ckpt_21900.bin sha OK
+[16:49:29] ws  ckpt_22000.state sha OK
+[16:49:29] ws  ckpt_22000.bin sha OK
+[16:55:33] ws  ckpt_22100.state sha OK
+[16:55:33] ws  ckpt_22100.bin sha OK
+[17:01:36] ws  ckpt_22200.state sha OK
+[17:01:36] ws  ckpt_22200.bin sha OK
+[17:07:40] ws  ckpt_22300.state sha OK
+[17:07:40] ws  ckpt_22300.bin sha OK
+[17:12:43] ws  ckpt_22400.state sha OK
+[17:12:43] ws  ckpt_22400.bin sha OK
+[17:18:47] ws  ckpt_22500.state sha OK
+[17:18:47] ws  ckpt_22500.bin sha OK
+[17:24:50] ws  ckpt_22600.state sha OK
+[17:24:51] ws  ckpt_22600.bin sha OK
+[17:30:54] ws  ckpt_22700.state sha OK
+[17:30:54] ws  ckpt_22700.bin sha OK
+[17:36:57] ws  ckpt_22800.state sha OK
+[17:36:58] ws  ckpt_22800.bin sha OK
+[17:43:01] ws  ckpt_22900.state sha OK
+[17:43:01] ws  ckpt_22900.bin sha OK
+[17:49:08] ws  ckpt_23000.state sha OK
+[17:49:08] ws  ckpt_23000.bin sha OK
+[17:49:37] trainer finished: done steps 5000 objective last27 train_s 18834.20 s_per_step 3.7668 tok_per_s 473.1 first_loss 3.0708 last_loss 3.1606 wall_s 19024.21 io_fail 0 rc 0
+[17:49:37] no stop flags - clean block
+RUNNER_V22_DONE 17:49:37
+[18:49:35] block: verified resume 23000 -> 28000
+[18:49:35] cfg: steps=28000 total=28000 resume=23000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 
+46158
+[18:49:38] trainer launched (new session)
+[18:50:44] ABORT: already at/above target (23000 >= 23000)
+[18:54:03] block: verified resume 23000 -> 28000
+[18:54:03] cfg: steps=28000 total=28000 resume=23000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 
+[18:54:03] trainer already running - attaching monitor
+[18:58:02] block: verified resume 23000 -> 28000
+[18:58:02] cfg: steps=28000 total=28000 resume=23000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 
+69341
+[18:58:05] trainer launched (new session)
+[18:59:49] block: verified resume 23000 -> 28000
+[18:59:49] cfg: steps=28000 total=28000 resume=23000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 
+74218
+[18:59:52] trainer launched (new session)
+[19:07:14] ABORT: already at/above target (23000 >= 23000)
+[19:13:04] ws  ckpt_23100.state sha OK
+[19:13:04] ws  ckpt_23100.bin sha OK
+[19:22:55] reject ckpt_23100.state: sha not in ws manifest
+[19:23:41] reject ckpt_23100.state: sha not in ws manifest
+[19:23:48] ABORT: already at/above target (23000 >= 23000)
+[19:26:15] ws  ckpt_23200.state sha OK
+[19:26:16] ws  ckpt_23200.bin sha OK
+[19:37:04] reject ckpt_23100.state: sha not in ws manifest
+[19:37:04] reject ckpt_23200.state: sha not in ws manifest
+[19:37:27] reject ckpt_19200.state: sha not in ws manifest
+[19:37:28] reject ckpt_19300.state: sha not in ws manifest
+[19:37:28] reject ckpt_19400.state: sha not in ws manifest
+[19:37:28] reject ckpt_19500.state: sha not in ws manifest
+[19:37:28] reject ckpt_19600.state: sha not in ws manifest
+[19:37:28] reject ckpt_19700.state: sha not in ws manifest
+[19:37:29] reject ckpt_19800.state: sha not in ws manifest
+[19:37:29] reject ckpt_19900.state: sha not in ws manifest
+[19:37:29] reject ckpt_20000.state: sha not in ws manifest
+[19:37:29] reject ckpt_20100.state: sha not in ws manifest
+[19:37:29] reject ckpt_20200.state: sha not in ws manifest
+[19:37:30] reject ckpt_20300.state: sha not in ws manifest
+[19:37:30] reject ckpt_20400.state: sha not in ws manifest
+[19:37:30] reject ckpt_20500.state: sha not in ws manifest
+[19:37:30] reject ckpt_20600.state: sha not in ws manifest
+[19:37:31] reject ckpt_20700.state: sha not in ws manifest
+[19:37:31] reject ckpt_20800.state: sha not in ws manifest
+[19:37:31] reject ckpt_20900.state: sha not in ws manifest
+[19:37:31] reject ckpt_21000.state: sha not in ws manifest
+[19:37:32] reject ckpt_21100.state: sha not in ws manifest
+[19:37:32] reject ckpt_21200.state: sha not in ws manifest
+[19:37:32] reject ckpt_21300.state: sha not in ws manifest
+[19:37:32] reject ckpt_21400.state: sha not in ws manifest
+[19:37:33] reject ckpt_21500.state: sha not in ws manifest
+[19:37:33] reject ckpt_21600.state: sha not in ws manifest
+[19:37:33] reject ckpt_21700.state: sha not in ws manifest
+[19:37:33] reject ckpt_21800.state: sha not in ws manifest
+[19:37:34] reject ckpt_21900.state: sha not in ws manifest
+[19:37:34] reject ckpt_22000.state: sha not in ws manifest
+[19:37:34] reject ckpt_22100.state: sha not in ws manifest
+[19:37:34] reject ckpt_22200.state: sha not in ws manifest
+[19:37:35] reject ckpt_22300.state: sha not in ws manifest
+[19:37:35] reject ckpt_22400.state: sha not in ws manifest
+[19:37:35] reject ckpt_22500.state: sha not in ws manifest
+[19:37:35] reject ckpt_22600.state: sha not in ws manifest
+[19:37:35] reject ckpt_22700.state: sha not in ws manifest
+[19:37:36] reject ckpt_22800.state: sha not in ws manifest
+[19:37:36] reject ckpt_22900.state: sha not in ws manifest
+[19:37:36] reject ckpt_23000.state: sha not in ws manifest
+[19:37:36] reject ckpt_23100.state: sha not in ws manifest
+[19:37:37] reject ckpt_23200.state: sha not in ws manifest
+[19:37:37] reject ckpt_8000.state: sha not in ws manifest
+[19:37:37] reject ckpt_8010.state: sha not in ws manifest
+[19:37:37] reject ckpt_8011.state: sha not in ws manifest
+[19:37:38] reject ckpt_8100.state: sha not in ws manifest
+[19:37:38] reject ckpt_8200.state: sha not in ws manifest
+[19:37:38] reject ckpt_8300.state: sha not in ws manifest
+[19:37:38] reject ckpt_8400.state: sha not in ws manifest
+[19:37:39] reject ckpt_8500.state: sha not in ws manifest
+[19:37:39] reject ckpt_8511.state: sha not in ws manifest
+[19:37:39] reject ckpt_8600.state: sha not in ws manifest
+[19:37:39] reject ckpt_8700.state: sha not in ws manifest
+[19:37:40] reject ckpt_8800.state: sha not in ws manifest
+[19:37:40] reject ckpt_8900.state: sha not in ws manifest
+[19:37:40] reject ckpt_9000.state: sha not in ws manifest
+[19:37:40] reject ckpt_9100.state: sha not in ws manifest
+[19:37:40] reject ckpt_9200.state: sha not in ws manifest
+[19:37:41] reject ckpt_9300.state: sha not in ws manifest
+[19:37:41] reject ckpt_9400.state: sha not in ws manifest
+[19:37:41] reject ckpt_9500.state: sha not in ws manifest
+[19:37:41] reject ckpt_9600.state: sha not in ws manifest
+[19:37:42] reject ckpt_9700.state: sha not in ws manifest
+[19:37:42] reject ckpt_9800.state: sha not in ws manifest
+[19:37:42] reject ckpt_9900.state: sha not in ws manifest
+[19:37:42] block: verified resume 23000 -> 28000
+[19:37:42] cfg: steps=28000 total=28000 resume=23000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 
+12986
+[19:37:45] trainer launched (new session)
+[19:38:03] trainer finished: <no done line>
+[19:38:03] BAD RC/io_fail - flagging
+[19:38:03] FLAGS PRESENT: STOP_BADRC 
+RUNNER_V22_DONE 19:38:03
+[20:06:59] block: verified resume 23200 -> 28000
+[20:06:59] cfg: steps=28000 total=28000 resume=23200 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 
+28051
+[20:07:02] trainer launched (new session)
+[20:09:54] ABORT: already at/above target (23200 >= 23000)
+[20:12:48] block: verified resume 23200 -> 28000
+[20:12:48] cfg: steps=28000 total=28000 resume=23200 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 
+40525
+[20:12:51] trainer launched (new session)
+[20:23:38] block: verified resume 23200 -> 28000
+[20:23:38] cfg: steps=28000 total=28000 resume=23200 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 
+51615
+[20:23:41] trainer launched (new session)
+[20:26:22] ABORT: already at/above target (23200 >= 23000)
+[20:31:41] block: verified resume 23200 -> 28000
+[20:31:41] cfg: steps=28000 total=28000 resume=23200 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 
+[20:31:41] trainer already running - attaching monitor
+[20:38:47] ws  ckpt_23300.state sha OK
+[20:38:48] ws  ckpt_23300.bin sha OK
+[20:42:04] reject ckpt_23300.state: sha not in ws manifest
+[20:42:50] reject ckpt_23300.state: sha not in ws manifest
+[20:42:56] ABORT: already at/above target (23200 >= 23000)
+[20:50:59] ws  ckpt_23400.state sha OK
+[20:50:59] ws  ckpt_23400.bin sha OK
+[21:04:09] ws  ckpt_23500.state sha OK
+[21:04:09] ws  ckpt_23500.bin sha OK
+[21:16:18] ws  ckpt_23600.state sha OK
+[21:16:18] ws  ckpt_23600.bin sha OK
+[21:30:32] ws  ckpt_23700.state sha OK
+[21:30:33] ws  ckpt_23700.bin sha OK
+[21:42:42] ws  ckpt_23800.state sha OK
+[21:42:42] ws  ckpt_23800.bin sha OK
+[21:54:52] ws  ckpt_23900.state sha OK
+[21:54:52] ws  ckpt_23900.bin sha OK
+[22:08:02] ws  ckpt_24000.state sha OK
+[22:08:03] ws  ckpt_24000.bin sha OK
+[22:20:13] ws  ckpt_24100.state sha OK
+[22:20:13] ws  ckpt_24100.bin sha OK
+[22:33:24] ws  ckpt_24200.state sha OK
+[22:33:24] ws  ckpt_24200.bin sha OK
+[22:46:35] ws  ckpt_24300.state sha OK
+[22:46:35] ws  ckpt_24300.bin sha OK
+[22:58:45] ws  ckpt_24400.state sha OK
+[22:58:46] ws  ckpt_24400.bin sha OK
+[00:54:17] reject ckpt_23300.state: sha not in ws manifest
+[00:54:18] reject ckpt_23400.state: sha not in ws manifest
+[00:54:18] reject ckpt_23500.state: sha not in ws manifest
+[00:54:18] reject ckpt_23600.state: sha not in ws manifest
+[00:54:18] reject ckpt_23700.state: sha not in ws manifest
+[00:54:18] reject ckpt_23800.state: sha not in ws manifest
+[00:54:19] reject ckpt_23900.state: sha not in ws manifest
+[00:54:19] reject ckpt_24000.state: sha not in ws manifest
+[00:54:19] reject ckpt_24100.state: sha not in ws manifest
+[00:54:19] reject ckpt_24200.state: sha not in ws manifest
+[00:54:20] reject ckpt_24300.state: sha not in ws manifest
+[00:54:20] reject ckpt_24400.state: sha not in ws manifest
+[00:54:25] block: verified resume 23200 -> 28000
+[00:54:25] cfg: steps=28000 total=28000 resume=23200 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 
+30242
+[00:54:28] TRAINER_LAUNCH_FAILED
+[01:09:54] reject ckpt_23300.state: sha not in ws manifest
+[01:09:55] reject ckpt_23400.state: sha not in ws manifest
+[01:09:55] reject ckpt_23500.state: sha not in ws manifest
+[01:09:55] reject ckpt_23600.state: sha not in ws manifest
+[01:09:55] reject ckpt_23700.state: sha not in ws manifest
+[01:09:55] reject ckpt_23800.state: sha not in ws manifest
+[01:09:56] reject ckpt_23900.state: sha not in ws manifest
+[01:09:56] reject ckpt_24000.state: sha not in ws manifest
+[01:09:56] reject ckpt_24100.state: sha not in ws manifest
+[01:09:56] reject ckpt_24200.state: sha not in ws manifest
+[01:09:56] reject ckpt_24300.state: sha not in ws manifest
+[01:09:57] reject ckpt_24400.state: sha not in ws manifest
+[22:25:20] block: verified resume 24400 -> 28000
+[22:25:20] cfg: steps=28000 total=28000 resume=24400 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 
+PAUSE active (/tmp/hslm/PAUSE) - launch aborted
+[22:25:23] TRAINER_LAUNCH_FAILED
+[22:25:52] PAUSE active (/tmp/hslm/PAUSE) - not starting training
+[22:26:11] PAUSE active (/tmp/hslm/PAUSE) - not starting training
+[22:36:15] reject ckpt_24100.state: sha not in ws manifest
+[22:36:15] reject ckpt_24200.state: sha not in ws manifest
+[22:36:16] reject ckpt_24300.state: sha not in ws manifest
+[22:36:16] reject ckpt_24400.state: sha not in ws manifest
+[22:36:21] block: verified resume 24000 -> 28000
+[22:36:21] cfg: steps=28000 total=28000 resume=24000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 
+37601
+[22:37:01] reject ckpt_24100.state: sha not in ws manifest
+[22:37:02] reject ckpt_24200.state: sha not in ws manifest
+[22:37:02] reject ckpt_24300.state: sha not in ws manifest
+[22:37:02] reject ckpt_24400.state: sha not in ws manifest
+[22:37:07] block: verified resume 24000 -> 28000
+[22:37:07] cfg: steps=28000 total=28000 resume=24000 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 
+[22:37:07] trainer already running - attaching monitor
+[22:37:08] ws  ckpt_24000.state sha OK
+[22:37:08] ws  ckpt_24000.bin sha OK
+[22:49:09] ws  ckpt_24100.state sha OK
+[22:49:09] ws  ckpt_24100.bin sha OK
+[23:01:11] ws  ckpt_24200.state sha OK
+[23:01:11] ws  ckpt_24200.bin sha OK
+[23:13:13] ws  ckpt_24300.state sha OK
+[23:13:13] ws  ckpt_24300.bin sha OK
+[23:27:16] ws  ckpt_24400.state sha OK
+[23:27:16] ws  ckpt_24400.bin sha OK
+[23:39:17] ws  ckpt_24500.state sha OK
+[23:39:18] ws  ckpt_24500.bin sha OK
+[23:51:19] ws  ckpt_24600.state sha OK
+[23:51:19] ws  ckpt_24600.bin sha OK
+[00:03:21] ws  ckpt_24700.state sha OK
+[00:03:21] ws  ckpt_24700.bin sha OK
+[00:15:23] ws  ckpt_24800.state sha OK
+[00:15:23] ws  ckpt_24800.bin sha OK
+[00:30:26] ws  ckpt_24900.state sha OK
+[00:30:26] ws  ckpt_24900.bin sha OK
+[00:43:29] ws  ckpt_25000.state sha OK
+[00:43:29] ws  ckpt_25000.bin sha OK
+[01:02:34] ws  ckpt_25100.state sha OK
+[01:02:35] ws  ckpt_25100.bin sha OK
+[01:15:38] ws  ckpt_25200.state sha OK
+[01:15:38] ws  ckpt_25200.bin sha OK
+[01:29:40] ws  ckpt_25300.state sha OK
+[01:29:41] ws  ckpt_25300.bin sha OK
+[01:41:43] ws  ckpt_25400.state sha OK
+[01:41:43] ws  ckpt_25400.bin sha OK
+[01:56:40] reject ckpt_24100.state: sha not in ws manifest
+[01:56:40] reject ckpt_24200.state: sha not in ws manifest
+[01:56:41] reject ckpt_24300.state: sha not in ws manifest
+[01:56:41] reject ckpt_24400.state: sha not in ws manifest
+[01:56:41] reject ckpt_24500.state: sha not in ws manifest
+[01:56:41] reject ckpt_24600.state: sha not in ws manifest
+[01:56:41] reject ckpt_24700.state: sha not in ws manifest
+[01:56:42] reject ckpt_24800.state: sha not in ws manifest
+[01:56:42] reject ckpt_24900.state: sha not in ws manifest
+[01:56:42] reject ckpt_25000.state: sha not in ws manifest
+[01:56:42] reject ckpt_25100.state: sha not in ws manifest
+[01:56:42] reject ckpt_25200.state: sha not in ws manifest
+[01:56:43] reject ckpt_25300.state: sha not in ws manifest
+[01:56:47] block: verified resume 25400 -> 28000
+[01:56:47] cfg: steps=28000 total=28000 resume=25400 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 synth=0 
+5706
+[01:56:51] TRAINER_LAUNCH_FAILED
+[02:02:18] reject ckpt_24100.state: sha not in ws manifest
+[02:02:19] reject ckpt_24200.state: sha not in ws manifest
+[02:02:19] reject ckpt_24300.state: sha not in ws manifest
+[02:02:19] reject ckpt_24400.state: sha not in ws manifest
+[02:02:19] reject ckpt_24500.state: sha not in ws manifest
+[02:02:19] reject ckpt_24600.state: sha not in ws manifest
+[02:02:20] reject ckpt_24700.state: sha not in ws manifest
+[02:02:20] reject ckpt_24800.state: sha not in ws manifest
+[02:02:20] reject ckpt_24900.state: sha not in ws manifest
+[02:02:20] reject ckpt_25000.state: sha not in ws manifest
+[02:02:20] reject ckpt_25100.state: sha not in ws manifest
+[02:02:21] reject ckpt_25200.state: sha not in ws manifest
+[02:02:21] reject ckpt_25300.state: sha not in ws manifest
+[02:02:26] block: verified resume 25400 -> 28000
+[02:02:26] cfg: steps=28000 total=28000 resume=25400 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 synth=0 
+9935
+[02:02:29] TRAINER_LAUNCH_FAILED
+[02:04:53] reject ckpt_24100.state: sha not in ws manifest
+[02:04:53] reject ckpt_24200.state: sha not in ws manifest
+[02:04:53] reject ckpt_24300.state: sha not in ws manifest
+[02:04:53] reject ckpt_24400.state: sha not in ws manifest
+[02:04:54] reject ckpt_24500.state: sha not in ws manifest
+[02:04:54] reject ckpt_24600.state: sha not in ws manifest
+[02:04:54] reject ckpt_24700.state: sha not in ws manifest
+[02:04:54] reject ckpt_24800.state: sha not in ws manifest
+[02:04:54] reject ckpt_24900.state: sha not in ws manifest
+[02:04:55] reject ckpt_25000.state: sha not in ws manifest
+[02:04:55] reject ckpt_25100.state: sha not in ws manifest
+[02:04:55] reject ckpt_25200.state: sha not in ws manifest
+[02:04:55] reject ckpt_25300.state: sha not in ws manifest
+[02:05:00] block: verified resume 25400 -> 28000
+[02:05:00] cfg: steps=28000 total=28000 resume=25400 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 synth=0 
+13183
+[02:05:03] TRAINER_LAUNCH_FAILED
+[02:15:12] reject ckpt_24100.state: sha not in ws manifest
+[02:15:12] reject ckpt_24200.state: sha not in ws manifest
+[02:15:12] reject ckpt_24300.state: sha not in ws manifest
+[02:15:12] reject ckpt_24400.state: sha not in ws manifest
+[02:15:12] reject ckpt_24500.state: sha not in ws manifest
+[02:15:13] reject ckpt_24600.state: sha not in ws manifest
+[02:15:13] reject ckpt_24700.state: sha not in ws manifest
+[02:15:13] reject ckpt_24800.state: sha not in ws manifest
+[02:15:13] reject ckpt_24900.state: sha not in ws manifest
+[02:15:13] reject ckpt_25000.state: sha not in ws manifest
+[02:15:14] reject ckpt_25100.state: sha not in ws manifest
+[02:15:14] reject ckpt_25200.state: sha not in ws manifest
+[02:15:14] reject ckpt_25300.state: sha not in ws manifest
+[02:15:19] block: verified resume 25400 -> 28000
+[02:15:19] cfg: steps=28000 total=28000 resume=25400 seed=1729 eval_windows=243 eval_every=250 ckpt_every=100 profile=1 speed=2 synth=0 
+18752
+[02:15:22] trainer launched (new session)
+[02:15:23] ws  ckpt_25400.state sha OK
+[02:15:23] ws  ckpt_25400.bin sha OK

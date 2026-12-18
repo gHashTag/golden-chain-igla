@@ -33,3 +33,6 @@
 [06:38:57] trainer exited; manifests written (ws + ext)
 done steps 111 objective last27 train_s 875.63 s_per_step 7.8885 tok_per_s 225.9 first_loss 3.1176 last_loss 3.2727 wall_s 915.85 io_fail 0 rc 0
 RUNNER_V2_DONE 06:38:57
+2026-12-17T14:07:08Z PAUSE active - launch aborted
+2026-12-17T14:07:08Z PAUSE active - launch aborted
+2026-12-17T14:07:08Z PAUSE active - launch aborted

@@ -1,2 +1,54 @@
-train_hslm: train_tokens 8557893 valid_tokens 7689354 nparam 2130138 batch 66 steps 18000 total 18000 warmup 2000 seed 1729 speed 3 loss_positions 27 from_step 13000
-step 13000 objective last27 train_loss - train_ppl - avg_loss - valid_loss 3.1987 valid_ppl 24.50 valid_full_loss 3.1105 valid_full_ppl 22.43 tok_per_s - s_per_step - lr 0.00000000 gnorm 0.0000
+train_hslm: train_tokens 8557893 valid_tokens 7689354 nparam 2130138 batch 66 steps 28000 total 28000 warmup 2000 seed 1729 speed 2 loss_positions 27 from_step 25400
+step 25400 objective last27 train_loss - train_ppl - avg_loss - valid_loss 3.1554 valid_ppl 23.46 valid_full_loss 3.0231 valid_full_ppl 20.55 tok_per_s - s_per_step - lr 0.00000000 gnorm 0.0000
+step 25500 objective last27 train_loss_last27 3.0489 train_ppl_last27 21.09 avg_loss_last27 3.0919 valid_loss 3.1130 valid_ppl 22.49 valid_full_loss 3.0183 valid_full_ppl 20.46 tok_per_s 234.6 s_per_step 7.5945 lr 0.00002363 gnorm 0.3876
+checkpoint 25500 written and read back byte-equal: /tmp/hslm/ckpt_25500.bin (4971796 bytes) + .state
+checkpoint 25600 written and read back byte-equal: /tmp/hslm/ckpt_25600.bin (4971796 bytes) + .state
+checkpoint 25700 written and read back byte-equal: /tmp/hslm/ckpt_25700.bin (4971796 bytes) + .state
+step 25750 objective last27 train_loss_last27 3.0269 train_ppl_last27 20.63 avg_loss_last27 3.0948 valid_loss 3.1324 valid_ppl 22.93 valid_full_loss 3.0100 valid_full_ppl 20.29 tok_per_s 230.9 s_per_step 7.7166 lr 0.00001936 gnorm 0.3886
+checkpoint 25800 written and read back byte-equal: /tmp/hslm/ckpt_25800.bin (4971796 bytes) + .state
+checkpoint 25900 written and read back byte-equal: /tmp/hslm/ckpt_25900.bin (4971796 bytes) + .state
+step 26000 objective last27 train_loss_last27 3.1591 train_ppl_last27 23.55 avg_loss_last27 3.0976 valid_loss 3.1154 valid_ppl 22.54 valid_full_loss 3.0080 valid_full_ppl 20.25 tok_per_s 233.2 s_per_step 7.6420 lr 0.00001553 gnorm 0.3681
+checkpoint 26000 written and read back byte-equal: /tmp/hslm/ckpt_26000.bin (4971796 bytes) + .state
+checkpoint 26100 written and read back byte-equal: /tmp/hslm/ckpt_26100.bin (4971796 bytes) + .state
+checkpoint 26200 written and read back byte-equal: /tmp/hslm/ckpt_26200.bin (4971796 bytes) + .state
+step 26250 objective last27 train_loss_last27 2.9932 train_ppl_last27 19.95 avg_loss_last27 3.0859 valid_loss 3.1337 valid_ppl 22.96 valid_full_loss 3.0074 valid_full_ppl 20.24 tok_per_s 231.0 s_per_step 7.7130 lr 0.00001214 gnorm 0.3634
+checkpoint 26300 written and read back byte-equal: /tmp/hslm/ckpt_26300.bin (4971796 bytes) + .state
+checkpoint 26400 written and read back byte-equal: /tmp/hslm/ckpt_26400.bin (4971796 bytes) + .state
+step 26500 objective last27 train_loss_last27 3.1380 train_ppl_last27 23.06 avg_loss_last27 3.0950 valid_loss 3.0900 valid_ppl 21.98 valid_full_loss 3.0057 valid_full_ppl 20.20 tok_per_s 260.6 s_per_step 6.8393 lr 0.00000919 gnorm 0.3784
+checkpoint 26500 written and read back byte-equal: /tmp/hslm/ckpt_26500.bin (4971796 bytes) + .state
+checkpoint 26600 written and read back byte-equal: /tmp/hslm/ckpt_26600.bin (4971796 bytes) + .state
+checkpoint 26700 written and read back byte-equal: /tmp/hslm/ckpt_26700.bin (4971796 bytes) + .state
+step 26750 objective last27 train_loss_last27 3.0728 train_ppl_last27 21.60 avg_loss_last27 3.0893 valid_loss 3.0981 valid_ppl 22.16 valid_full_loss 3.0069 valid_full_ppl 20.23 tok_per_s 259.1 s_per_step 6.8781 lr 0.00000670 gnorm 0.3575
+checkpoint 26800 written and read back byte-equal: /tmp/hslm/ckpt_26800.bin (4971796 bytes) + .state
+checkpoint 26900 written and read back byte-equal: /tmp/hslm/ckpt_26900.bin (4971796 bytes) + .state
+step 27000 objective last27 train_loss_last27 3.0758 train_ppl_last27 21.67 avg_loss_last27 3.0794 valid_loss 3.1093 valid_ppl 22.41 valid_full_loss 3.0029 valid_full_ppl 20.14 tok_per_s 299.8 s_per_step 5.9449 lr 0.00000465 gnorm 0.3877
+checkpoint 27000 written and read back byte-equal: /tmp/hslm/ckpt_27000.bin (4971796 bytes) + .state
+checkpoint 27100 written and read back byte-equal: /tmp/hslm/ckpt_27100.bin (4971796 bytes) + .state
+checkpoint 27200 written and read back byte-equal: /tmp/hslm/ckpt_27200.bin (4971796 bytes) + .state
+step 27250 objective last27 train_loss_last27 3.0465 train_ppl_last27 21.04 avg_loss_last27 3.0810 valid_loss 3.1084 valid_ppl 22.39 valid_full_loss 3.0025 valid_full_ppl 20.14 tok_per_s 299.7 s_per_step 5.9453 lr 0.00000306 gnorm 0.3368
+checkpoint 27300 written and read back byte-equal: /tmp/hslm/ckpt_27300.bin (4971796 bytes) + .state
+checkpoint 27400 written and read back byte-equal: /tmp/hslm/ckpt_27400.bin (4971796 bytes) + .state
+step 27500 objective last27 train_loss_last27 3.0899 train_ppl_last27 21.98 avg_loss_last27 3.0830 valid_loss 3.0988 valid_ppl 22.17 valid_full_loss 2.9990 valid_full_ppl 20.07 tok_per_s 160.9 s_per_step 11.0767 lr 0.00000191 gnorm 0.3565
+checkpoint 27500 written and read back byte-equal: /tmp/hslm/ckpt_27500.bin (4971796 bytes) + .state
+checkpoint 27600 written and read back byte-equal: /tmp/hslm/ckpt_27600.bin (4971796 bytes) + .state
+checkpoint 27700 written and read back byte-equal: /tmp/hslm/ckpt_27700.bin (4971796 bytes) + .state
+step 27750 objective last27 train_loss_last27 3.1421 train_ppl_last27 23.15 avg_loss_last27 3.0872 valid_loss 3.0943 valid_ppl 22.07 valid_full_loss 2.9997 valid_full_ppl 20.08 tok_per_s 47.0 s_per_step 37.9299 lr 0.00000123 gnorm 0.3602
+checkpoint 27800 written and read back byte-equal: /tmp/hslm/ckpt_27800.bin (4971796 bytes) + .state
+checkpoint 27900 written and read back byte-equal: /tmp/hslm/ckpt_27900.bin (4971796 bytes) + .state
+step 28000 objective last27 train_loss_last27 3.0204 train_ppl_last27 20.50 avg_loss_last27 3.0765 valid_loss 3.0885 valid_ppl 21.94 valid_full_loss 2.9997 valid_full_ppl 20.08 tok_per_s 106.7 s_per_step 16.7040 lr 0.00000100 gnorm 0.3687
+checkpoint 28000 written and read back byte-equal: /tmp/hslm/ckpt_28000.bin (4971796 bytes) + .state
+done steps 2600 objective last27 train_s 29356.90 s_per_step 11.2911 tok_per_s 157.8 first_loss 3.1147 last_loss 3.0204 wall_s 29484.61 io_fail 0 rc 0
+profile part fwd_matmul ns 5509926056000 marks 88030800
+profile part attn_fwd_core ns 85600440000 marks 13899600
+profile part fwd_other ns 1786288884000 marks 78764400
+profile part bwd_matmul_t ns 6210645555000 marks 88030800
+profile part bwd_outer ns 14054088744000 marks 88030800
+profile part attn_bwd_core ns 147779193000 marks 13899600
+profile part bwd_other ns 1069212511000 marks 166795200
+profile part loss ns 46727823000 marks 4633200
+profile part zero_grad ns 443281000 marks 2600
+profile part gather_clip ns 393313968000 marks 174200
+profile part lamb ns 17901215000 marks 2600
+profile part requantize ns 34874774000 marks 2600
+profile part step_other ns 59696000 marks 174200
+profile steps 2600 total_ns 29356862140000 marks 542440600 ps_per_read 22052
