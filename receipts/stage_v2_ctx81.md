@@ -86,3 +86,16 @@ v1 eval binary reproduces `last_loss 3.0885 full_loss 2.9997` bit-exactly.
   `~/.hermes/cache/scratch/t27-linux-build-check-space`.
 - Publishing v2 weights: held until the TinyStories/CDLA license question is
   resolved (same as v1).
+
+## Addendum: 3.1104 base correction (2026-12-19)
+
+- The  baseline cited in lines 14, 16-17, and 63-67 of this receipt was measured at step 28000 with 81 windows (), not at step 31000 with 243 windows.
+- The correct 31000/243 baselines are: v2's own b27 = 3.1009 (confirmed identical between patched and unpatched binaries), and control (v1 ctx-27 at 31000) b27 = 3.0492.
+- usage: tri status | stage | block | watch [sec] | health | tail [N] | flags should be set to 3.1009 (v2's fair short baseline) or 3.0492 (control baseline) for comparison, not 3.1104.
+- Verdict NO-GO for four-day run at this budget (3000 steps, lr=1e-4) stands, with gap +0.1281 vs v2's b27 and +0.1798 vs control, both 95% CIs excluding 0.
+
+## Addendum: 3.1104 base correction (2026-12-19)
+- The `b27_loss 3.1104` baseline cited in lines 14, 16-17, and 63-67 of this receipt was measured at step 28000 with 81 windows (`eval_28000.txt`), not at step 31000 with 243 windows.
+- The correct 31000/243 baselines are: v2's own b27 = 3.1009 (confirmed identical between patched and unpatched binaries), and control (v1 ctx-27 at 31000) b27 = 3.0492.
+- `tri V2BASE` should be set to 3.1009 (v2's fair short baseline) or 3.0492 (control baseline) for comparison, not 3.1104.
+- Verdict NO-GO for four-day run at this budget (3000 steps, lr=1e-4) stands, with gap +0.1281 vs v2's b27 and +0.1798 vs control, both 95% CIs excluding 0.
