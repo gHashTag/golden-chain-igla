@@ -57,6 +57,26 @@ v1 eval binary reproduces `last_loss 3.0885 full_loss 2.9997` bit-exactly.
   (`~/t27-tools/zig-aarch64-macos-0.16.0/zig`, sha e6cd688d…, permanent path
   after the /tmp wipe took the old install).
 
+## STAGE FINAL (2026-12-19 13:05 +07) — 31000/31000 done, rc 0
+
+- valid_loss 3.1972, valid_full_loss 3.1672 (last81); wall ≈ 8.4 h at constant lr 1e-4.
+- FAIR TEST on ckpt_31000 (243 windows, same targets as b27): mean pos 27–80 =
+  **3.2290** vs b27_loss 3.1104 → **LOSE by +0.1186** (was +0.2102 at 30000,
+  ~6.2–6.5 pre-fine-tune). Still falling: −0.0916 over the last 1000 steps;
+  the linear crossing estimate (~1300 steps) is an upper bound of optimism —
+  the decision goes by the CONTROL run, not the extrapolation (owner caveat).
+- Native guard: mean pos 0–26 = 3.0436 — no regression vs the pre-fine-tune
+  native slice (~3.05); the fine-tune did not hurt the v1 window.
+- Control run (v1 model, ctx 27, same 3000 steps, same lr 1e-4, same data/
+  seed): LIVE as train_hslm_c27 (spec fork with the lr_micro key only; v1
+  frozen file untouched), log /tmp/hslm/control.log. When it lands, the
+  aligned comparison = eval_v2 baseline27 mode against the control's final
+  checkpoint (same targets, extra-training-only effect), plus bootstrap
+  intervals over the 243 windows before any verdict.
+- ckpt_31000 .state/.bin copied to ~/hslm-keep and Fornex:~/hslm-keep
+  (Fornex: 12 cores, 62 GB RAM, Ubuntu 24.04, 270 GB free — viable transfer
+  target; transfer AFTER the go/no-go, per systemd + permanent dirs, no secrets).
+
 ## Not done / open
 
 - The stage curve vs `b27_loss 3.1104` — the go/no-go for the ~4.3-day full run.
