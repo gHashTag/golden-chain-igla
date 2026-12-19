@@ -67,12 +67,11 @@ these numbers measure next-token fit inside one window only.
   when the bug was live) and the same seed reproduces the same ids (hash b026324c6904b2a9).
 - Generation quality over 60 sampled stories: out-of-vocab ids 0,
   repetition-heavy stories 0%, distinct-2 0.942, stories ending in EOS 33%.
-- Prompt-level conditioning is NOT confirmed: over 50 name prompts and 50
-  name-swapped controls, the continuation used the given name or the matching pronoun
-  34% of the time on the real prompts and 34% on the controls -- no
-  advantage from the prompt itself. The harness now feeds the prompt as live context
-  (that part is fixed and proven), but this 2M-parameter model does not resolve the
-  reference at that resolution.
+- Prompt-level conditioning is NOT MEASURED: the old metric counted the matching pronoun
+  ("she"/"he") as a hit, so 17/50 test and 17/50 control (34%/34%) reflect common words,
+  not prompt sensitivity. Name-only hits: 0/50 in both groups. The harness feeds the prompt
+  as live context (fixed and proven), but whether the model resolves the reference is
+  unmeasured: the correct test (name-only hits, n≥200, no pronoun counting) has not been run.
 
 ## Data and weights
 
