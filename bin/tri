@@ -1,25 +1,38 @@
 #!/bin/bash
-# tri — status/watch for the IGLA-HSLM continuation run (read-only, no interference)
-# Improvements: one-line SUMMARY (hierarchy), SLOW-vs-baseline detection (the old
-# "flags:none" missed a 29x slowdown), trainer check for BOTH exact names
-# (train_hslm / train_hslm_v2) so v2 isn't a false negative, labelled "–"/blank,
-# and a timestamped/watch interval/Ctrl-C clean `watch`.
-# 2026-12-16 fix: live step from the NEWEST checkpoint (not only the eval-cadence
-# "^step N objective" line, which left the bar pinned at the restored baseline);
-# total from the RUNNER's actual cfg (latest "cfg: steps=N") > block.env TARGET >
-# train.cfg > TLOG (not the stale gate-eval train.cfg); eta shows "–" when s/step
-# is unknown instead of falsely "done"; metrics line labelled with its objective step.
-W=/Users/playra/golden-chain-igla-task
+# tri — status/watch for the IGLA-HSLM runs (read-only, no interference)
+# 2026-12-19: v2 stage support. Auto-detects the active run:
+#   stage = v2 fine-tune (train_hslm_v2, /tmp/hslm2/stage.log, ckpt/500, resume 28000→31000)
+#   block = the v1 continuation run (run_phase3, /tmp/hslm, ckpt/100, 25400→28000, done)
+# The stage view carries the FAIR baseline (b27_loss 3.1104 = v1 sliding-27 on the
+# same targets, owner 2026-12-19): the win test is the mean of pos_loss[27..80]
+# from the newest eval receipt, never mixed with valid_loss (different metrics).
+# lr is shown in SUMMARY (after the 2026-12-19 lr_milli→0.1 divergence incident).
+# `tri stage` / `tri block` force a view; `status`/`watch` auto-detect.
+# Earlier history: SUMMARY hierarchy, SLOW-vs-baseline detection, dual trainer
+# names, live step from the newest checkpoint, eta "–" when speed unknown.
+W=${W:-$HOME/golden-chain-igla-task}
+# v1 block paths
 LOG="$W/receipts/run_phase3.log"
 RUNNERLOG="$W/receipts/runner_v22.log"
 CFG=/tmp/hslm/train.cfg
 BLOCKENV=/tmp/hslm/block.env
 FLAGS="$W/receipts/flags"
 OUT="$W/checkpoints/resume-2026-12-14"
+# v2 stage paths
+V2LOG=/tmp/hslm2/stage.log
+V2CFG=/tmp/hslm2/train.cfg
+V2CK=/tmp/hslm2
+V2KEEP=$HOME/hslm-keep
+V2MONNAME=hslmv2
+V2BASE=${V2BASE:-3.0492}   # b27_loss: control baseline (v1 ctx-27 at 31000/243) — basis of NO-GO verdict; V2BASE env-overridable.
+# Two correct pairs for comparison (per CONTEXT_SUMMARY_UPDATED.md, 2026-12-19):
+#   (pos27+ mean 3.2290, b27 3.0492) — control (v1 ctx-27 at 31000) -> default V2BASE=3.0492, NO-GO gap +0.1798
+#   (pos27+ mean 3.2290, b27 3.1009) — v2's own short baseline -> run with V2BASE=3.1009, gap +0.1281
+# The old 3.1104 was from step 28000/81 windows and is NOT correct for 31000/243.
 
 # tuning (env-overridable)
-BASELINE_SPS=${BASELINE_SPS:-4.65}   # known-good s/step baseline for this block
-SLOW_FACTOR=${SLOW_FACTOR:-2.0}      # warn when s/step > baseline * factor
+BASELINE_SPS=${BASELINE_SPS:-4.65}   # v1 block s/step baseline
+SLOW_FACTOR=${SLOW_FACTOR:-2.0}
 
 if [ -t 1 ]; then
   C0=$'\033[0m'; CB=$'\033[1m'; CC=$'\033[36m'; CG=$'\033[32m'; CY=$'\033[33m'; CR=$'\033[31m'; CD=$'\033[2m'
@@ -54,44 +67,148 @@ eta(){ # eta remaining steps * s_per_step; "–" when speed unknown, "done" only
     if (h>0) printf "%dh %dm left", h, mm; else printf "%dm left", mm }'
 }
 
-tri_status(){
-  local step total from tl vl tps sps el trn mon flags ck_tmp ck_ws synced eta_s ratio slow spv spt trn_name obj_step ck_step
+objval(){ # objval LOG KEY [LAST] -> value of KEY on the last (or LASTth-last) objective line
+  awk -v k="$2" -v n="${3:-1}" '
+    /^step [0-9]+ objective/{ c[$1]++; line[$1]=$0; order[++m]=$1 }
+    END{ if(m<=0) exit
+      st=(n>m? order[1] : order[m-n+1])
+      NF2=split(line[st],A," ")
+      for(i=1;i<NF2;i++) if(A[i]==k){ print A[i+1]; exit } }' "$1" 2>/dev/null
+}
 
-  # current step: newest checkpoint (live, every 100) beats the last objective line (eval cadence)
+spark_of(){ # spark_of LOG KEY COUNT -> sparkline over the last COUNT objective lines
+  awk -v k="$2" -v n="${3:-12}" '
+    /^step [0-9]+ objective/{ for(i=1;i<NF;i++) if($i==k) v[++m]=$(i+1) }
+    END{ s=m-n+1; if(s<1)s=1; for(i=s;i<=m;i++) print v[i] }' "$1" 2>/dev/null | spark
+}
+
+# ---------------------------------------------------------------- v2 stage --
+stage_status(){
+  local step total from tl vl tps sps lr trn mon flags ck_tmp ck_keep synced eta_s el win gap wmark estep spv spt
+
+  obj_step=$(grep -E "^step [0-9]+ objective" "$V2LOG" 2>/dev/null | tail -1 | awk '{print $2}')
+  ck_step=$(ls "$V2CK"/ckpt_* 2>/dev/null | sed -E 's/.*ckpt_([0-9]+)\..*/\1/' | sort -n | tail -1)
+  step=${obj_step:-0}
+  if [ -n "${ck_step:-}" ] && { [ -z "${obj_step:-}" ] || [ "$ck_step" -gt "$obj_step" ] 2>/dev/null; }; then step=$ck_step; fi
+  [ -z "$step" ] && step=0
+
+  total=$(grep -m1 -oE "^steps=[0-9]+" "$V2CFG" 2>/dev/null | cut -d= -f2)
+  [ -z "$total" ] && total=$(grep -oE "steps [0-9]+ total [0-9]+" "$V2LOG" 2>/dev/null | tail -1 | awk '{print $4}')
+  from=$(grep -m1 -oE "^resume=[0-9]+" "$V2CFG" 2>/dev/null | cut -d= -f2)
+  [ -z "$from" ] && from=$(grep -oE "from_step [0-9]+" "$V2LOG" 2>/dev/null | tail -1 | awk '{print $2}')
+  [ -z "$total" ] && total=0
+
+  tl=$(objval "$V2LOG" train_loss_last81)
+  vl=$(objval "$V2LOG" valid_loss)
+  tps=$(objval "$V2LOG" tok_per_s)
+  sps=$(objval "$V2LOG" s_per_step)
+  lr=$(objval "$V2LOG" lr)
+  spv=$(spark_of "$V2LOG" valid_loss 12)
+  spt=$(spark_of "$V2LOG" train_loss_last81 12)
+
+  if pgrep -x train_hslm_v2 >/dev/null; then
+    trn="${CG}up${C0} (train_hslm_v2)"
+    el=$(ps -o etime= -p "$(pgrep -x train_hslm_v2 | head -1)" | tr -d ' ')
+  else
+    trn="${CR}done${C0} (stage)"; el="– (not running)"
+  fi
+  # the CONTROL run (v1 ctx-27, train_hslm_c27) — the stage view must not call
+  # itself "done" while it is live (owner 2026-12-19: "100% что за бред")
+  ctl="down"; cstep=""; cvl=""; csps=""; ceta="–"
+  if pgrep -x train_hslm_c27 >/dev/null; then
+    ctl="${CG}up${C0} (train_hslm_c27)"
+    clog=/tmp/hslm/control.log
+    cstep=$(grep -E "^step [0-9]+ objective" "$clog" 2>/dev/null | tail -1 | awk '{print $2}')
+    cvl=$(objval "$clog" valid_loss)
+    csps=$(objval "$clog" s_per_step)
+    ceta=$(eta $(( ${total:-31000} - ${cstep:-0} )) "${csps:-0}")
+  fi
+  if screen -ls 2>/dev/null | grep -q "[.]$V2MONNAME"; then
+    mon="${CG}up${C0} (screen $V2MONNAME)"
+  else
+    mon="${CY}down${C0}"
+  fi
+  flags=""
+  for pf in /tmp/hslm2/PAUSE /tmp/hslm/PAUSE "$W/state/PAUSE"; do
+    [ -f "$pf" ] && flags="$flags $(basename "$(dirname "$pf")")/PAUSE"
+  done
+  [ -z "$flags" ] && flags="${CG}none${C0}"
+
+  ck_tmp=$(ls "$V2CK"/ckpt_* 2>/dev/null | wc -l | tr -d ' ')
+  ck_keep=$(ls "$V2KEEP"/ckpt_*.state "$V2KEEP"/ckpt_*.bin 2>/dev/null | wc -l | tr -d ' ')
+  synced=$(ls -t "$V2KEEP"/ckpt_* 2>/dev/null | head -1 | xargs -n1 basename 2>/dev/null)
+  eta_s=$(eta $(( ${total:-0} - ${step:-0} )) "${sps:-0}")
+
+  # the FAIR win test: mean pos_loss[27..80] of the newest eval receipt vs V2BASE
+  # STALE warning when the receipt lags the live step by > 250 (one eval cadence)
+  win=""; gap=""; wmark=""; estep=""; stale=""
+  latest_eval=$(ls -t /tmp/hslm2/eval_*.txt 2>/dev/null | head -1)
+  if [ -n "$latest_eval" ]; then
+    estep=$(basename "$latest_eval" | sed -E 's/eval_([0-9]+)\.txt/\1/')
+    win=$(awk '{for(i=1;i<NF;i++) if($i=="pos_loss"){ s=0;n=0
+      for(j=i+28;j<=i+81 && j<=NF;j++){ s+=$j; n++ }
+      if(n>0) printf "%.4f", s/n; exit }}' "$latest_eval")
+    if [ -n "$win" ]; then
+      gap=$(awk -v a="$win" -v b="$V2BASE" 'BEGIN{printf "%+.4f", a-b}')
+      if awk -v a="$win" -v b="$V2BASE" 'BEGIN{exit !(a<b)}'; then wmark="${CG}WIN${C0}"; else wmark="${CY}LOSE${C0}"; fi
+      if [ "${step:-0}" -gt $(( ${estep:-0} + 250 )) ] 2>/dev/null; then
+        stale=" ${CR}STALE (+$(( step - estep )) steps)${C0}"
+      fi
+    fi
+  fi
+
+  printf '  %sSUMMARY:%s trainer=%s  monitor=%s  step=%s/%s  s/step=%s  lr=%s  ETA=%s  flags=%s\n' \
+    "$CB" "$C0" "$trn" "$mon" "$step" "$total" "${sps:-–}" "${lr:-–}" "$eta_s" "$flags"
+  printf '\n%sIGLA-HSLM v2 stage%s  ctx 81 · resume %s → %s · constant lr 1e-4%s\n' "$CB" "$C0" "${from:-?}" "${total:-?}" "$C0"
+  printf '  %s\n' "$(bar "$step" "$total" | sed "s/^/${CC}/; s/\x1b\[36m//")"
+  printf '  %strain_last81%s %s   %svalid_loss%s %s   %stok/s%s %s   %ss/step%s %s   (last obj %s)\n' \
+    "$CB" "$C0" "${tl:-–}" "$CB" "$C0" "${vl:-–}" "$CB" "$C0" "${tps:-–}" "$CB" "$C0" "${sps:-–}" "${obj_step:-–}"
+  printf '  trend valid: %s   train: %s\n' "${spv:-no data}" "${spt:-no data}"
+  if [ -n "$win" ]; then
+    printf '  %sfair test%s  pos27+ %s vs b27 %s  gap %s  %s  (eval %s, 243 windows)%s\n' \
+      "$CB" "$C0" "$win" "$V2BASE" "$gap" "$wmark" "${estep:-?}" "$stale"
+  else
+    printf '  %sfair test%s  pos27+ –  vs b27 %s  (run eval_v2 pos=1 for the receipt)\n' "$CB" "$C0" "$V2BASE"
+  fi
+  printf '  trainer %s   control %s   monitor %s   ckpts tmp %s · keep %s   last synced %s\n' "$trn" "$ctl" "$mon" "$ck_tmp" "$ck_keep" "${synced:-none}"
+  if [ "$ctl" != "down" ]; then
+    printf '  %scontrol%s  step %s/31000   valid_loss %s   s/step %s   eta %s   (v1 ctx-27, same steps+lr)\n' \
+      "$CB" "$C0" "${cstep:-–}" "${cvl:-–}" "${csps:-–}" "$ceta"
+  fi
+  printf '  elapsed %s   eta %s   flags:%s\n\n' "$el" "$eta_s" "$flags"
+}
+
+# --------------------------------------------------------------- v1 block --
+block_status(){
+  local step total from tl vl tps sps el trn mon flags ck_tmp ck_ws synced eta_s ratio slow spv spt obj_step ck_step
   obj_step=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{print $2}')
   ck_step=$(ls /tmp/hslm/ckpt_* 2>/dev/null | sed -E 's/.*ckpt_([0-9]+)\..*/\1/' | sort -n | tail -1)
   step=${obj_step:-0}
   if [ -n "${ck_step:-}" ] && { [ -z "${obj_step:-}" ] || [ "$ck_step" -gt "$obj_step" ] 2>/dev/null; }; then step=$ck_step; fi
-
-  # total: the runner's ACTUAL cfg (latest "cfg: steps=N") first, then block.env TARGET, then train.cfg, then TLOG
   total=$(grep -oE "cfg: steps=[0-9]+" "$RUNNERLOG" 2>/dev/null | tail -1 | grep -oE "[0-9]+")
   [ -z "$total" ] && total=$(grep -m1 -oE '^TARGET=[0-9]+' "$BLOCKENV" 2>/dev/null | cut -d= -f2)
   [ -z "$total" ] && total=$(grep -m1 -oE "^steps=[0-9]+" "$CFG" 2>/dev/null | cut -d= -f2)
   [ -z "$total" ] && total=$(grep -m1 -oE "steps [0-9]+ total [0-9]+" "$LOG" 2>/dev/null | awk '{print $4}')
   [ -z "$step" ] && step=0
   [ -z "$total" ] && total=0
-
   from=$(grep -oE "from_step [0-9]+" "$LOG" 2>/dev/null | tail -1 | awk '{print $2}')
-  tl=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{for(i=1;i<=NF;i++) if($i=="train_loss_last27") print $(i+1)}')
-  vl=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{for(i=1;i<=NF;i++) if($i=="valid_loss") print $(i+1)}')
-  tps=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{for(i=1;i<=NF;i++) if($i=="tok_per_s") print $(i+1)}')
-  sps=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -1 | awk '{for(i=1;i<=NF;i++) if($i=="s_per_step") print $(i+1)}')
-  spv=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -12 | awk '{for(i=1;i<=NF;i++) if($i=="valid_loss") print $(i+1)}' | spark)
-  spt=$(grep -E "^step [0-9]+ objective" "$LOG" 2>/dev/null | tail -12 | awk '{for(i=1;i<=NF;i++) if($i=="train_loss_last27") print $(i+1)}' | spark)
-
-  # trainer: check BOTH exact names (no false negative on train_hslm_v2)
+  tl=$(objval "$LOG" train_loss_last27)
+  vl=$(objval "$LOG" valid_loss)
+  tps=$(objval "$LOG" tok_per_s)
+  sps=$(objval "$LOG" s_per_step)
+  spv=$(spark_of "$LOG" valid_loss 12)
+  spt=$(spark_of "$LOG" train_loss_last27 12)
   trn_name=""
   if pgrep -x train_hslm >/dev/null; then trn_name=train_hslm
   elif pgrep -x train_hslm_v2 >/dev/null; then trn_name=train_hslm_v2
   fi
-  if [ -n "$trn_name" ]; then trn="${CG}up${C0} ($trn_name)"; else trn="${CR}done${C0}"; fi
-  # elapsed only when actually running; otherwise say why
+  if [ -n "$trn_name" ]; then trn="${CG}up${C0} ($trn_name)"
+  else trn="${CR}done${C0}"; fi
   if [ -n "$trn_name" ]; then
     el=$(ps -o etime= -p "$(pgrep -x "$trn_name" | head -1)" | tr -d ' ')
   else
     el="– (not running)"
   fi
-
   mon=$(pgrep -f "run_phase3.sh" >/dev/null && echo "${CG}up${C0}" || echo "${CY}down${C0}")
   flags=$(ls "$FLAGS"/STOP_* "$FLAGS"/EXT_* 2>/dev/null | xargs -n1 basename 2>/dev/null | tr '\n' ' ')
   [ -z "$flags" ] && flags="${CG}none${C0}"
@@ -99,28 +216,21 @@ tri_status(){
   ck_ws=$(ls "$OUT"/ckpt_* 2>/dev/null | wc -l | tr -d ' ')
   synced=$(ls -t "$OUT"/ckpt_* 2>/dev/null | head -1 | xargs -n1 basename 2>/dev/null)
   eta_s=$(eta $(( ${total:-0} - ${step:-0} )) "${sps:-0}")
-
-  # SLOW vs baseline (the old flags:none missed this)
   ratio=""; slow=0
   if [ -n "${sps:-}" ] && awk -v s="$sps" 'BEGIN{exit !(s+0>0)}' 2>/dev/null; then
     ratio=$(awk -v s="$sps" -v b="$BASELINE_SPS" 'BEGIN{printf "%.1f", s/b}')
     awk -v s="$sps" -v b="$BASELINE_SPS" -v f="$SLOW_FACTOR" 'BEGIN{exit !(s > b*f)}' && slow=1
   fi
-  # label blank/"–" trends instead of leaving ambiguous
   spv_lbl=$spv; spt_lbl=$spt
   { [ -z "${spv//[[:space:]]/}" ] || [ "$spv" = "-" ]; } && spv_lbl="no data"
   { [ -z "${spt//[[:space:]]/}" ] || [ "$spt" = "-" ]; } && spt_lbl="no data"
-
   local slowmark=""
   [ "$slow" = "1" ] && slowmark=" ${CY}SLOW${C0}"
-
-  # one-line summary (top, per visual hierarchy)
   printf '  %sSUMMARY:%s trainer=%s  monitor=%s  s/step=%s%s  ETA=%s  synced=%s  flags=%s%s\n' \
     "$CB" "$C0" "$trn" "$mon" "${sps:-–}" "${ratio:+ (${ratio}× base)}${slowmark}" "$eta_s" "${synced:-none}" "$flags"
-
   printf '\n%sIGLA-HSLM%s  block %s → %s%s\n' "$CB" "$C0" "${from:-?}" "${total:-?}" "$C0"
   printf '  %s\n' "$(bar "$step" "$total" | sed "s/^/${CC}/; s/\x1b\[36m//")"
-  printf '  %strain_last27%s %s   %svalid_loss%s %s   %stok/s%s %s   %ss/step%s %s%s   (last obj %s)\n' \
+  printf '  %strain_last27%s %s   %svalid_loss%s %s   %stok/s%s %s   %ss/step%s %s   (last obj %s)\n' \
     "$CB" "$C0" "${tl:-–}" "$CB" "$C0" "${vl:-–}" "$CB" "$C0" "${tps:-–}" "$CB" "$C0" "${sps:-–}" \
     "${ratio:+ (${ratio}× base)}" "${obj_step:-–}"
   printf '  trend valid: %s   train: %s\n' "$spv_lbl" "$spt_lbl"
@@ -128,20 +238,48 @@ tri_status(){
   printf '  elapsed %s   eta %s   flags: %s\n\n' "$el" "$eta_s" "$flags"
 }
 
+detect_mode(){
+  if pgrep -x train_hslm_v2 >/dev/null && [ -f "$V2LOG" ]; then echo stage; return; fi
+  if pgrep -x train_hslm >/dev/null; then echo block; return; fi
+  if [ -f "$V2LOG" ] && { [ ! -f "$LOG" ] || [ "$V2LOG" -nt "$LOG" ]; }; then echo stage; else echo block; fi
+}
+
+MODE="${MODE:-$(detect_mode)}"
 case "${1:-status}" in
-  status) tri_status ;;
+  status) [ "$MODE" = stage ] && stage_status || block_status ;;
+  stage)  MODE=stage stage_status ;;
+  block)  MODE=block block_status ;;
   watch)
     INT=${2:-20}
     trap 'printf "\n"; exit 0' INT TERM
     while :; do
+      # v2 stage: auto-run the pos27+ slice on a checkpoint that has no receipt yet
+      # (owner 2026-12-19: the monitor itself measures after each eval). Skipped when
+      # an eval_v2 is already running; single-core, ~2-4 min per slice, never touches
+      # the training process — measurement only.
+      if [ "$MODE" = stage ] && [ -x /tmp/hslm2/eval_v2 ] && [ -f /tmp/hslm2/valid.tok ]; then
+        ck=$(ls /tmp/hslm2/ckpt_*.state 2>/dev/null | sed -E 's/.*ckpt_([0-9]+)\..*/\1/' | sort -n | tail -1)
+        ev=$(ls /tmp/hslm2/eval_*.txt 2>/dev/null | sed -E 's/.*eval_([0-9]+)\.txt/\1/' | sort -n | tail -1)
+        if [ -n "${ck:-}" ] && [ -x /tmp/hslm2/eval_v2 ] && [ -f /tmp/hslm2/valid.tok ] \
+           && { [ -z "${ev:-}" ] || [ "$ck" -gt "$ev" ] 2>/dev/null; } \
+           && ! pgrep -x eval_v2 >/dev/null; then
+          printf 'step=%s\nwindows=243\npos=1\nkv_dtype=0\n' "$ck" > /tmp/hslm2/eval.cfg
+          ( cd /tmp/hslm2 && ./eval_v2 >/dev/null 2>&1 & )
+        fi
+      fi
       printf '\033[2J\033[H'
-      printf '%s tri watch — %s (refresh %ss, Ctrl-C to stop) %s\n' "$CB" "$(date -u +%H:%M:%SZ)" "$INT" "$C0"
-      tri_status
+      printf '%s tri watch (%s) — %s (refresh %ss, Ctrl-C to stop) %s\n' "$CB" "$MODE" "$(date -u +%H:%M:%SZ)" "$INT" "$C0"
+      [ "$MODE" = stage ] && stage_status || block_status
       sleep "$INT"
     done
     ;;
-  health) tri_status | grep -E 'SUMMARY|SLOW' ;;
-  tail)   N="${2:-40}"; tail -n "$N" "$LOG" ;;
+  health)
+    [ "$MODE" = stage ] && stage_status | grep -E 'SUMMARY|fair test|SLOW' || block_status | grep -E 'SUMMARY|SLOW'
+    ;;
+  tail)
+    N="${2:-40}"
+    [ "$MODE" = stage ] && tail -n "$N" "$V2LOG" || tail -n "$N" "$LOG"
+    ;;
   flags)  ls "$FLAGS" 2>/dev/null || echo "no flags" ;;
   gen)
     # `tri gen readme [out.md]` — generate README.md from specs/readme.t27 + artifacts.
@@ -156,5 +294,5 @@ case "${1:-status}" in
       esac
     done
     exec bash "$HERE/../scripts/gen_readme.sh" ${OUT:+"$OUT"} ;;
-  *) echo "usage: tri status | watch [sec] | health | tail [N] | flags | gen readme [out.md]"; exit 1 ;;
+  *) echo "usage: tri status | stage | block | watch [sec] | health | tail [N] | flags | gen readme [out.md]"; exit 1 ;;
 esac
